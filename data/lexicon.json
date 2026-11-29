@@ -216456,5 +216456,1253 @@
     "d": [
       "n. 无政府主义者（anarchist 的复数形式）"
     ]
+  },
+  "decree": {
+    "w": "decree",
+    "p": "dɪˈkriː",
+    "uk": "dɪˈkriː",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A decree is an official order or decision, especially one made by the ruler of a country.",
+        "zh": "法令",
+        "ex": [
+          {
+            "en": "In July he issued a decree ordering all unofficial armed groups in the country to disband.",
+            "zh": "7月份，他颁布了一项法令，命令解散该国所有非官方武装团体。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A decree is a judgment made by a law court.",
+        "zh": "判决",
+        "ex": [
+          {
+            "en": "...court decrees.",
+            "zh": "…法院的判决。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone in authority decrees that something must happen, they decide or state this officially.",
+        "zh": "发布命令",
+        "ex": [
+          {
+            "en": "The government decreed that all who wanted to live and work in Kenya must hold Kenyan passports.",
+            "zh": "政府下令要求所有想在肯尼亚居住和工作的人必须持有肯尼亚护照。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 法令，政令；裁定，判决",
+      "v. 裁定，判决，颁布"
+    ]
+  },
+  "condition": {
+    "w": "condition",
+    "p": "kənˈdɪʃ(ə)n",
+    "uk": "kənˈdɪʃn",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "If you talk about the condition of a person or thing, you are talking about the state that they are in, especially how good or bad their physical state is. (尤指健康)",
+        "zh": "状况",
+        "ex": [
+          {
+            "en": "He remains in a critical condition in a California hospital.",
+            "zh": "他在加利福尼亚的一家医院里，仍处于危急的状况。"
+          },
+          {
+            "en": "I received several compliments on the condition of my skin.",
+            "zh": "我得到好几次有关我皮肤的状况的夸赞。"
+          }
+        ]
+      },
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "The conditions under which something is done or happens are all the factors or circumstances which directly affect it. (某事完成或发生的)",
+        "zh": "条件",
+        "ex": [
+          {
+            "en": "It's easy to make a wrong turn here even under ideal weather conditions.",
+            "zh": "即使在非常理想的天气条件下，也很容易在这里拐错弯。"
+          }
+        ]
+      },
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "The conditions in which people live or work are the factors which affect their comfort, safety, or health. (生活或工作的)",
+        "zh": "环境",
+        "ex": [
+          {
+            "en": "People are living in appalling conditions.",
+            "zh": "人们生活在极其恶劣的环境中。"
+          },
+          {
+            "en": "I could not work in these conditions any longer.",
+            "zh": "我再也不能在这样的环境中工作了。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A condition is something which must happen or be done in order for something else to be possible, especially when this is written into a contract or law. (尤指写进合同或法律中的某事发生的)",
+        "zh": "条件",
+        "ex": [
+          {
+            "en": "Argentina failed to hit the economic targets set as a condition for loan payments.",
+            "zh": "阿根廷没能达到作为贷款偿还条件而设的的经济目标。"
+          },
+          {
+            "en": "...terms and conditions of employment.",
+            "zh": "…雇用条款和条件。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 状况，状态；条件，环境；疾病；条款；社会地位",
+      "v. 训练，使习惯于；控制，制约；护理，保养；影响；加条件于；使（人，动物）健康；（发酵后，在酵母仍存在时）使（啤酒，黑啤酒）酿熟"
+    ]
+  },
+  "zelenskyy’s": {
+    "w": "zelenskyy’s",
+    "miss": true
+  },
+  "structures’": {
+    "w": "structures’",
+    "miss": true
+  },
+  "pledged": {
+    "w": "pledged",
+    "p": "pledʒd",
+    "uk": "pledʒd",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "When someone makes a pledge, they make a serious promise that they will do something.",
+        "zh": "誓言",
+        "ex": [
+          {
+            "en": "The meeting ended with a pledge to step up cooperation between the six states of the region.",
+            "zh": "会议以加快该地区6个州之间合作的承诺结束。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When someone pledges to do something, they promise in a serious way to do it. When they pledge something, they promise to give it. 保证 (做某事); 保证给予 (某物)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The Communists have pledged to support the opposition's motion.",
+            "zh": "共产党员们已经承诺支持反对党的动议。"
+          },
+          {
+            "en": "Philip pledges support and offers to help in any way that he can.",
+            "zh": "菲利普承诺给予支持并提供力所能及的帮助。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you pledge a sum of money to an organization or activity, you promise to pay that amount of money to it at a particular time or over a particular period. 承诺支付 (一笔款)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The French president is pledging $150 million in French aid next year.",
+            "zh": "法国总统承诺来年将拨款1.5亿美元用于法国援助。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Pledge is also a noun.",
+        "zh": "承诺拨款",
+        "ex": [
+          {
+            "en": "...a pledge of forty two million dollars a month.",
+            "zh": "…一个每月拨款4200万美元的承诺。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 保证，承诺（做某事或给予某物）；抵押，质押；（pledge 的过去式及过去分词）",
+      "adj. 受誓言约束的，已承诺的；已订婚的（pledged to be married）"
+    ]
+  },
+  "spacex": {
+    "w": "spacex",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 太空探索技术公司（美国太空运输与航天器制造公司）"
+    ]
+  },
+  "sell": {
+    "w": "sell",
+    "p": "sel",
+    "uk": "sel",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you sell something that you own, you let someone have it in return for money.",
+        "zh": "卖",
+        "ex": [
+          {
+            "en": "Catlin sold the paintings to Philadelphia industrialist Joseph Harrison.",
+            "zh": "卡特林把这些画卖给了费城实业家约瑟夫·哈里森。"
+          },
+          {
+            "en": "The directors sold the business for $14.8 million.",
+            "zh": "董事们把这个公司以1480万美元卖掉了。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If a shop sells a particular thing, it is available for people to buy there. 出售;",
+        "zh": "经销",
+        "ex": [
+          {
+            "en": "It sells everything from hair ribbons to oriental rugs.",
+            "zh": "这里出售各种商品，从扎头发的发带到东方小地毯都有。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If something sells for a particular price, that price is paid for it.",
+        "zh": "售价为…",
+        "ex": [
+          {
+            "en": "Unmodernized property can sell for up to 40 percent of its modernized market value.",
+            "zh": "未经现代化改造的房地产售价至多是其现代化改造后市价的40%。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If something sells, it is bought by the public, usually in fairly large quantities. 有销路;",
+        "zh": "行销",
+        "ex": [
+          {
+            "en": "Even if this album doesn't sell and the critics don't like it, we wouldn't ever change.",
+            "zh": "即使这张专辑没有销路，并且也不讨评论家们喜欢，我们也决不会改变。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 出让，转让；出售，售卖；以……价钱出售；促销，推销；有销路；说服，使接受； 出卖，做交易； 欺骗；用以销售（一定数量）",
+      "n.  销售，出售；推销品，销售品； 让人失望的东西；推销术",
+      "【名】 （Sell）（德）泽尔，（英、芬、瑞典）塞尔（人名）"
+    ]
+  },
+  "active": {
+    "w": "active",
+    "p": "ˈæktɪv",
+    "uk": "ˈæktɪv",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Someone who is active moves around a lot or does a lot of things.",
+        "zh": "好动的",
+        "ex": [
+          {
+            "en": "With three active little kids running around, there was plenty to keep me busy.",
+            "zh": "有3个好动的小孩到处跑，就够让我忙的了。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you have an active mind or imagination, you are always thinking of new things. (思维或想像力)",
+        "zh": "活跃的",
+        "ex": [
+          {
+            "en": "...the tragedy of an active mind trapped by failing physical health.",
+            "zh": "…活跃的头脑被衰弱的生理健康所困扰的悲剧。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If someone is active in an organization, cause, or campaign, they do things for it rather than just giving it their support.",
+        "zh": "积极主动的",
+        "ex": [
+          {
+            "en": "We should play an active role in politics, both at the national and local level.",
+            "zh": "我们应该在国家和地方层面的政治生活中扮演积极主动的角色。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "积极主动地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "They actively campaigned for the vote.",
+            "zh": "他们积极主动地为争取选票而活动。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 好动的；积极主动的；定期进行的，起作用的；（思想等）活跃的；切实的；（火山）活的；主动语态的；活性的；（疾病）恶化的；服役的；参战的；（动词）表动作的；（电路系统）在运转中的",
+      "n. 主动语态"
+    ]
+  },
+  "qualify": {
+    "w": "qualify",
+    "p": "ˈkwɑːlɪfaɪ",
+    "uk": "ˈkwɒlɪfaɪ",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you qualify in a competition, you are successful in one part of it and go on to the next stage. 通过预赛;",
+        "zh": "取得下一轮比赛资格",
+        "ex": [
+          {
+            "en": "We qualified for the final by beating Stanford on Tuesday.",
+            "zh": "我们在星期二击败了斯坦福队，取得了决赛资格。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "通过预赛者",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Kenya's Robert Kibe was the fastest qualifier for the 800 metres final.",
+            "zh": "肯尼亚的罗伯特·凯布是800米决赛入围者中速度最快的选手。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "To qualify as something or to be qualified as something means to have all the features that are needed to be that thing. 使…符合 (某物的全部特征);",
+        "zh": "符合",
+        "ex": [
+          {
+            "en": "13 percent of American households qualify as poor, says Mr. Mishel.",
+            "zh": "13％的美国家庭称得上是贫民，米歇尔先生说。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you qualify a statement, you make it less strong or less general by adding a detail or explanation to it. (通过增加细节、解释) 使语气缓和;",
+        "zh": "使…不太笼统",
+        "ex": [
+          {
+            "en": "I would qualify that by putting it into context.",
+            "zh": "我会把它放入上下文中加以解释。"
+          },
+          {
+            "en": "Boyd qualified his opinion, noting that the evidence could be interpreted in other ways.",
+            "zh": "博伊德补充说明了他的观点，指出证据可以用其他方式加以解释。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. （使）有权去做；取得资格，达到标准；获得参赛资格；使合格，胜任；符合，可算作；具体说明，使语气缓和；修饰，限定"
+    ]
+  },
+  "offline": {
+    "w": "offline",
+    "p": "ˌɔːfˈlaɪn",
+    "uk": "ˌɒfˈlaɪn",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If a computer is offline, it is not connected to the Internet. Compare .",
+        "zh": "脱机的",
+        "ex": [
+          {
+            "en": "Initially the system was offline for a number of days.",
+            "zh": "最初系统有几天没有联网。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "Offline is also an adverb.",
+        "zh": "脱机地",
+        "ex": [
+          {
+            "en": "Most software programs allow you to compose e-mails offline.",
+            "zh": "大部分软件程序允许在脱机状态下写邮件。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. （计算机）未联网的，不在线的；（计算机设备）脱机的，离线的",
+      "adv. 未连线地，脱机地"
+    ]
+  },
+  "dwp": {
+    "w": "dwp",
+    "p": "ˌdiː dʌbljuː ˈpiː",
+    "uk": "ˌdiː dʌbljuː ˈpiː",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ABBREVIATION for",
+        "tip": "",
+        "en": "in Britain Department for Work and Pensions (英国)",
+        "zh": "工作和养老金部",
+        "ex": []
+      }
+    ],
+    "d": [
+      "abbr. deepwater port 深水港"
+    ]
+  },
+  "solely": {
+    "w": "solely",
+    "p": "ˈsoʊlli",
+    "uk": "ˈsəʊlli",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "If something involves solely one thing, it involves only this thing and no others.",
+        "zh": "惟一地",
+        "ex": [
+          {
+            "en": "Too often we make decisions based solely upon what we see in the magazines.",
+            "zh": "大多数时候，我们仅仅依据在杂志上看到的东西作决定。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adv. 单独地，仅有地"
+    ]
+  },
+  "mental": {
+    "w": "mental",
+    "p": "ˈment(ə)l",
+    "uk": "ˈment(ə)l",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Mental means relating to the process of thinking.",
+        "zh": "智力的",
+        "ex": [
+          {
+            "en": "The intellectual environment has a significant influence on the mental development of the children.",
+            "zh": "知识环境对孩子智力的发展有着重大的影响。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "智力地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "I think you are mentally tired.",
+            "zh": "我觉得你的头脑累了。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Mental means relating to the state or the health of a person's mind.",
+        "zh": "心理上的",
+        "ex": [
+          {
+            "en": "The mental state that had created her psychosis was no longer present.",
+            "zh": "导致她精神错乱的那种心理状态已经不见了。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "心理上地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "...an inmate who is mentally disturbed.",
+            "zh": "…一个心理不正常的病人。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 存在于大脑中的，思考的；精神的，思想的，智力的；精神病治疗的，精神健康的；疯癫的，不正常的"
+    ]
+  },
+  "apprenticeships": {
+    "w": "apprenticeships",
+    "p": "",
+    "uk": "",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Someone who has an apprenticeship works for a fixed period of time for a person who has a particular skill in order to learn the skill. Apprenticeship is the system of learning a skill like this. 学徒期;",
+        "zh": "学徒制",
+        "ex": [
+          {
+            "en": "After serving his apprenticeship as a toolmaker, he became a manager.",
+            "zh": "在完成了工具匠的学徒期之后，他当上了经理。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 学徒期，学徒职位，学徒岗位（apprenticeship 的复数）；学徒制，学徒培训项目"
+    ]
+  },
+  "ruin": {
+    "w": "ruin",
+    "p": "ˈruːɪn",
+    "uk": "ˈruːɪn",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 毁坏，毁灭；破产，身败名裂；祸根； 残垣断壁，废墟；残存部分（ruins）",
+      "v. 毁坏，破坏；使（建筑物，地方）破败，使成为废墟；使倾家荡产，使破产； 头朝下跌落，哗啦一声掉下",
+      "【名】 （Ruin）（法、俄、意、瑞典）吕安（人名）"
+    ]
+  },
+  "strangest": {
+    "w": "strangest",
+    "p": "ˈstreɪndʒɪst",
+    "uk": "ˈstreɪndʒɪst",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj. 最奇怪的，最陌生的（strange 的最高级）"
+    ]
+  },
+  "loves": {
+    "w": "loves",
+    "p": "lʌvz",
+    "uk": "lʌvz",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you love someone, you feel romantically or sexually attracted to them, and they are very important to you.",
+        "zh": "爱",
+        "ex": [
+          {
+            "en": "Oh, Amy, I love you.",
+            "zh": "啊，埃米，我爱你。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Love is a very strong feeling of affection toward someone who you are romantically or sexually attracted to.",
+        "zh": "爱情",
+        "ex": [
+          {
+            "en": "Our love for each other has been increased by what we've been through together.",
+            "zh": "我们对彼此的爱因我们共同经历的一切而增强。"
+          },
+          {
+            "en": "...an old fashioned love story.",
+            "zh": "…一个老套的爱情故事。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "You say that you love someone when their happiness is very important to you, so that you behave in a kind and caring way toward them.",
+        "zh": "疼爱",
+        "ex": [
+          {
+            "en": "You'll never love anyone the way you love your baby.",
+            "zh": "你永远不会像疼爱你的孩子那样爱任何人。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Love is the feeling that a person's happiness is very important to you, and the way you show this feeling in your behaviour toward them.",
+        "zh": "疼爱",
+        "ex": [
+          {
+            "en": "My love for all my children is unconditional.",
+            "zh": "我对我所有孩子的疼爱是无条件的。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. （love 的第三人称单数现在时）爱；疼爱；喜欢，热爱",
+      "n. （love 的复数形式）爱情；心爱之人或物"
+    ]
+  },
+  "twilight": {
+    "w": "twilight",
+    "p": "ˈtwaɪlaɪt",
+    "uk": "ˈtwaɪlaɪt",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Twilight is the time just before night when the daylight has almost gone but when it is not completely dark.",
+        "zh": "黄昏",
+        "ex": [
+          {
+            "en": "They returned at twilight.",
+            "zh": "他们在黄昏时返回。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 黄昏，薄暮时分；暮光，暮色；衰退期，朦胧状态",
+      "adj. 朦胧的，模糊的，虚幻的"
+    ]
+  },
+  "apology’": {
+    "w": "apology’",
+    "miss": true
+  },
+  "quart": {
+    "w": "quart",
+    "p": "kwɔːrt",
+    "uk": "kwɔːt",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A quart is a unit of volume that is equal to two pints. There are four quarts in a gallon. The abbreviation  is also used. 夸脱 (容量单位，等于2品脱或1/4加仑)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Pick up a quart of milk and a loaf of bread.",
+            "zh": "买一夸脱牛奶和一条面包。"
+          }
+        ]
+      },
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "a sequence of four cards in the same suit",
+        "zh": "四张一串的同花色纸牌",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 夸脱（液体单位，英制中约为1.14升，美制中约为0.95升）；夸脱（干量单位，约等于1.10升）；（皮克牌用语）同花顺（指四张连续的同花牌）；（剑）第四姿势"
+    ]
+  },
+  "alissa": {
+    "w": "alissa",
+    "p": "əˈlɪsə",
+    "uk": "əˈlɪsə",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 艾丽萨（女子名，等于 Alisa）"
+    ]
+  },
+  "unnecessary": {
+    "w": "unnecessary",
+    "p": "ʌnˈnesəseri",
+    "uk": "ʌnˈnesəsəri; ʌnˈnesɪsəri",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you describe something as unnecessary, you mean that it is not needed or does not have to be done.",
+        "zh": "不必要的",
+        "ex": [
+          {
+            "en": "The slaughter of whales is unnecessary and inhuman.",
+            "zh": "对鲸的屠宰是不必要且不人道的。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "不必要地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "I didn't want to upset my husband or my daughter unnecessarily.",
+            "zh": "我不想不必要地让我的丈夫或女儿不开心。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 不必要的；多余的，无用的"
+    ]
+  },
+  "lin": {
+    "w": "lin",
+    "p": "lɪn",
+    "uk": "lɪn",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 林（华人姓氏）",
+      "abbr. 本地互连网络（Local Interconnect Network）的缩写：汽车电子领域的一种低成本、低速串行通信总线协议"
+    ]
+  },
+  "bryant": {
+    "w": "bryant",
+    "p": "ˈbraɪənt",
+    "uk": "ˈbraɪənt",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 布赖恩特（男子名，等于 Brian）"
+    ]
+  },
+  "gaza": {
+    "w": "gaza",
+    "p": "ˈɡɑːzə",
+    "uk": "ˈɡɑːzə",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 加沙（即加沙城，地中海东岸港市，巴勒斯坦加沙地带的主要城市）；加沙地带（即 Gaza Strip，地中海东南岸沿海地区，毗邻以色列和埃及，属巴勒斯坦地区）"
+    ]
+  },
+  "perpetrating": {
+    "w": "perpetrating",
+    "p": "",
+    "uk": "",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone perpetrates a crime or any other immoral or harmful act, they do it. 犯 (罪); 做 (不道德、有害之事)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "A high proportion of crime in any country is perpetrated by young males in their teens and twenties.",
+            "zh": "在任何国家，很大比例的罪行都是十几岁和二十几岁的青年男子所为。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "罪犯;",
+        "zh": "作恶的人",
+        "ex": [
+          {
+            "en": "The perpetrator of the crime does not have to be traced before you can claim compensation.",
+            "zh": "不一定非要抓住罪犯之后你才能够索赔。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v．实施，犯（罪）：进行或实施（犯罪、错误或不道德行为）。"
+    ]
+  },
+  "myanmar’s": {
+    "w": "myanmar’s",
+    "miss": true
+  },
+  "parallels": {
+    "w": "parallels",
+    "p": "ˈpærəlelz",
+    "uk": "ˈpærəlels",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If something has a parallel, it is similar to something else, but exists or happens in a different place or at a different time. If it has no parallel or is without parallel, it is not similar to anything else. (存在或发生在不同地点或不同时间的)",
+        "zh": "类似的事情",
+        "ex": [
+          {
+            "en": "Readers familiar with military conflict will find a vague parallel to the Vietnam War.",
+            "zh": "熟悉军事冲突的读者们会发现一个和越南战争大致相似的事件。"
+          },
+          {
+            "en": "It's an ecological disaster with no parallel anywhere else in the world.",
+            "zh": "这是一场世界其他任何地方均无等同的生态灾难。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If there are parallels between two things, they are similar in some ways.",
+        "zh": "相似之处",
+        "ex": [
+          {
+            "en": "Detailed study of folk music from a variety of countries reveals many close parallels.",
+            "zh": "对不同国家的民乐的详细研究表明它们有很多相似之处。"
+          },
+          {
+            "en": "There are significant parallels with the 1980s.",
+            "zh": "与20世纪80年代有显著的相似之处。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If one thing parallels another, they happen at the same time or are similar, and often seem to be connected.",
+        "zh": "与…同时发生",
+        "ex": [
+          {
+            "en": "Often there are emotional reasons paralleling the financial ones.",
+            "zh": "经济原因的常常伴有情感原因。"
+          },
+          {
+            "en": "His remarks paralleled those of the president.",
+            "zh": "他的评论与总统的评论相同。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Parallel events or situations happen at the same time as one another, or are similar to one another. 同时发生的;",
+        "zh": "相似的",
+        "ex": [
+          {
+            "en": "...parallel talks between the two countries' foreign ministers.",
+            "zh": "…两国外长之间相似的谈话。"
+          },
+          {
+            "en": "Their instincts do not always run parallel with ours.",
+            "zh": "他们的直觉并不总是与我们的同步。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 平行线（亦指平行的事物）；平行状态；相似之处（常与 between/with 连用）；匹敌者；（地理）纬线（均为 parallel 的复数形式）",
+      "v. 与……相似、相应或同时发生；使……成平行，或把……平行放置（均为 parallel 的第三人称单数）"
+    ]
+  },
+  "omitted": {
+    "w": "omitted",
+    "p": "əˈmɪtɪd; oʊˈmɪtɪd",
+    "uk": "əʊˈmɪtɪd",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you omit something, you do not include it in an activity or piece of work, deliberately or accidentally. 删节; 省略;",
+        "zh": "遗漏",
+        "ex": [
+          {
+            "en": "Omit the salt in this recipe.",
+            "zh": "去掉这个食谱中的盐。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you omit to do something, you do not do it. 未 (做)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "His new girlfriend had omitted to tell him she was married.",
+            "zh": "他的新任女友没有跟他说她已经结婚。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 省略了的，省去的，遗漏的",
+      "v. 遗漏，省略（omit 的过去式和过去分词）"
+    ]
+  },
+  "proposal": {
+    "w": "proposal",
+    "p": "prəˈpoʊz(ə)l",
+    "uk": "prəˈpəʊz(ə)l",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A proposal is a plan or an idea, often a formal or written one, which is suggested for people to think about and decide upon. (常为正式书面的)",
+        "zh": "提议",
+        "ex": [
+          {
+            "en": "The president is to put forward new proposals for resolving the country's constitutional crisis.",
+            "zh": "总统将提出解决国家宪法危机的新议案。"
+          },
+          {
+            "en": "...the governor's proposal to restrict cigarette sales.",
+            "zh": "…州长关于限制香烟销售的提案。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A proposal is the act of asking someone to marry you.",
+        "zh": "求婚",
+        "ex": [
+          {
+            "en": "After a three-weekend courtship, Pam accepted Randy's proposal of marriage.",
+            "zh": "经过一段为期3个周末的恋爱，帕姆接受了兰迪的求婚。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 提议，建议；提案；（计划、建议等的）提出；求婚"
+    ]
+  },
+  "volume": {
+    "w": "volume",
+    "p": "ˈvɑːljəm",
+    "uk": "ˈvɒljuːm",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The volume of something is the amount of it that there is.",
+        "zh": "量",
+        "ex": [
+          {
+            "en": "Senior officials will be discussing how the volume of sales might be reduced.",
+            "zh": "高级官员们将讨论如何才能减少销售量。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The volume of an object is the amount of space that it contains or occupies.",
+        "zh": "容积",
+        "ex": [
+          {
+            "en": "When egg whites are beaten they can rise to seven or eight times their original volume.",
+            "zh": "打过的蛋清，体积可以涨到原来的七八倍。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A volume is one book in a series of books. (书籍的)",
+        "zh": "卷",
+        "ex": [
+          {
+            "en": "...the first volume of his autobiography.",
+            "zh": "…他自传的第一卷。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A volume is a collection of several issues of a magazine, for example, all the issues for one year.",
+        "zh": "合订本",
+        "ex": [
+          {
+            "en": "...bound volumes of the magazine.",
+            "zh": "…杂志的合订本。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 体积，容积；总数，总量；音量，响度；（控制音量的）旋钮，控制杆；（成套图书中的）卷，册；（期刊）合订本；书籍；（写在羊皮纸或纸草纸上的）书卷；（尤指头发的）厚，多",
+      "adj. 大量的",
+      "v. 以卷的形式发出；成团卷起"
+    ]
+  },
+  "shaking": {
+    "w": "shaking",
+    "p": "ˈʃeɪkɪŋ",
+    "uk": "ˈʃeɪkɪŋ",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you shake something, you hold it and move it quickly backward and forward or up and down. You can also shake a person, for example, because you are angry with them or because you want them to wake up. 摇晃; 抖动;",
+        "zh": "甩动",
+        "ex": [
+          {
+            "en": "The nurse took the thermometer, shook it, and put it under my armpit.",
+            "zh": "护士拿出体温计，甩了甩，然后放在我的腋窝下。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Shake is also a noun. 摇晃; 抖动;",
+        "zh": "甩动",
+        "ex": [
+          {
+            "en": "She picked up the bag of salad and gave it a shake.",
+            "zh": "她拿起了那袋沙拉摇了摇。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you shake yourself or your body, you make a lot of quick, small, repeated movements without moving from the place where you are. 摇晃 (身体)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "As soon as he got inside, the dog shook himself.",
+            "zh": "他一进去，那条狗就摇头摆尾。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Shake is also a noun.",
+        "zh": "摇晃",
+        "ex": [
+          {
+            "en": "Take some slow, deep breaths and give your body a bit of a shake.",
+            "zh": "做几次慢慢的深呼吸，轻轻晃动身体。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 摇动，挥动；震动；颤抖",
+      "v. 摇动，使劲甩动；颤动；握手；扰乱（均为 shake 的现在分词/动名词）"
+    ]
+  },
+  "screenings": {
+    "w": "screenings",
+    "p": "ˈskrinɪŋz",
+    "uk": "ˈskriːnɪŋz",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "refuse separated by sifting",
+        "zh": "筛渣",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 筛后残余的物；[建] 筛屑；残渣"
+    ]
+  },
+  "viewers": {
+    "w": "viewers",
+    "p": "ˈvjuːəz",
+    "uk": "ˈvjuːəz",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Viewers are people who watch television, or who are watching a particular programme on television.",
+        "zh": "电视观众",
+        "ex": [
+          {
+            "en": "These programmes are each watched by around 19 million viewers every week.",
+            "zh": "这些电视节目中，每个每周都有约一千九百万观众收看。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A viewer is someone who is looking carefully at a picture or other interesting object.",
+        "zh": "观赏者",
+        "ex": [
+          {
+            "en": "...the relationship between the art object and the viewer.",
+            "zh": "…艺术品和观赏者之间的关系。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 观众，电视观众（viewer 的复数）；观赏者，观看者；查看器，阅读器，浏览器（计算机软件）"
+    ]
+  },
+  "seats": {
+    "w": "seats",
+    "p": "siːts",
+    "uk": "si:ts",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A seat is an object that you can sit on, for example, a chair.",
+        "zh": "座位",
+        "ex": [
+          {
+            "en": "Stephen returned to his seat.",
+            "zh": "斯蒂芬回到了他的座位上。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The seat of a chair is the part that you sit on. (椅子的)",
+        "zh": "坐部",
+        "ex": [
+          {
+            "en": "The stool had a torn, red plastic seat.",
+            "zh": "这条无靠背凳子有一个破了的、红色的塑料坐部。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you seat yourself somewhere, you sit down. 使 (自己)",
+        "zh": "坐下",
+        "ex": [
+          {
+            "en": "He waved toward a chair, and seated himself at the desk.",
+            "zh": "他朝一把椅子一挥手，在桌旁坐了下来。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "A building or vehicle that seats a particular number of people has enough seats for that number. (建筑物、车等) 提供 (一定数量的)",
+        "zh": "坐席",
+        "ex": [
+          {
+            "en": "The theatre seats 570.",
+            "zh": "这家剧院可容纳570名观众。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （家具，车辆）座椅，座位（seat 的复数形式）；席位（议会、委员会、董事会等的成员资格）"
+    ]
+  },
+  "imax": {
+    "w": "imax",
+    "p": "ˈaɪmæks",
+    "uk": "ˈaɪmæks",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "IMAX is a system for showing movies on very large screens with very clear sound and pictures.",
+        "zh": "宽银幕投影系统",
+        "ex": [
+          {
+            "en": "...a new IMAX cinema.",
+            "zh": "...一家新的宽银幕电影院。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "abbr. 图像最大化（Image Maximum）",
+      "n. 三维遐想（3D 科幻电影）"
+    ]
   }
 }
