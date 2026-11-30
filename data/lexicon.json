@@ -217704,5 +217704,1888 @@
       "abbr. 图像最大化（Image Maximum）",
       "n. 三维遐想（3D 科幻电影）"
     ]
+  },
+  "voices": {
+    "w": "voices",
+    "p": "ˈvɔɪsɪz",
+    "uk": "ˈvɔɪsɪz",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "When someone speaks or sings, you hear their voice.",
+        "zh": "嗓音",
+        "ex": [
+          {
+            "en": "Miriam's voice was strangely calm.",
+            "zh": "米里亚姆的声音出奇地平静。"
+          },
+          {
+            "en": "\"The police are here,\" she said in a low voice.",
+            "zh": "“警察在这儿，”她低声说。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Someone's voice is their opinion on a particular topic and what they say about it.",
+        "zh": "意见",
+        "ex": [
+          {
+            "en": "What does one do when a government simply refuses to listen to the voice of the opposition?",
+            "zh": "当政府完全拒绝倾听反对意见时，那该怎么办？"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you voice something such as an opinion or an emotion, you say what you think or feel.",
+        "zh": "表达",
+        "ex": [
+          {
+            "en": "Some scientists have voiced concern that the disease could be passed on to humans.",
+            "zh": "一些科学家已经表示，担心这种疾病可能会传染给人类。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you give voice to an opinion, a need, or a desire, you express it aloud.",
+        "zh": "大声表达",
+        "ex": [
+          {
+            "en": "...a community radio run by the Catholic Church that gave voice to the protests of the slum-dwellers.",
+            "zh": "…一家由天主教教会开办的、表达贫民窟居民抗议之声的社区电台。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 声音，说话声，嗓音（voice 的复数形式）；意见，呼声，观点；（音乐）声部；（转喻）歌唱者，歌手",
+      "v. 表达，说出，表示（voice 的第三人称单数形式）"
+    ]
+  },
+  "vox": {
+    "w": "vox",
+    "p": "vɑːks",
+    "uk": "vɒks",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "a voice or sound 嗓音;",
+        "zh": "声音",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 声音，嗓音（源自拉丁语）；（Vox）人名/姓氏，多见于英、法、德，译作沃克斯"
+    ]
+  },
+  "loudest": {
+    "w": "loudest",
+    "p": "ˈlaʊdəst",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj. 最大声的，最响亮的；喧闹的（loud 的形容词最高级）",
+      "adv. 最大声地，最响亮地（loud 的副词最高级，口语中常用）"
+    ]
+  },
+  "right’s": {
+    "w": "right’s",
+    "miss": true
+  },
+  "people’s": {
+    "w": "people’s",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 人民的，人们的：名词 people 的所有格形式，表示属于或与人民、人们有关的事物。"
+    ]
+  },
+  "proclaiming": {
+    "w": "proclaiming",
+    "p": "",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If people proclaim something, they formally make it known to the public.",
+        "zh": "宣布",
+        "ex": [
+          {
+            "en": "The new government in Venezuela set up its own army and proclaimed its independence.",
+            "zh": "委内瑞拉新政府建立了自己的军队并宣布独立。"
+          },
+          {
+            "en": "Britain proudly proclaims that it is a nation of animal lovers.",
+            "zh": "英国自豪地宣称它是个热爱动物的国家。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you proclaim something, you state it in an emphatic way.",
+        "zh": "强调",
+        "ex": [
+          {
+            "en": "\"I think we have been heard today,\" he proclaimed.",
+            "zh": "“我想我们所说的今天大家都听到了，”他强调说。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. proclaim 的现在分词和动名词形式。宣告，宣布：公开、正式地宣告或宣布某事；表明，显示：通过行动或言辞表明某事，也可指强调地宣称某事实、资格或态度。"
+    ]
+  },
+  "relevance": {
+    "w": "relevance",
+    "p": "ˈreləvəns",
+    "uk": "ˈreləvəns",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Something's relevance to a situation or person is its importance or significance in that situation or to that person.",
+        "zh": "相关性",
+        "ex": [
+          {
+            "en": "Politicians' private lives have no relevance to their public roles.",
+            "zh": "政治家的私生活与他们的公众角色没有相关性。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 相关性，实用性，意义"
+    ]
+  },
+  "couldn't": {
+    "w": "couldn't",
+    "p": "ˈkʊd(ə)nt",
+    "uk": "ˈkʊd(ə)nt",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "",
+        "tip": "",
+        "en": "Couldn't is the usual spoken form of \"could not.\" (could not)",
+        "zh": "的常用口语形式",
+        "ex": []
+      }
+    ],
+    "d": [
+      "contr. 不能（同 could not）"
+    ]
+  },
+  "donating": {
+    "w": "donating",
+    "p": "",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you donate something to a charity or other organization, you give it to them.",
+        "zh": "捐赠",
+        "ex": [
+          {
+            "en": "He frequently donates large sums to charity.",
+            "zh": "他经常向慈善机构大笔捐款。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "捐赠",
+        "zh": "",
+        "ex": [
+          {
+            "en": "...the donation of his collection to the art gallery.",
+            "zh": "…他向艺术馆所做的收藏品捐赠。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you donate your blood or a part of your body, you allow doctors to use it to help someone who is ill.",
+        "zh": "捐献",
+        "ex": [
+          {
+            "en": "...people who are willing to donate their organs for use after death.",
+            "zh": "…愿意在死后捐献器官的人。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "捐献",
+        "zh": "",
+        "ex": [
+          {
+            "en": "...measures aimed at encouraging organ donation.",
+            "zh": "…旨在鼓励器官捐献的措施。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 捐赠，捐献（donate 的现在分词和动名词）"
+    ]
+  },
+  "rev": {
+    "w": "rev",
+    "p": "rev",
+    "uk": "rev",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "When the engine of a vehicle revs, or when you rev it, the engine speed is increased as the accelerator is pressed. (使)",
+        "zh": "加速",
+        "ex": [
+          {
+            "en": "The engine started, revved, and the car jerked away down the hill.",
+            "zh": "发动机启动了，车加大油门冲下了山坡。"
+          },
+          {
+            "en": "The old bus was revving its engine, ready to start the journey back towards Mexico City.",
+            "zh": "这辆旧巴士轰着油门，准备启程返回墨西哥城。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASAL VERB",
+        "tip": "动词词组",
+        "en": "Rev up means the same as . 同rev",
+        "zh": "",
+        "ex": [
+          {
+            "en": "...drivers revving up their engines.",
+            "zh": "...司机们加大了油门。"
+          },
+          {
+            "en": "...the sound of a car revving up.",
+            "zh": "...汽车加速的声音。"
+          }
+        ]
+      },
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "If you talk about the revs of an engine, you are referring to its speed, which is measured in revolutions per minute. (发动机的)",
+        "zh": "转速",
+        "ex": [
+          {
+            "en": "The engine delivers instant acceleration whatever the revs.",
+            "zh": "不论转速如何，发动机都可以立即加速。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （发动机的）旋转；每分钟转数，转速（常作复数 revs）",
+      "v. （常与 up 连用）（使）（发动机）加速，加快转速；（引申）增加，增长，使更活跃",
+      "abbr. Reverend 的缩写；（基督教）牧师（用于姓名前的尊称）"
+    ]
+  },
+  "inner": {
+    "w": "inner",
+    "p": "ˈɪnər",
+    "uk": "ˈɪnə(r)",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "The inner parts of something are the parts contained or enclosed inside the other parts, closest to the centre. 内部的;",
+        "zh": "里面的",
+        "ex": [
+          {
+            "en": "She got up and went into an inner office.",
+            "zh": "她起身走进里间办公室。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Your inner feelings are feelings that you have but do not show to other people.",
+        "zh": "内心的",
+        "ex": [
+          {
+            "en": "Loving relationships that a child makes will give him an inner sense of security.",
+            "zh": "儿童所建立的友爱关系会使他的内心有一种安全感。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 内部的，靠近中心的；内心的，未表达出来的；存在于性格中的，骨子里的；隐蔽的，内在的",
+      "n. 内部，内里；靶子内圈；命中靶子内圈的一发"
+    ]
+  },
+  "fairweather": {
+    "w": "fairweather",
+    "p": "ˈferˌweðər",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 晴天积云；晴天"
+    ]
+  },
+  "colin": {
+    "w": "colin",
+    "p": "ˈkolɪn",
+    "uk": "ˌkɒlɪn",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 科林（男子名）"
+    ]
+  },
+  "naming": {
+    "w": "naming",
+    "p": "ˈneɪmɪŋ",
+    "uk": "ˈneɪmɪŋ",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The name of a person, place, or thing is the word or group of words that is used to identify them.",
+        "zh": "名字",
+        "ex": [
+          {
+            "en": "\"What's his name?\"—\"Peter.\"",
+            "zh": "“他叫什么名字？”—“彼得。”"
+          },
+          {
+            "en": "I don't even know if Sullivan's his real name.",
+            "zh": "我甚至不知道沙利文是不是他的真名。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When you name someone or something, you give them a name, usually at the beginning of their life.",
+        "zh": "给…取名",
+        "ex": [
+          {
+            "en": "My mother insisted on naming me Horace.",
+            "zh": "我母亲执意给我取名叫霍勒斯。"
+          },
+          {
+            "en": "...a man named John T. Benson.",
+            "zh": "…一个叫约翰·T·本森的男子。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you name someone or something after another person or thing, you give them the same name as that person or thing. 以 (某人或某物的名字)",
+        "zh": "命名",
+        "ex": [
+          {
+            "en": "Why haven't you named any of your sons after yourself?",
+            "zh": "为什么你没用你名字给你儿子中的任何一个命名？"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you name someone, you identify them by stating their name.",
+        "zh": "说出…的名称",
+        "ex": [
+          {
+            "en": "It's nearly thirty years since a journalist was jailed for refusing to name a source.",
+            "zh": "一名记者因拒绝说出消息来源而入狱已近三十年了。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 命名，取名；任命，提名",
+      "v. 给……取名字（name 的 ing 形式）"
+    ]
+  },
+  "mandelson": {
+    "w": "mandelson",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. （Mandelson）人名；（英）曼德尔森"
+    ]
+  },
+  "migrants": {
+    "w": "migrants",
+    "p": "ˈmaɪɡrənts",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A migrant is a person who moves from one place to another, especially in order to find work.",
+        "zh": "移民",
+        "ex": [
+          {
+            "en": "The government divides asylum seekers into economic migrants and genuine refugees.",
+            "zh": "政府将寻求政治庇护的人划分为经济移民和真正的难民。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Migrants are birds, fish, or animals that migrate from one part of the world to another.",
+        "zh": "迁徙动物",
+        "ex": [
+          {
+            "en": "Migrant birds shelter in the reeds.",
+            "zh": "候鸟隐蔽在芦苇丛中。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 移民，移居者；候鸟，迁徙动物（migrant 的复数形式）"
+    ]
+  },
+  "gasfields": {
+    "w": "gasfields",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n．气田：地下储存天然气的地区，通常由多个天然气井组成。"
+    ]
+  },
+  "carrington": {
+    "w": "carrington",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. （Carrington）人名；（英、西）卡林顿"
+    ]
+  },
+  "dora": {
+    "w": "dora",
+    "p": "ˈdɔːrə",
+    "uk": "ˈdɔːrə",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 多拉，朵拉（女子名，Dorothy、Dorothea 或 Theodora 的昵称）；朵拉（动画系列《爱探险的朵拉》中的主人公，亦指该系列）",
+      "abbr. 运筹学与分析局（Directorate of Operational and Analysis）"
+    ]
+  },
+  "thumbs": {
+    "w": "thumbs",
+    "p": "θʌmz",
+    "uk": "θʌmz",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Your hand has four fingers and one thumb.",
+        "zh": "大拇指",
+        "ex": [
+          {
+            "en": "She bit the tip of her left thumb, not looking at me.",
+            "zh": "她咬着左手的大拇指头，也不看我。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you thumb a lift or thumb a ride, you stand by the side of the road holding out your thumb until a driver stops and gives you a lift. (站在公路边) 竖起大拇指请求 (搭便车)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "It may interest you to know that a boy answering Rory's description thumbed a ride to San Antonio.",
+            "zh": "可能让你感兴趣的是，有个和罗里描述相符的男孩竖起大拇指请求搭便车到圣安东尼奥。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you are under someone's thumb, you are under their control, or very heavily influenced by them. 在…的控制下;",
+        "zh": "深受…的影响",
+        "ex": [
+          {
+            "en": "I cannot tell you what pain I feel when I see how much my mother is under my father's thumb.",
+            "zh": "我无法向你形容，当我看到母亲完全在父亲的控制之下时我有多么痛苦。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 拇指（thumb 的复数）",
+      "v. thumb 的第三人称单数：竖起拇指请求搭便车；翻阅（书、文件等）；用手指触摸或拨弄"
+    ]
+  },
+  "stating": {
+    "w": "stating",
+    "p": "ˈsteɪtɪŋ",
+    "uk": "ˈsteɪtɪŋ",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "You can refer to countries as states, particularly when you are discussing politics. (政治上所指的)",
+        "zh": "国家",
+        "ex": [
+          {
+            "en": "Mexico is a secular state and does not have diplomatic relations with the Vatican.",
+            "zh": "墨西哥是个非宗教国家，和梵蒂冈没有外交关系。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Some large countries such as the U.S. are divided into smaller areas called states. (美国等大国的)",
+        "zh": "州",
+        "ex": [
+          {
+            "en": "Leaders of the Southern states are meeting in Louisville.",
+            "zh": "南部各州的领导人们正在路易斯维尔会晤。"
+          }
+        ]
+      },
+      {
+        "pos": "N-PROPER",
+        "tip": "专有名词",
+        "en": "The U.S. is sometimes referred to as the States.",
+        "zh": "美国",
+        "ex": [
+          {
+            "en": "She bought it last year in the States.",
+            "zh": "她去年在美国买了它。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "You can refer to the government of a country as the state.",
+        "zh": "政府",
+        "ex": [
+          {
+            "en": "The state does not collect enough revenue to cover its expenditure.",
+            "zh": "政府没有征到足够的税来支付它的费用。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 说明、陈述、叙述（state 的现在分词/动名词，常后接 that 从句或名词短语）",
+      "n. 说明、叙述（state 的动名词用法）"
+    ]
+  },
+  "oilfields": {
+    "w": "oilfields",
+    "p": "ˈɔɪlfiːld",
+    "uk": "ˈɔɪlfiːld",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An oilfield is an area of land or sea under which there is oil.",
+        "zh": "油田",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 油田"
+    ]
+  },
+  "enhanced": {
+    "w": "enhanced",
+    "p": "ɪnˈhænst",
+    "uk": "ɪnˈhɑːnst",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To enhance something means to improve its value, quality, or attractiveness.",
+        "zh": "提高",
+        "ex": [
+          {
+            "en": "The White House is eager to protect and enhance that reputation.",
+            "zh": "白宫急于保护并提高那声望。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 提高，增强（enhance 的过去式及过去分词）",
+      "adj. 提高的，增强的"
+    ]
+  },
+  "funds": {
+    "w": "funds",
+    "p": "fʌndz",
+    "uk": "fʌndz",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "Funds are amounts of money that are available to be spent, especially money that is given to an organization or person for a particular purpose. (尤指为特定目的而给予某组织的)",
+        "zh": "资金",
+        "ex": [
+          {
+            "en": "The concert will raise funds for research into AIDS.",
+            "zh": "这场音乐会将为艾滋病研究筹集资金。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A fund is an amount of money that is collected or saved for a particular purpose. (为特定目的而筹集或保留的)",
+        "zh": "专项资金",
+        "ex": [
+          {
+            "en": "...a scholarship fund for undergraduate engineering students.",
+            "zh": "…一笔用于工程学本科生的奖学金专项资金。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When a person or organization funds something, they provide money for it.",
+        "zh": "资助",
+        "ex": [
+          {
+            "en": "The Bush Foundation has funded a variety of faculty development programmes.",
+            "zh": "布什基金会已经资助了各种教职工发展项目。"
+          },
+          {
+            "en": "The airport is being privately funded by a construction group.",
+            "zh": "该机场正由一建筑集团私家资助。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 资金，款项，现金；基金（fund 的复数形式）",
+      "v. 资助，提供资金（fund 的第三人称单数形式）"
+    ]
+  },
+  "mulls": {
+    "w": "mulls",
+    "p": "",
+    "uk": "",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you mull something, you think about it for a long time before deciding what to do.",
+        "zh": "斟酌",
+        "ex": [
+          {
+            "en": "Last month, a federal grand jury began mulling evidence in the case.",
+            "zh": "上个月，一个联邦大陪审团开始仔细斟酌该案的证据。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "to heat (wine, ale, etc) with sugar and spices to make a hot drink 加糖和香料并烫热(葡萄酒、麦芽酒等)",
+        "zh": "",
+        "ex": []
+      },
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "a promontory 岬;",
+        "zh": "海角",
+        "ex": []
+      }
+    ],
+    "d": [
+      "v．思考，仔细考虑：深思熟虑某事。",
+      "n．加热的酒：一种加热的饮料，通常是红酒，加入香料和糖。"
+    ]
+  },
+  "debt-ridden": {
+    "w": "debt-ridden",
+    "p": "det ˈrɪdn",
+    "uk": "",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Debt-ridden countries, companies, or people owe extremely large amounts of money.",
+        "zh": "负债累累的",
+        "ex": [
+          {
+            "en": "...the debt-ridden economies of Latin America.",
+            "zh": "... 拉丁美洲负债累累的经济。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. （国家或机构）负债累累的，债台高筑的"
+    ]
+  },
+  "options": {
+    "w": "options",
+    "p": "ˈɑːpʃnz",
+    "uk": "ˈɒpʃnz",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An option is something that you can choose to do in preference to one or more alternatives.",
+        "zh": "供选择的东西",
+        "ex": [
+          {
+            "en": "He's argued from the start that the US and its allies are putting too much emphasis on the military option.",
+            "zh": "他从一开始就争论说美国及其盟国过于看重军事这个选项。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "If you have the option of doing something, you can choose whether to do it or not.",
+        "zh": "选择权",
+        "ex": [
+          {
+            "en": "Criminals are given the option of going to jail or facing public humiliation.",
+            "zh": "罪犯们被给予进监狱或面对公众羞辱的选择权。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "In business, an option is an agreement or contract that gives someone the right to buy or sell something such as property or shares at a future date. 购买权; 出售权;",
+        "zh": "期权",
+        "ex": [
+          {
+            "en": "Each bank has granted the other an option on 19.9% of its shares.",
+            "zh": "每家银行都已把自己股份的19.9%的期权给予另一家银行。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An option is one of a number of subjects which a student can choose to study as a part of his or her course.",
+        "zh": "选修课",
+        "ex": [
+          {
+            "en": "Several options are offered for the student's senior year.",
+            "zh": "好几门选修课开给毕业班的学生。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 可选择的事物；（将来的）买卖选择权利，期权；（计算机程序中的）选项（option 的复数）",
+      "v. 买卖（某物的）期权（option 的第三人称单数）"
+    ]
+  },
+  "offer": {
+    "w": "offer",
+    "p": "ˈɔːfər",
+    "uk": "ˈɒfə(r)",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you offer something to someone, you ask them if they would like to have it or use it. 提供 (某物给某人)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "He has offered seats at the conference table to the Russian leader and the president of Kazakhstan.",
+            "zh": "他已给俄罗斯领导人和哈萨克斯坦总统提供了大会席位。"
+          },
+          {
+            "en": "The number of companies offering them work increased.",
+            "zh": "给他们提供工作的公司的数量增多了。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you offer to do something, you say that you are willing to do it. 表示愿意 (做某事)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Peter offered to teach them water-skiing.",
+            "zh": "彼得表示愿意教他们滑水。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An offer is something that someone says they will give you or do for you. 提议;",
+        "zh": "提供物",
+        "ex": [
+          {
+            "en": "The offer of talks with Moscow marks a significant change from the previous Western position.",
+            "zh": "与莫斯科会谈的提议标志着先前西方立场的一个重大转变。"
+          },
+          {
+            "en": "\"I ought to reconsider her offer to move in,\" he mused.",
+            "zh": "“我应该重新考虑她搬进来的提议，”他若有所思地说。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you offer someone information, advice, or praise, you give it to them, usually because you feel that they need it or deserve it. 提供 (信息、忠告等); 给予 (表扬等)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "They manage a company offering advice on mergers and acquisitions.",
+            "zh": "他们经营一家公司，为并购和收购提供咨询。"
+          },
+          {
+            "en": "She offered him emotional and practical support in countless ways.",
+            "zh": "她以无数种方式给予他情感支持和实际支持。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 提供，给予；提议，表示愿意（做某事）；出（价），开（价）；提出，作出；表示（爱、友谊等）；（向上帝或神）奉献（祈祷、赞美），祭献（牺牲）； 试图（使用暴力，进行抵抗）；发动，挑起（战争）；把……摆好（或放到位）（以便检测或评估其外观或状况）；（机会）出现；求婚",
+      "n. 主动提议，提供； 出价，报价； （商品的）特价，特惠；求婚"
+    ]
+  },
+  "dave": {
+    "w": "dave",
+    "p": "deɪv",
+    "uk": "deɪv",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 戴夫（男子名）"
+    ]
+  },
+  "aids": {
+    "w": "aids",
+    "p": "eɪdz",
+    "uk": "eɪdz",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "AIDS is a disease that destroys the natural system of protection that the body has against other diseases. AIDS is an abbreviation for .",
+        "zh": "艾滋病",
+        "ex": [
+          {
+            "en": "...people suffering from AIDS.",
+            "zh": "…患有艾滋病的人们。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 辅助物，辅助设施（aid 的复数）",
+      "v. 帮助，援助；促进，有助于（aid 的第三人称单数）"
+    ]
+  },
+  "demetre": {
+    "w": "demetre",
+    "miss": true
+  },
+  "chokshi": {
+    "w": "chokshi",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. Chokshi是一个印度姓氏，源于印度古吠陀时期的一个社会阶层。"
+    ]
+  },
+  "daskalakis": {
+    "w": "daskalakis",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. （Daskalakis）人名；（希）扎斯卡拉基斯"
+    ]
+  },
+  "hiv": {
+    "w": "hiv",
+    "p": "ˌeɪtʃ aɪ ˈviː",
+    "uk": "ˌeɪtʃ aɪ ˈviː",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "HIV is a virus which reduces people's resistance to illness and can cause AIDS. HIV is an abbreviation for \"human immunodeficiency virus.\"",
+        "zh": "艾滋病病毒",
+        "ex": []
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If someone is HIV positive, they are infected with the HIV virus, and may develop AIDS. If someone is HIV negative, they are not infected with the virus. 艾滋病病毒检测呈阳性/",
+        "zh": "阴性",
+        "ex": []
+      }
+    ],
+    "d": [
+      "abbr. 人类免疫缺陷病毒，艾滋病病毒（human immunodeficiency virus）"
+    ]
+  },
+  "suffering": {
+    "w": "suffering",
+    "p": "ˈsʌfərɪŋ",
+    "uk": "ˈsʌfərɪŋ",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Suffering is serious pain which someone feels in their body or their mind.",
+        "zh": "痛苦",
+        "ex": [
+          {
+            "en": "They began to recover slowly from their nightmare of pain and suffering.",
+            "zh": "他们开始从痛苦的噩梦中慢慢恢复过来。"
+          },
+          {
+            "en": "It has caused terrible suffering to animals.",
+            "zh": "它已给动物们造成了可怕的痛苦。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （内心或肉体的）痛苦，问题；痛苦的感觉",
+      "v.  遭受；经历；（因疾病、痛苦、悲伤等）受痛苦，受损害（suffer 的现在分词形式）"
+    ]
+  },
+  "reaching": {
+    "w": "reaching",
+    "p": "ˈriːtʃɪŋ",
+    "uk": "",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When someone or something reaches a place, they arrive there. 到达 (某地)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "He did not stop until he reached the door.",
+            "zh": "他到门口才停住。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone or something has reached a certain stage, level, or amount, they are at that stage, level, or amount. 达到 (某一阶段、水平或数量)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The process of political change in South Africa has reached the stage where it is irreversible.",
+            "zh": "南非的政治变革进程已经到了不可逆转的阶段。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you reach somewhere, you move your arm and hand to take or touch something. 伸手去 (拿或够东西)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Judy reached into her handbag and handed me a small, printed leaflet.",
+            "zh": "朱迪把手伸进手提袋中，递给我一张小小的印刷传单。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you can reach something, you are able to touch it by stretching out your arm or leg. (伸展手臂或腿)",
+        "zh": "够到",
+        "ex": [
+          {
+            "en": "Can you reach your toes with your fingertips?",
+            "zh": "你能用手指尖触到脚趾头吗？"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 到达（reach 的现在分词）；伸出（手、臂等）去拿或够；达到，达成"
+    ]
+  },
+  "tickets": {
+    "w": "tickets",
+    "p": "ˈtɪkɪts",
+    "uk": "ˈtɪkɪts",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "the end; that was it 结束;",
+        "zh": "就是这样",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 票；罚单（ticket 的复数）"
+    ]
+  },
+  "mulled": {
+    "w": "mulled",
+    "p": "mʌld",
+    "uk": "mʌld",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Mulled wine has sugar and spice added to it and is then heated. (在酒里)",
+        "zh": "加糖和香料后烫热的",
+        "ex": []
+      }
+    ],
+    "d": [
+      "adj. 加糖和香料后烫热的（酒等饮品）",
+      "v. 仔细考虑（mull over 的过去式／过去分词）；加糖和香料后烫热（mull 的过去式／过去分词）；使……糊涂（mull 的过去分词）"
+    ]
+  },
+  "underwhelming": {
+    "w": "underwhelming",
+    "p": "ˌʌndərˈwelmɪŋ",
+    "uk": "ˌʌndəˈwelmɪŋ",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you use underwhelming to describe the response or reaction to something, you mean that people were not very impressed or excited by it.",
+        "zh": "令人失望的",
+        "ex": [
+          {
+            "en": "...the distinctly underwhelming response to their second album.",
+            "zh": "...明显的对他们第二张专辑的冷淡反应。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 未给人留下深刻印象的；令人失望的；平淡无奇的",
+      "v. 未留下深刻印象；未激起人们热情（underwhelm 的 ing 形式）"
+    ]
+  },
+  "specials": {
+    "w": "specials",
+    "p": "ˈspeʃlz",
+    "uk": "ˈspeʃəlz",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Someone or something that is special is better or more important than other people or things.",
+        "zh": "特别的",
+        "ex": [
+          {
+            "en": "You're very special to me, darling.",
+            "zh": "你对我来说很特别，亲爱的。"
+          },
+          {
+            "en": "My special guest will be Jerry Seinfeld.",
+            "zh": "我的特邀嘉宾将是杰瑞•塞菲尔德。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Special means different from normal.",
+        "zh": "特殊的",
+        "ex": [
+          {
+            "en": "In special cases, a husband can deduct the travel expenses of his wife who accompanies him on a business trip.",
+            "zh": "在特殊情况下，丈夫可以扣除差旅中随行妻子的旅费。"
+          },
+          {
+            "en": "So you didn't notice anything special about him?",
+            "zh": "这么说你没有注意到他的特别之处？"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "You use special to describe someone who is officially appointed or who has a particular position specially created for them.",
+        "zh": "特派的",
+        "ex": [
+          {
+            "en": "Due to his wife's illness, he returned to the State Department as special adviser to the president.",
+            "zh": "由于妻子的病，他返回国务院做了总统的特派顾问。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "You use special to describe something that relates to one particular person, group, or place.",
+        "zh": "特有的",
+        "ex": [
+          {
+            "en": "Every anxious person will have his or her own special problems or fears.",
+            "zh": "每个焦虑的人都将有他/她自己特有的问题或担心。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 特价商品或降价促销；餐馆的特色菜；电视特别节目；特刊；特殊的人或事"
+    ]
+  },
+  "clutching": {
+    "w": "clutching",
+    "p": "ˈklʌtʃɪŋ",
+    "uk": "ˈklʌtʃɪŋ",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you clutch at something or clutch something, you hold it tightly, usually because you are afraid or anxious. (因为害怕或焦虑而)",
+        "zh": "抓牢",
+        "ex": [
+          {
+            "en": "I staggered and had to clutch at a chair for support.",
+            "zh": "我踉跄了几步，不得不抓住一把椅子扶稳。"
+          }
+        ]
+      },
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "If someone is in another person's clutches, that person has captured them or has power over them.",
+        "zh": "掌控",
+        "ex": [
+          {
+            "en": "Tony fell into the clutches of an attractive American who introduced him to drugs.",
+            "zh": "托尼落入一个有魅力的美国人的掌控，那人给他介绍毒品。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "In a vehicle, the clutch is the pedal that you press before you change gear.",
+        "zh": "离合器踏板",
+        "ex": [
+          {
+            "en": "Laura let out the clutch and pulled slowly away down the drive.",
+            "zh": "劳拉松开离合器踏板，慢慢沿着车道把车开走了。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "a hatch of eggs laid by a particular bird or laid in a single nest",
+        "zh": "一窝蛋",
+        "ex": []
+      }
+    ],
+    "d": [
+      "v. 紧握，抓住（clutch 的现在分词或动名词）"
+    ]
+  },
+  "wine": {
+    "w": "wine",
+    "p": "waɪn",
+    "uk": "waɪn",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-MASS",
+        "tip": "集合名词",
+        "en": "Wine is an alcoholic drink made from grapes. You can also refer to alcoholic drinks made from other fruits or vegetables as wine. 葡萄酒;",
+        "zh": "果酒",
+        "ex": [
+          {
+            "en": "...a bottle of white wine.",
+            "zh": "…一瓶白葡萄酒。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 葡萄酒，果蔬酒；深紫红色",
+      "v. 喝酒；设酒宴款待（某人）；跳摆臀舞",
+      "【名】 （Wine）（英）瓦恩（人名）"
+    ]
+  },
+  "repeats": {
+    "w": "repeats",
+    "p": "rɪˈpiːts",
+    "uk": "",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you repeat something, you say or write it again. You can say I repeat to show that you feel strongly about what you are repeating. 重复; 重说;",
+        "zh": "重写",
+        "ex": [
+          {
+            "en": "He repeated that he had been misquoted.",
+            "zh": "他反复地说他的话被错误地引用了。"
+          },
+          {
+            "en": "She repeated her call yesterday for an investigation into the incident.",
+            "zh": "她昨天反复要求对那起事件进行调查。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you repeat something that someone else has said or written, you say or write the same thing, or tell it to another person. 照着说; 照着写;",
+        "zh": "把…告诉别人",
+        "ex": [
+          {
+            "en": "She had an irritating habit of repeating everything I said to her.",
+            "zh": "她有个令人恼火的毛病，就是把我对她说的每一件事都告诉别人。"
+          },
+          {
+            "en": "I trust you not to repeat that to anyone else.",
+            "zh": "我相信你不会把这事告诉别人。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you repeat yourself, you say something which you have said before, usually by mistake. (常指失误造成的)",
+        "zh": "反复地讲",
+        "ex": [
+          {
+            "en": "He spoke well to begin with, but then started rambling and repeating himself.",
+            "zh": "开始他说得很好，但是后来开始闲扯，一句话翻来覆去地讲。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you repeat an action, you do it again. 再做;",
+        "zh": "重做",
+        "ex": [
+          {
+            "en": "The next day I repeated the procedure.",
+            "zh": "第二天我重复了这个程序。"
+          },
+          {
+            "en": "Move the leg up and down several times and rotate the foot. Repeat on the right leg.",
+            "zh": "把腿上下移动几次并转动脚。然后换右腿重做一遍。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 重复，重说，复述；重做；（过程、事件等）再次发生，重演（动词 repeat 的第三人称单数现在时形式）",
+      "n. 重复出现的事物；重播节目（名词 repeat 的复数）"
+    ]
+  },
+  "astronauts": {
+    "w": "astronauts",
+    "p": "ˈæstrənɔːts; ˈæstrənɑːts",
+    "uk": "",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An astronaut is a person who is trained for travelling in a spacecraft.",
+        "zh": "宇航员",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 宇航员，航天员（astronaut 的复数）"
+    ]
+  },
+  "spacecraft": {
+    "w": "spacecraft",
+    "p": "ˈspeɪskræft",
+    "uk": "ˈspeɪskrɑːft",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A spacecraft is a rocket or other vehicle that can travel in space.",
+        "zh": "航天器",
+        "ex": [
+          {
+            "en": "...the world's largest and most expensive unmanned spacecraft.",
+            "zh": "…世界上最大、最贵的无人航天器。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 宇宙飞船，航天器"
+    ]
+  },
+  "rescuer": {
+    "w": "rescuer",
+    "p": "ˈreskjuːər",
+    "uk": "ˈreskjuːə(r)",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 救助者，救援人员，施救者"
+    ]
+  },
+  "precise": {
+    "w": "precise",
+    "p": "prɪˈsaɪs",
+    "uk": "prɪˈsaɪs",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "You use precise to emphasize that you are referring to an exact thing, rather than something vague.",
+        "zh": "确切的",
+        "ex": [
+          {
+            "en": "I can remember the precise moment when my daughter came to see me and her new baby brother in the hospital.",
+            "zh": "我还记得我女儿来医院看望我和她刚出生的弟弟的那确切的一刻。"
+          },
+          {
+            "en": "The precise location of the wreck was discovered in 1988.",
+            "zh": "船舶失事的确切地点是在1988年发现的。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Something that is precise is exact and accurate in all its details.",
+        "zh": "精确的",
+        "ex": [
+          {
+            "en": "They speak very precise English.",
+            "zh": "他们说非常标准的英语。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 精确的，准确的；恰好的，确切的；（人）严格的，一丝不苟的"
+    ]
+  },
+  "bump": {
+    "w": "bump",
+    "p": "bʌmp",
+    "uk": "bʌmp",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you bump into something or someone, you accidentally hit them while you are moving.",
+        "zh": "撞上",
+        "ex": [
+          {
+            "en": "They stopped walking and he almost bumped into them.",
+            "zh": "他们停下了脚步，这下他几乎撞到他们。"
+          },
+          {
+            "en": "She bumped her head against a low branch.",
+            "zh": "她的头撞到一根低矮的树枝上。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Bump is also a noun.",
+        "zh": "碰撞",
+        "ex": [
+          {
+            "en": "Small children often cry after a minor bump.",
+            "zh": "小孩子们在轻微的碰撞后常常会哭。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A bump is the action or the dull sound of two heavy objects hitting each other. 碰撞;",
+        "zh": "碰撞声",
+        "ex": [
+          {
+            "en": "I felt a little bump and I knew instantly what had happened.",
+            "zh": "我感到了一下轻轻的撞击，立刻就明白发生了什么。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A bump is a minor injury or swelling that you get if you bump into something or if something hits you.",
+        "zh": "肿块",
+        "ex": [
+          {
+            "en": "She fell against our coffee table and got a large bump on her forehead.",
+            "zh": "她撞到了我们的咖啡桌跌倒了，前额起了一个大包。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. （使身体部位等）碰上，撞上；（无意地）碰，撞；颠簸行进；拖拽；挤出，挤掉；改变（广播或电视节目的时间）",
+      "n. 肿块；隆起，凸块；碰撞，撞击；轻微撞车事故；屁股向前扭动的性感动作；增加；绒布",
+      "【名】 （Bump）（英、西）邦普（人名）"
+    ]
+  },
+  "satellite": {
+    "w": "satellite",
+    "p": "ˈsætəlaɪt",
+    "uk": "ˈsætəlaɪt",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A satellite is an object which has been sent into space in order to collect information or to be part of a communications system. Satellites move continually around the earth or around another planet.",
+        "zh": "人造卫星",
+        "ex": [
+          {
+            "en": "The rocket launched two communications satellites.",
+            "zh": "火箭发射了两颗通信卫星。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Satellite television is broadcast using a satellite.",
+        "zh": "卫星的",
+        "ex": [
+          {
+            "en": "They have four satellite channels.",
+            "zh": "他们有4个卫星频道。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A satellite is a natural object in space that moves around a planet or star.",
+        "zh": "卫星",
+        "ex": [
+          {
+            "en": "...the satellites of Jupiter.",
+            "zh": "…木星的卫星。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "You can refer to a country, area, or organization as a satellite when it is controlled by or depends on a larger and more powerful one. 卫星国; 附属区;",
+        "zh": "卫星组织",
+        "ex": [
+          {
+            "en": "Some companies are outfitting their satellite offices with wireless LANs.",
+            "zh": "一些公司正在为其办事处装备无线局域网。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 卫星；人造卫星；卫星国，附属国；卫星城镇，卫星郊区；卫星电视；随体DNA",
+      "adj. 卫星传送的，使用卫星技术的"
+    ]
+  },
+  "falling": {
+    "w": "falling",
+    "p": "ˈfɔːlɪŋ",
+    "uk": "ˈfɔːlɪŋ",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If someone or something falls, they move quickly downward onto or toward the ground, by accident or because of a natural force.",
+        "zh": "落下",
+        "ex": [
+          {
+            "en": "He has again fallen from his horse.",
+            "zh": "他又一次从马上落下来。"
+          },
+          {
+            "en": "Bombs fell in the town.",
+            "zh": "炸弹落在了城里。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Fall is also a noun.",
+        "zh": "落下",
+        "ex": [
+          {
+            "en": "The helmets are designed to withstand impacts equivalent to a fall from a bicycle.",
+            "zh": "头盔设计成能承受相当于从自行车上摔下来的力度。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If a person or structure that is standing somewhere falls, they move from their upright position, so that they are then lying on the ground.",
+        "zh": "跌倒",
+        "ex": [
+          {
+            "en": "The woman gripped the shoulders of her man to stop herself from falling.",
+            "zh": "这个女人紧紧抓住了她男人的肩膀以防自己跌倒。"
+          },
+          {
+            "en": "He lost his balance and fell backwards.",
+            "zh": "他失去了平衡，往后跌倒了。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Fall is also a noun.",
+        "zh": "跌倒",
+        "ex": [
+          {
+            "en": "She broke her right leg in a bad fall.",
+            "zh": "她在一次严重的跌倒中右腿骨折了。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. （规模、数量或力量）下降的，正在减少的",
+      "v. 降落，落下；跌倒，倒塌；（水平、数量、价格等）下跌，减少（fall 的现在分词）",
+      "【名】 （Falling）（美）法林（人名）"
+    ]
+  },
+  "uncontrollably": {
+    "w": "uncontrollably",
+    "p": "ˌʌnkənˈtroʊləbli",
+    "uk": "ˌʌnkənˈtrəʊləbli",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adv. 控制不住地，无法控制地，失控地"
+    ]
+  },
+  "steady": {
+    "w": "steady",
+    "p": "ˈstedi",
+    "uk": "ˈstedi",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A steady situation continues or develops gradually without any interruptions and is not likely to change quickly.",
+        "zh": "稳定的",
+        "ex": [
+          {
+            "en": "Despite the steady progress of building work, the campaign against it is still going strong.",
+            "zh": "尽管建筑工程稳步进行，反工运动却仍然高涨。"
+          },
+          {
+            "en": "The improvement in standards has been steady and persistent, but has attracted little comment from educationalists.",
+            "zh": "虽然标准在持续稳步提高，但教育者并未对此有何评论。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "稳定地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Relax as much as possible and keep breathing steadily.",
+            "zh": "尽量放松，保持呼吸平稳。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If an object is steady, it is firm and does not shake or move around.",
+        "zh": "平稳的",
+        "ex": [
+          {
+            "en": "Get as close to the subject as you can and hold the camera steady.",
+            "zh": "尽可能靠近对象，拿稳相机。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you look at someone or speak to them in a steady way, you look or speak in a calm, controlled way.",
+        "zh": "镇定的",
+        "ex": [
+          {
+            "en": "\"Well, go on,\" said Camilla, her voice fairly steady.",
+            "zh": "“嗯，继续吧。”卡米拉说道，声音相当镇定。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 平稳的，稳步的，持续的；稳定的，恒定的；稳固的，牢固的；沉着的，冷静的；（人）稳重的，可靠的",
+      "v. 使平稳，稳住；（使）稳定，（使）固定（一段时间）；（使）镇定，（使）冷静",
+      "n. 关系确定的情侣；（支撑大篷车或其他车辆的）支架，撑竿",
+      "int. 当心，冷静点"
+    ]
+  },
+  "tumbling": {
+    "w": "tumbling",
+    "p": "ˈtʌmblɪŋ",
+    "uk": "ˈtʌmblɪŋ",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If someone or something tumbles somewhere, they fall there with a rolling or bouncing movement.",
+        "zh": "摔倒",
+        "ex": [
+          {
+            "en": "A small boy tumbled off the porch.",
+            "zh": "一个小男孩从门廊上摔了下去。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Tumble is also a noun.",
+        "zh": "摔",
+        "ex": [
+          {
+            "en": "He injured his ribs in a tumble from his horse.",
+            "zh": "他从马上摔下来伤了肋骨。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If prices or levels of something are tumbling, they are decreasing rapidly. (价格或水平)",
+        "zh": "暴跌",
+        "ex": [
+          {
+            "en": "Profit after taxes tumbled by half to $15.8 million.",
+            "zh": "税后利润猛降了一半，跌到了1580万美元。"
+          },
+          {
+            "en": "Share prices continued to tumble today on the Tokyo stock market.",
+            "zh": "东京股市今天的股票价格继续暴跌。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Tumble is also a noun. (价格或水平的)",
+        "zh": "暴跌",
+        "ex": [
+          {
+            "en": "Oil prices took a tumble yesterday.",
+            "zh": "石油价格昨天一阵暴跌。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 翻腾运动，翻筋斗，翻滚；（机械工程）滚筒清理法，滚磨",
+      "adj. 翻滚的，汹涌的，跌落的",
+      "v. tumble 的现在分词：摔倒；使跌倒；跌跌撞撞地走；翻滚；（价格、市场等）暴跌；用滚筒烘干机烘干；弄皱"
+    ]
+  },
+  "mysteries": {
+    "w": "mysteries",
+    "p": "ˈmɪstəriz",
+    "uk": "",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A mystery is something that is not understood or known about.",
+        "zh": "迷",
+        "ex": [
+          {
+            "en": "The source of the gunshots still remains a mystery.",
+            "zh": "枪弹来自何处依然是一个迷。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If you talk about the mystery of someone or something, you are talking about how difficult they are to understand or know about, especially when this gives them a rather strange or magical quality. 神秘 (性)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "She's a lady of mystery.",
+            "zh": "她是一个神秘的女人。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A mystery person or thing is one whose identity or nature is not known.",
+        "zh": "来历不明的",
+        "ex": [
+          {
+            "en": "The mystery hero immediately alerted police after spotting a bomb.",
+            "zh": "那个不知名的英雄发觉炸弹后马上报了警。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A mystery is a story in which strange things happen that are not explained until the end. 悬疑 (推理)",
+        "zh": "故事",
+        "ex": [
+          {
+            "en": "His fourth novel is a murder mystery set in London.",
+            "zh": "他的第4本小说是一个以伦敦为背景的凶杀疑案。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 神秘的事物，难以理解的事，未解之谜；悬疑推理作品；古代的秘密宗教仪式（mystery 的复数）"
+    ]
   }
 }
