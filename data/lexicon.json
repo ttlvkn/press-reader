@@ -227519,5 +227519,1327 @@
     "d": [
       "n. dependency 的复数形式，指依赖，依赖性，相关性，依赖关系或依存关系；（计算机、软件、项目管理）依赖项，依赖关系；（政治）属地，附属地；（医学）成瘾，药物或酒精依赖"
     ]
+  },
+  "incursion": {
+    "w": "incursion",
+    "p": "ɪnˈkɜːrʒn",
+    "uk": "ɪnˈkɜːʃn",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If there is an incursion into a country, enemy soldiers suddenly enter it.",
+        "zh": "侵入",
+        "ex": [
+          {
+            "en": "...armed incursions into border areas by rebel forces.",
+            "zh": "...叛军武装入侵边境地区。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If someone or something enters an area where you would not expect them to be, or where they have not been found before, you can call this an incursion, especially when you disapprove of their presence.",
+        "zh": "侵入",
+        "ex": [
+          {
+            "en": "...her disastrous incursion into the property market.",
+            "zh": "...她非常不明智地转入房地产市场。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 入侵，侵犯，袭击（对别国或敌方领土的突然军事进入，常与 into 连用）；侵入，闯入，介入（突然、意外或不受欢迎地进入某地区、领域或活动范围）"
+    ]
+  },
+  "wes": {
+    "w": "wes",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 韦斯（Wesley 的昵称，男子名）"
+    ]
+  },
+  "streeting": {
+    "w": "streeting",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "v．在街道上行走或活动。"
+    ]
+  },
+  "serious’": {
+    "w": "serious’",
+    "miss": true
+  },
+  "missiles": {
+    "w": "missiles",
+    "p": "ˈmɪsl",
+    "uk": "",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A missile is a tube-shaped weapon that travels long distances through the air and explodes when it reaches its target.",
+        "zh": "导弹",
+        "ex": [
+          {
+            "en": "The authorities offered to stop firing missiles if the rebels agreed to stop attacking civilian targets.",
+            "zh": "当局提出如果叛乱者同意停止袭击民用目标，他们就停止发射导弹。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Anything that is thrown as a weapon can be called a missile. (作为武器的)",
+        "zh": "投掷物",
+        "ex": [
+          {
+            "en": "The football fans began throwing missiles, one of which hit the referee.",
+            "zh": "足球球迷们开始扔东西，其中的一个打中了裁判。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （航空，军事）导弹（missile 的复数）；（作为武器的）投掷物（missile 的复数）"
+    ]
+  },
+  "tracking": {
+    "w": "tracking",
+    "p": "ˈtrækɪŋ",
+    "uk": "ˈtrækɪŋ",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "the act or process of following something or someone",
+        "zh": "跟踪",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 追踪，跟踪；（排版）字距",
+      "v. 跟踪，追踪（track 的现在分词或动名词）"
+    ]
+  },
+  "obsessive": {
+    "w": "obsessive",
+    "p": "əbˈsesɪv",
+    "uk": "əbˈsesɪv",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If someone's behaviour is obsessive, they cannot stop doing a particular thing or behaving in a particular way.",
+        "zh": "痴迷的",
+        "ex": [
+          {
+            "en": "Williams is obsessive about motor racing.",
+            "zh": "威廉斯痴迷于赛车。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "痴迷地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "He couldn't help worrying obsessively about what would happen.",
+            "zh": "他禁不住着魔般地担忧将会发生的事情。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An obsessive is someone who is obsessive about something or who behaves in an obsessive way.",
+        "zh": "痴迷者",
+        "ex": [
+          {
+            "en": "Obsessives, in any area, are invariably as boring as their hobbies.",
+            "zh": "任何领域的痴迷者们无一例外地和他们的癖好一样令人厌烦。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 着迷的，迷恋的；缠住不放的，萦绕心头的；易受困扰的，易着迷的",
+      "n. 强迫症患者，着迷的人"
+    ]
+  },
+  "calories": {
+    "w": "calories",
+    "p": "ˈkæləriz",
+    "uk": "ˈkæləriz",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Calories are units used to measure the energy value of food. People who are on diets try to eat food that does not contain many calories. 卡路里 (食物的热量单位)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Sweetened drinks contain a lot of calories.",
+            "zh": "含糖的饮料热量很高。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 卡路里（热量单位，calorie 的复数）；小卡（物理学热量单位，calorie 的复数）"
+    ]
+  },
+  "representatives": {
+    "w": "representatives",
+    "p": "reprɪˈzentətɪv",
+    "uk": "ˌreprɪˈzentətɪvz",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A representative is a person who has been chosen to act or make decisions on behalf of another person or a group of people. 代表;",
+        "zh": "代理人",
+        "ex": [
+          {
+            "en": "...trade union representatives.",
+            "zh": "…工会代表们。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A representative is a person whose job is to sell a company's products or services, especially by travelling around and visiting other companies.",
+        "zh": "销售代理",
+        "ex": [
+          {
+            "en": "She had a stressful job as a sales representative.",
+            "zh": "作为一名销售代理，她的工作压力很大。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "In the United States, a representative is a member of the House of Representatives, the less powerful of the two parts of Congress.",
+        "zh": "众议院议员",
+        "ex": [
+          {
+            "en": "...a Republican representative from Wyoming.",
+            "zh": "…一位来自怀俄明州的共和党众议员。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A representative group consists of a small number of people who have been chosen to make decisions on behalf of a larger group. 代表制的;",
+        "zh": "代议制的",
+        "ex": [
+          {
+            "en": "The new head of state should be chosen by an 87-member representative council.",
+            "zh": "新的国家元首应该由87人组成的代表委员会选出。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. representative 的复数形式；代表，代理人；销售代表；众议院议员（尤指美国众议院议员）"
+    ]
+  },
+  "officially": {
+    "w": "officially",
+    "p": "əˈfɪʃəli",
+    "uk": "əˈfɪʃəli",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adv. 官方地，正式地；据公布，据传（但不一定是事实）；依据法规等"
+    ]
+  },
+  "dire": {
+    "w": "dire",
+    "p": "ˈdaɪər",
+    "uk": "ˈdaɪə(r)",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Dire is used to emphasize how serious or terrible a situation or event is. 严重的;",
+        "zh": "可怕的",
+        "ex": [
+          {
+            "en": "The government looked as if it would split apart, with dire consequences for domestic peace.",
+            "zh": "政府看似就要分崩离析，给国内和平带来可怕的后果。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you describe something as dire, you are emphasizing that it is of very low quality.",
+        "zh": "质量低劣的",
+        "ex": [
+          {
+            "en": "...a book of children's verse, which ranged from the barely tolerable to the utterly dire.",
+            "zh": "...一本儿童诗集，所选诗篇有的勉强可读，有的糟糕透顶。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 极其严重的，极可怕的；极糟的，极差的；预示灾难的；紧急的，急迫的"
+    ]
+  },
+  "shortages": {
+    "w": "shortages",
+    "p": "ˈʃɔːrtɪdʒz",
+    "uk": "",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "If there is a shortage of something, there is not enough of it.",
+        "zh": "短缺",
+        "ex": [
+          {
+            "en": "A shortage of funds is preventing the UN from monitoring relief.",
+            "zh": "资金短缺使得联合国无法监督救济工作。"
+          },
+          {
+            "en": "Vietnam is suffering from food shortage.",
+            "zh": "越南正遭受食品短缺之苦。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 不足，缺乏（shortage 的复数形式）"
+    ]
+  },
+  "jude": {
+    "w": "jude",
+    "p": "dʒuːd",
+    "uk": "dʒuːd",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "a book of the New Testament (in full The Epistle of Jude) 《",
+        "zh": "新约》",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 犹大书（圣经新约的一书）"
+    ]
+  },
+  "marathon": {
+    "w": "marathon",
+    "p": "ˈmærəθɑːn",
+    "uk": "ˈmærəθən",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A marathon is a race in which people run a distance of 26 miles, which is about 42 km.",
+        "zh": "马拉松赛跑",
+        "ex": [
+          {
+            "en": "...running in his first marathon.",
+            "zh": "…正在跑他的第一次马拉松比赛。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you use marathon to describe an event or task, you are emphasizing that it takes a long time and is very tiring.",
+        "zh": "漫长而累人的",
+        "ex": [
+          {
+            "en": "People make marathon journeys to buy glass here.",
+            "zh": "人们经过漫长而艰辛的旅途到这儿来买玻璃。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 马拉松赛跑；马拉松式的活动（或工作）",
+      "adj. 马拉松式的，漫长而累人的",
+      "v. 参加马拉松赛跑（或马拉松式的比赛、活动）"
+    ]
+  },
+  "treadmill": {
+    "w": "treadmill",
+    "p": "ˈtredmɪl",
+    "uk": "ˈtredmɪl",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "You can refer to a task or a job as a treadmill when you have to keep doing it although it is unpleasant and exhausting.",
+        "zh": "单调的工作",
+        "ex": [
+          {
+            "en": "He exhausted himself on an endless treadmill to pay for rent and food.",
+            "zh": "为了支付房租和食物，他精力全都耗在了一份没完没了的单调工作上。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A treadmill is a piece of equipment, for example, an exercise machine, consisting of a wheel with steps around its edge or a continuous moving belt. The weight of a person or animal walking on it causes the wheel or belt to turn.",
+        "zh": "踏车",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 跑步机；（过去通常用以惩罚犯人的）踏车；枯燥重复的工作"
+    ]
+  },
+  "anil": {
+    "w": "anil",
+    "p": "ˈænɪl",
+    "uk": "ˈænɪl",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "a leguminous West Indian shrub, Indigofera suffruticosa: a source of indigo 靛蓝 (Also called indigo)",
+        "zh": "",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 靛蓝；木蓝属植物；（有机化学）缩苯胺；（Anil，首字母大写）阿尼尔（常见于英国、印度、斯里兰卡等地的男子名）"
+    ]
+  },
+  "menon": {
+    "w": "menon",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. （Menon）人名；（阿拉伯、法、意、印、孟、英）梅农"
+    ]
+  },
+  "memphis": {
+    "w": "memphis",
+    "p": "ˈmemfɪs",
+    "uk": "ˈmemfɪs",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 孟斐斯（古埃及城市，废墟在今开罗之南）；孟菲斯市（美国田纳西州城市，位于密西西比河畔）"
+    ]
+  },
+  "station’s": {
+    "w": "station’s",
+    "miss": true
+  },
+  "legislation": {
+    "w": "legislation",
+    "p": "ˌledʒɪsˈleɪʃn; ˌledʒɪsˈleɪʃən",
+    "uk": "ˌledʒɪsˈleɪʃn; ˌledʒɪˈsleɪʃən",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Legislation consists of a law or laws passed by a government.",
+        "zh": "立法",
+        "ex": [
+          {
+            "en": "...a letter calling for legislation to protect women's rights.",
+            "zh": "…呼吁立法保护妇女权利的一封信。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 法规，法律；立法，制订法律"
+    ]
+  },
+  "forefront": {
+    "w": "forefront",
+    "p": "ˈfɔːrfrʌnt",
+    "uk": "ˈfɔːfrʌnt",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "If you are at the forefront of a campaign or other activity, you have a leading and influential position in it. (运动、活动的)",
+        "zh": "前沿",
+        "ex": [
+          {
+            "en": "They have been at the forefront of the campaign for political change.",
+            "zh": "他们一直处于政治变革运动的前沿。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "If something is at the forefront of people's minds or attention, they think about it a lot because it is particularly important to them. (思考、关注的)",
+        "zh": "重心",
+        "ex": [
+          {
+            "en": "The pension issue was not at the forefront of his mind in the spring of 1985.",
+            "zh": "养老金问题在1985年春不是他思考的重心。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 重要位置，最前沿；（思考、关注的）重心"
+    ]
+  },
+  "negotiated": {
+    "w": "negotiated",
+    "p": "nɪˈɡoʊʃieɪtɪd",
+    "uk": "nɪˈɡəʊʃieɪtɪd",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-RECIP",
+        "tip": "相互动词",
+        "en": "If people negotiate with each other or negotiate an agreement, they talk about a problem or a situation such as a business arrangement in order to solve the problem or complete the arrangement.",
+        "zh": "谈判",
+        "ex": [
+          {
+            "en": "It is not clear whether the president is willing to negotiate with the Democrats.",
+            "zh": "尚不清楚总统是否愿意与民主党人进行谈判。"
+          },
+          {
+            "en": "When you have two adversaries negotiating, you need to be on neutral territory.",
+            "zh": "在你让敌对双方谈判时，你应该采取中间立场。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you negotiate an area of land, a place, or an obstacle, you successfully travel across it or around it.",
+        "zh": "成功越过",
+        "ex": [
+          {
+            "en": "Frank Mariano negotiates the desert terrain in his battered pickup.",
+            "zh": "弗兰克·马里亚诺驾驶他那辆破旧的敞篷小货车成功地穿越了沙漠地区。"
+          },
+          {
+            "en": "I negotiated the corner on my motorcycle and pulled to a stop.",
+            "zh": "我骑着摩托车顺利地绕过弯道，停了下来。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 商谈的，经协商达成的",
+      "v. 谈判，协商；成功越过，绕过（negotiate 的过去式和过去分词形式）"
+    ]
+  },
+  "guarantees": {
+    "w": "guarantees",
+    "p": "ˌɡærənˈtiːz",
+    "uk": "ˌɡærənˈtiːz",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If one thing guarantees another, the first is certain to cause the second thing to happen.",
+        "zh": "确保",
+        "ex": [
+          {
+            "en": "Surplus resources alone do not guarantee growth.",
+            "zh": "仅有富足的资源并不能确保发展。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Something that is a guarantee of something else makes it certain that it will happen or that it is true.",
+        "zh": "保证",
+        "ex": [
+          {
+            "en": "A famous old name on a firm is not necessarily a guarantee of quality.",
+            "zh": "公司的老字号并不一定能保证质量。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you guarantee something, you promise that it will definitely happen, or that you will do or provide it for someone. 保证…必定发生;",
+        "zh": "保证…做某事或提供某物",
+        "ex": [
+          {
+            "en": "Most states guarantee the right to free and adequate education.",
+            "zh": "大多数州都保证免费和适当教育的权利。"
+          },
+          {
+            "en": "We guarantee that you will find a community with which to socialize.",
+            "zh": "我们保证你将找到一个可以社交的团体。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Guarantee is also a noun.",
+        "zh": "保证",
+        "ex": [
+          {
+            "en": "The editors can give no guarantee that they will fulfil their obligations.",
+            "zh": "这些编辑不能保证他们将履行职责。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 保证，确保，保障；承诺；担保，提供保修（guarantee 的第三人称单数）",
+      "n. 保证，承诺；保修单，质保；担保，（法）债务担保；抵押物，保证金（guarantee 的复数）"
+    ]
+  },
+  "pursuit": {
+    "w": "pursuit",
+    "p": "pərˈsuːt",
+    "uk": "pəˈsjuːt",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Your pursuit of something is your attempts at achieving it. If you do something in pursuit of a particular result, you do it in order to achieve that result.",
+        "zh": "追求",
+        "ex": [
+          {
+            "en": "...a young man whose relentless pursuit of excellence is conducted with single-minded determination.",
+            "zh": "…一个一心一意不断追求卓越的年轻男子。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "The pursuit of an activity, interest, or plan consists of all the things that you do when you are carrying it out.",
+        "zh": "执行",
+        "ex": [
+          {
+            "en": "The vigorous pursuit of policies is no guarantee of success.",
+            "zh": "政策的严格执行并非成功的保障。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Someone who is in pursuit of a person, vehicle, or animal is chasing them.",
+        "zh": "追赶",
+        "ex": [
+          {
+            "en": "...a police officer who drove a patrol car at more than 120 mph in pursuit of a motorcycle.",
+            "zh": "…一位开着巡逻车以120英里以上的时速追赶一辆摩托车的警官。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Your pursuits are your activities, usually activities that you enjoy when you are not working.",
+        "zh": "消遣活动",
+        "ex": [
+          {
+            "en": "They both love outdoor pursuits.",
+            "zh": "他们俩都喜欢户外活动。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 追求，寻找；继续；追逐，追捕；实行，贯彻；消遣，业余爱好；（自行车赛和滑冰竞赛中的）追逐赛；（生理学）追视"
+    ]
+  },
+  "returned": {
+    "w": "returned",
+    "p": "rɪˈtɜːrnd",
+    "uk": "rɪˈtɜːnd",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "When you return to a place, you go back there after you have been away.",
+        "zh": "返回",
+        "ex": [
+          {
+            "en": "There are unconfirmed reports that Aziz will return to Moscow within hours.",
+            "zh": "有未经证实的报道称阿齐兹将在数小时内返回莫斯科。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "Your return is your arrival back at a place where you had been before.",
+        "zh": "返回",
+        "ex": [
+          {
+            "en": "Kenny explained the reason for his sudden return to Dallas.",
+            "zh": "肯尼解释了他突然返回达拉斯的理由。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you return something that you have borrowed or taken, you give it back or put it back.",
+        "zh": "归还",
+        "ex": [
+          {
+            "en": "I enjoyed the book and said so when I returned it.",
+            "zh": "我很喜欢这本书，归还它的时候就这么说了。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "Return is also a noun.",
+        "zh": "归还",
+        "ex": [
+          {
+            "en": "The main demand of the Indians is for the return of one-and-a-half-million acres of forest to their communities.",
+            "zh": "印第安人的主要要求是把150万英亩的森林归还给他们的族群。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. return 的过去式和过去分词：返回；归还；恢复；重新开始做；回报；回击；宣告（判决）；带来（利润）；选出；（桥牌中）跟着打出；（直角）转延（墙壁）",
+      "adj. 回国的，归来的；退回的，被送回的，如 returned goods：退货，returned overseas Chinese：归侨"
+    ]
+  },
+  "ukraine’s": {
+    "w": "ukraine’s",
+    "miss": true
+  },
+  "yearslong": {
+    "w": "yearslong",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj.长年的，持续多年的"
+    ]
+  },
+  "strategic": {
+    "w": "strategic",
+    "p": "strəˈtiːdʒɪk",
+    "uk": "strəˈtiːdʒɪk",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Strategic means relating to the most important, general aspects of something such as a military operation or political policy, especially when these are decided in advance.",
+        "zh": "战略上的",
+        "ex": [
+          {
+            "en": "...the new strategic thinking which NATO leaders produced at the recent London summit.",
+            "zh": "…北大西洋公约组织领导人在最近伦敦峰会上提出的新的战略思维。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "战略上地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "...strategically important roads, bridges and buildings.",
+            "zh": "…战略上具有重要意义的公路、桥梁和建筑物。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Strategic weapons are very powerful missiles that can be fired only after a decision to use them has been made by a political leader.",
+        "zh": "战略性的",
+        "ex": [
+          {
+            "en": "...strategic nuclear weapons.",
+            "zh": "…战略性核武器。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you put something in a strategic position, you place it cleverly in a position where it will be most useful or have the most effect.",
+        "zh": "巧妙的",
+        "ex": [
+          {
+            "en": "...the marble benches Eve had placed at strategic points throughout the gardens, where the views were spectacular.",
+            "zh": "…伊夫在花园各个景色优美的巧妙位置安放的大理石长凳。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 战略（性）的， 策略（上）的；（计划或战略上）有用的，重要的；（武器、战争或地方）战略性的，有战略优势的"
+    ]
+  },
+  "require": {
+    "w": "require",
+    "p": "rɪˈkwaɪər",
+    "uk": "rɪˈkwaɪə(r)",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you require something or if something is required, you need it or it is necessary.",
+        "zh": "需要",
+        "ex": [
+          {
+            "en": "If you require further information, you should consult the registrar.",
+            "zh": "如果你需要进一步的信息，你应该向注册主任咨询。"
+          },
+          {
+            "en": "This isn't the kind of crisis that requires us to drop everything else.",
+            "zh": "这不是需要我们抛下其他一切的那种危机。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If a law or rule requires you to do something, you have to do it.",
+        "zh": "要求",
+        "ex": [
+          {
+            "en": "The rules also require employers to provide safety training.",
+            "zh": "这些规定也要求雇主们提供安全训练。"
+          },
+          {
+            "en": "At least 35 manufacturers have flouted a law requiring prompt reporting of such malfunctions.",
+            "zh": "至少有三十五位制造商已经对要求即刻汇报这类故障的规定嗤之以鼻了。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 需要；要求做（某事），规定"
+    ]
+  },
+  "decarbonization": {
+    "w": "decarbonization",
+    "p": "ˌdiːˌkɑːrbənəˈzeɪʃn",
+    "uk": "ˌdiːˌkɑːbənaɪˈzeɪʃn",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 脱碳（作用）；脱碳化（减少或消除二氧化碳排放，尤指能源、工业和经济活动向低碳或零碳方式转变）"
+    ]
+  },
+  "grilling": {
+    "w": "grilling",
+    "p": "ˈɡrɪlɪŋ",
+    "uk": "ˈɡrɪlɪŋ",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A grill is a flat frame of metal bars on which food can be cooked over a fire. (置于火上的)",
+        "zh": "烤架",
+        "ex": [
+          {
+            "en": "Jerry forced scrap wood through the vents in the grill to stoke the fire.",
+            "zh": "杰里从烤架的通风孔塞一些小木片来使火更旺一些。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A grill is a part of a stove which produces strong direct heat to cook food that has been placed underneath it. (烤炉内的)",
+        "zh": "烤架",
+        "ex": [
+          {
+            "en": "Remove from heat and finish off under the grill until cheese melts.",
+            "zh": "把它从火上拿开，放在烘烤器下面烤到奶酪熔化为止。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "When you grill food, or when it grills, you cook it on metal bars above a fire or barbecue.",
+        "zh": "烧烤",
+        "ex": [
+          {
+            "en": "Grill the steaks over a wood or charcoal fire that is quite hot.",
+            "zh": "在相当热的柴火或木炭火上烤牛排。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "When you grill food, or when it grills, you cook it in a stove using very strong heat directly above it.",
+        "zh": "烘烤",
+        "ex": [
+          {
+            "en": "Grill the meat for 20 minutes on each side.",
+            "zh": "把肉的两面分别烤20分钟。"
+          },
+          {
+            "en": "Apart from peppers and eggplant, many other vegetables grill well.",
+            "zh": "除了甜椒和茄子，许多别的蔬菜烤起来也不错。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 烧烤，炙烤，烘烤（常作不可数名词）；盘问，追问，审问（多用单数）",
+      "v. （grill 的现在分词或动名词形式）烧烤，炙烤；拷问，盘问，审问"
+    ]
+  },
+  "authenticity": {
+    "w": "authenticity",
+    "p": "ˌɔːθenˈtɪsəti",
+    "uk": "ˌɔːθenˈtɪsəti",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 真实性，可靠性"
+    ]
+  },
+  "dishonest": {
+    "w": "dishonest",
+    "p": "dɪsˈɑːnɪst",
+    "uk": "dɪsˈɒnɪst; dɪsˈɒnəst",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you say that a person or their behaviour is dishonest, you mean that they are not truthful or honest and that you cannot trust them.",
+        "zh": "不诚实的",
+        "ex": [
+          {
+            "en": "It would be dishonest to mislead people and not to present the data as fairly as possible.",
+            "zh": "误导人们、不尽可能公正地提供数据是不诚实的。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "不诚实地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The key issue was whether the four defendants acted dishonestly.",
+            "zh": "关键问题在于这4名被告是不是做事不诚实。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 不诚实的，不正直的；欺诈的，欺骗性的"
+    ]
+  },
+  "literary": {
+    "w": "literary",
+    "p": "ˈlɪtəreri",
+    "uk": "ˈlɪtərəri",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Literary means concerned with or connected with the writing, study, or appreciation of literature.",
+        "zh": "文学的",
+        "ex": [
+          {
+            "en": "Her literary criticism focuses on the way great literature suggests ideas.",
+            "zh": "她的文学批评集中于伟大文学作品表达思想的方法。"
+          },
+          {
+            "en": "She's the literary editor of the \"Sunday Review.\"",
+            "zh": "她是《周日评论》的文学编辑。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Literary words and expressions are often unusual in some way and are used to create a special effect in a piece of writing such as a poem, speech, or novel.",
+        "zh": "书面的",
+        "ex": [
+          {
+            "en": "...archaic, literary words from the Tang dynasty.",
+            "zh": "…唐代的古文书面用词。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 文学的，文学上的；书面的；爱好文学的，从事文学研究（或写作）的"
+    ]
+  },
+  "stakes": {
+    "w": "stakes",
+    "p": "steɪks",
+    "uk": "steɪks",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If something is at stake, it is being risked and might be lost or damaged if you are not successful.",
+        "zh": "得失难料",
+        "ex": [
+          {
+            "en": "The tension was naturally high for a game with so much at stake.",
+            "zh": "一场成败如此难料的比赛紧张度自然很高。"
+          }
+        ]
+      },
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "The stakes involved in a contest or a risky action are the things that can be gained or lost. (竞赛、冒险行为中的)",
+        "zh": "赌注",
+        "ex": [
+          {
+            "en": "The game was usually played for high stakes between two large groups.",
+            "zh": "这种游戏通常是两大组人为赢得大的赌注而进行的。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you stake something such as your money or your reputation on the result of something, you risk your money or reputation on it. 以 (金钱、名誉等)",
+        "zh": "下赌注",
+        "ex": [
+          {
+            "en": "He has staked his political future on an election victory.",
+            "zh": "他已把他的政治前途赌在了一次选举获胜上。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If you have a stake in something such as a business, it matters to you, for example because you own part of it or because its success or failure will affect you. (商业等中的)",
+        "zh": "利害关系",
+        "ex": [
+          {
+            "en": "He was eager to return to a more entrepreneurial role in which he had a big financial stake in his own efforts.",
+            "zh": "他渴望回到更具企业家性质的角色，这样他的努力就跟自己有大的金融利害关系。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （stake 的复数）赌注，赌金；风险，利害关系，成败得失；股份，股权，利益；木桩；火刑柱",
+      "v. （stake 的第三人称单数）用桩支撑；立桩标出；以……打赌，拿……冒险；资助"
+    ]
+  },
+  "involve": {
+    "w": "involve",
+    "p": "ɪnˈvɑːlv",
+    "uk": "ɪnˈvɒlv",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If a situation or activity involves something, that thing is a necessary part or consequence of it.",
+        "zh": "需要",
+        "ex": [
+          {
+            "en": "Running a kitchen involves lots of discipline and speed.",
+            "zh": "管理厨房需要讲究纪律和速度。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If a situation or activity involves someone, they are taking part in it.",
+        "zh": "涉及",
+        "ex": [
+          {
+            "en": "If there was a cover-up, it involved people at the very highest levels of government.",
+            "zh": "如果有掩盖真相的行为，它就牵扯到了处于政府最高层的那些人。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you say that someone involves themselves in something, you mean that they take part in it, often in a way that is unnecessary or unwanted.",
+        "zh": "使卷入",
+        "ex": [
+          {
+            "en": "I seem to have involved myself in something I don't understand.",
+            "zh": "我似乎已经将自己卷入了我不了解的事情当中。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you involve someone in something, you get them to take part in it.",
+        "zh": "使参与",
+        "ex": [
+          {
+            "en": "Nasser and I do everything together, he involves me in everything.",
+            "zh": "纳萨和我做什么事都在一起，他让我参与所有的事情。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 牵涉，涉及；包含，需要；使陷入，使卷入；（使）参加，加入；使承担，使面对"
+    ]
+  },
+  "feuds": {
+    "w": "feuds",
+    "p": "fjuːd",
+    "uk": "fjuːd",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A feud is a quarrel in which two people or groups remain angry with each other for a long time, although they are not always fighting or arguing.",
+        "zh": "积怨",
+        "ex": [
+          {
+            "en": "...a long and bitter feud between the state government and the villagers.",
+            "zh": "…该州政府和村民们之间的一个长期积怨。"
+          }
+        ]
+      },
+      {
+        "pos": "V-RECIP",
+        "tip": "相互动词",
+        "en": "If one person or group feuds with another, they have a quarrel that lasts a long time. You can also say that two people or groups feud.",
+        "zh": "争吵不休",
+        "ex": [
+          {
+            "en": "He feuded with his ex-wife.",
+            "zh": "他与前妻争吵不休。"
+          }
+        ]
+      },
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "land held in return for service",
+        "zh": "封地",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 世仇（部落或家族间的），积怨，长期不和，争执；封地（封建法律用语）",
+      "vi. 长期争斗，长期不和"
+    ]
+  },
+  "squishy": {
+    "w": "squishy",
+    "p": "ˈskwɪʃi",
+    "uk": "ˈskwɪʃi",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Something that is squishy is soft and easy to squash.",
+        "zh": "松软的",
+        "ex": [
+          {
+            "en": "...squishy pink leather chairs.",
+            "zh": "...松软的粉色皮椅。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 粘糊糊的，湿软的，易压扁的；软弱的，不坚定的，含糊的"
+    ]
+  },
+  "placed": {
+    "w": "placed",
+    "p": "pleɪst",
+    "uk": "pleɪst",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A place is any point, building, area, town, or country. (任何)",
+        "zh": "地方",
+        "ex": [
+          {
+            "en": "...a list of museums and places of interest.",
+            "zh": "…一份博物馆和名胜地的列表。"
+          },
+          {
+            "en": "We're going to a place called Platoro.",
+            "zh": "我们要去一个叫普拉托罗的地方。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "You can use the place to refer to the point, building, area, town, or country that you have already mentioned. (提到过的点、建筑、地区、城镇、国家等)",
+        "zh": "地方",
+        "ex": [
+          {
+            "en": "Except for the remarkably tidy kitchen, the place was a mess.",
+            "zh": "除了异常整洁的厨房外，这个地方一团糟。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "You can refer to somewhere that provides a service, such as a hotel, restaurant, or institution, as a particular kind of place. (旅馆、饭店、机构等某种提供服务的)",
+        "zh": "地方",
+        "ex": [
+          {
+            "en": "He found a bed-and-breakfast place.",
+            "zh": "他找到一个提供住宿带早餐的地方。"
+          },
+          {
+            "en": "My wife and I discovered some superb places to eat.",
+            "zh": "我妻子和我发现了一些很棒的吃饭的地方。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "When something takes place, it happens, especially in a controlled or organized way. (尤指在控制或组织下) 发生;",
+        "zh": "进行",
+        "ex": [
+          {
+            "en": "The discussion took place in a famous villa on the lake's shore.",
+            "zh": "讨论在湖滨一座著名别墅举行。"
+          },
+          {
+            "en": "She wanted Randy's wedding to take place quickly.",
+            "zh": "她想让兰迪的婚礼马上举行。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. place 的过去式和过去分词（放置，安放，使处于某位置或状态）",
+      "adj. 位于某处的，被放置的；名列前茅的，取得名次的"
+    ]
+  },
+  "verspoor": {
+    "w": "verspoor",
+    "miss": true
+  },
+  "disrupts": {
+    "w": "disrupts",
+    "p": "dɪsˈrʌpts",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone or something disrupts an event, system, or process, they cause difficulties that prevent it from continuing or operating in a normal way. 妨碍;",
+        "zh": "扰乱",
+        "ex": [
+          {
+            "en": "Anti-war protesters disrupted the debate.",
+            "zh": "反战示威者们扰乱了辩论。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 扰乱，使……紊乱、瓦解（disrupt 的第三人称单数形式）"
+    ]
   }
 }
