@@ -228841,5 +228841,1203 @@
     "d": [
       "v. 扰乱，使……紊乱、瓦解（disrupt 的第三人称单数形式）"
     ]
+  },
+  "casualties": {
+    "w": "casualties",
+    "p": "ˈkæʒuəltiz",
+    "uk": "ˈkæʒuəltiz",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A casualty is a person who is injured or killed in a war or in an accident.",
+        "zh": "死伤者",
+        "ex": [
+          {
+            "en": "Troops fired on the demonstrators causing many casualties.",
+            "zh": "军队向示威的人群开火，造成不少伤亡。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A casualty of a particular event or situation is a person or a thing that has suffered badly as a result of that event or situation.",
+        "zh": "受害者",
+        "ex": [
+          {
+            "en": "The car industry has been one of the greatest casualties of the recession.",
+            "zh": "汽车工业是经济不景气最大的受害者之一。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Casualty is the part of a hospital where people who have severe injuries or sudden illnesses are taken for emergency treatment.",
+        "zh": "急救室",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 伤亡人员；受害者（casualty 的复数）"
+    ]
+  },
+  "metreweli": {
+    "w": "metreweli",
+    "miss": true
+  },
+  "blaise": {
+    "w": "blaise",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 布莱斯（男子名）"
+    ]
+  },
+  "ambitious": {
+    "w": "ambitious",
+    "p": "æmˈbɪʃəs",
+    "uk": "æmˈbɪʃəs",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Someone who is ambitious has a strong desire to be successful, rich, or powerful.",
+        "zh": "雄心勃勃的",
+        "ex": [
+          {
+            "en": "Chris is so ambitious, so determined to do it all.",
+            "zh": "克里斯是如此雄心勃勃，如此坚决地要把它做完。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "An ambitious idea or plan is on a large scale and needs a lot of work to be carried out successfully.",
+        "zh": "宏大的",
+        "ex": [
+          {
+            "en": "The ambitious project was completed in only nine months.",
+            "zh": "这个宏大的项目在仅仅9个月之内就完成了。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 有抱负的，野心勃勃的；费劲的，艰巨的；热望的"
+    ]
+  },
+  "joined-up": {
+    "w": "joined-up",
+    "p": "ˈdʒɔɪnd ʌp",
+    "uk": "ˈdʒɔɪnd ʌp",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "with all departments or sections communicating efficiently with each other and acting together purposefully and effectively",
+        "zh": "各部门相互有效交流并一致高效行动的",
+        "ex": [
+          {
+            "en": "joined-up government",
+            "zh": ""
+          }
+        ]
+      }
+    ],
+    "d": [
+      "表现出成熟老练的"
+    ]
+  },
+  "sfi": {
+    "w": "sfi",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "abbr. 顺序式燃油喷射（sequential fuel injection）；空间飞行用仪表"
+    ]
+  },
+  "plans’": {
+    "w": "plans’",
+    "miss": true
+  },
+  "moratorium": {
+    "w": "moratorium",
+    "p": "ˌmɔːrəˈtɔːriəm",
+    "uk": "ˌmɒrəˈtɔːriəm",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A moratorium on a particular activity or process is the stopping of it for a fixed period of time, usually as a result of an official agreement.",
+        "zh": "暂停",
+        "ex": [
+          {
+            "en": "The House voted to impose a one-year moratorium on nuclear testing.",
+            "zh": "议会投票要强行暂停核试验一年。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 暂停，中止；（金融/法律）延期偿付，延期履行"
+    ]
+  },
+  "plug": {
+    "w": "plug",
+    "p": "plʌɡ",
+    "uk": "plʌɡ",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A plug on a piece of electrical equipment is a small plastic object with two or three metal pins that fit into the holes of an electric outlet and connects the equipment to the electricity supply.",
+        "zh": "插头",
+        "ex": [
+          {
+            "en": "I used to go around and take every plug out at night.",
+            "zh": "过去我常在夜里巡视一番，拔掉所有的插头。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A plug is an electric outlet.",
+        "zh": "插座",
+        "ex": [
+          {
+            "en": "Then Bob spotted the problem - the plug in the wall hadn't been switched on.",
+            "zh": "然后鲍勃发现了问题——墙上的插座没有打开。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A plug is a thick, circular piece of rubber or plastic that you use to block the hole in a bathtub or sink when it is filled with water. (浴缸、洗涤槽的)",
+        "zh": "塞子",
+        "ex": [
+          {
+            "en": "She put the plug in the sink and filled it with cold water.",
+            "zh": "她用塞子塞住水池，并将其注满冷水。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A plug is a small, round piece of wood, plastic, or wax that is used to block holes. (木头、塑料或腊制的)",
+        "zh": "塞子",
+        "ex": [
+          {
+            "en": "A plug had been inserted in the drill hole.",
+            "zh": "那个钻孔里已经塞上了塞子。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 插头；插座；（洗涤槽或浴缸的）塞子；堵塞物；棉球，药棉；螺钉楔子；（车辆引擎的）火花塞；推销，宣传；（压实的）块，口嚼烟；（婴儿的）橡皮奶头；岩颈；（供移植的）幼苗，草皮；鱼饵；消防栓；疲惫的马",
+      "v. 堵，塞；补足；接电源，插插头；推广，宣传；射击，射杀；艰难地走，埋头于"
+    ]
+  },
+  "pull": {
+    "w": "pull",
+    "p": "pʊl",
+    "uk": "pʊl",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "When you pull something, you hold it firmly and use force in order to move it toward you or away from its previous position. 拉;",
+        "zh": "拔",
+        "ex": [
+          {
+            "en": "They have pulled out patients' teeth unnecessarily.",
+            "zh": "他们毫无必要地拔掉了病人的牙。"
+          },
+          {
+            "en": "Erica was solemn, pulling at her blonde curls.",
+            "zh": "埃丽卡表情严肃，拉扯着她金黄色的卷发。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Pull is also a noun. 拉;",
+        "zh": "拔",
+        "ex": [
+          {
+            "en": "The feather must be removed with a straight, firm pull.",
+            "zh": "羽毛必须笔直地用力一拔才能拔掉。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When you pull an object from a bag, pocket, or cabinet, you put your hand in and bring the object out.",
+        "zh": "掏出",
+        "ex": [
+          {
+            "en": "Jack pulled the slip of paper from his shirt pocket.",
+            "zh": "杰克从衬衣口袋里掏出那张纸条。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When a vehicle, animal, or person pulls a cart or piece of machinery, they are attached to it or hold it, so that it moves along behind them when they move forward.",
+        "zh": "拉",
+        "ex": [
+          {
+            "en": "He pulls a rickshaw, probably the oldest form of human taxi service.",
+            "zh": "他拉一辆黄包车，这可能是最古老形式的人类出租车服务。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 拉，拽；拖动，移走；拔出，抽出；挪动，挣脱；拉开，拉上；牵引（车辆）；吃力地运转；（使车辆）打斜；划（船），划动；（迅速地）穿脱衣服；拉伤，扭伤；扳动，拉（开关）；犯下（罪行），使出（诡计）；吸引，影响；吸引异性；鼓励，为……打气；（把车）停在某处；拆开，拆散；从酒桶中取酒；取消，撤销；深吸烟斗（或烟）（pull at/on）；举止像（某人）；逮捕，拘留；控制（马）的速度；把（球）从前方场地打向外场；（把球）击向左侧（右侧）；打印（草样，校样）；（计算机）拉式检索（数据）；（美橄）侧翼迂回阻挡",
+      "n. 拉，拽；力，引力；吸引力，影响；（对他人的）影响力；艰难攀登；拉伤，扭伤；深吸，大口喝；拉手，拉绳，拉环；性引诱；向左侧（右侧）的一击；草样，校样；null",
+      "【名】  （Pull）（法）皮尔，（德、瑞典）普尔 （人名）"
+    ]
+  },
+  "datacentres": {
+    "w": "datacentres",
+    "miss": true
+  },
+  "people-led’": {
+    "w": "people-led’",
+    "miss": true
+  },
+  "cave": {
+    "w": "cave",
+    "p": "keɪv",
+    "uk": "keɪv",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A cave is a large hole in the side of a cliff or hill, or one that is under the ground.",
+        "zh": "洞穴",
+        "ex": [
+          {
+            "en": "Outside the cave mouth the blackness of night was like a curtain.",
+            "zh": "洞口外面，漆黑的夜晚宛如一块幕布。"
+          }
+        ]
+      },
+      {
+        "pos": "V",
+        "tip": "动词",
+        "en": "to hollow out",
+        "zh": "挖洞",
+        "ex": []
+      },
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "guard or lookout (esp in the phrase keep cave) 守卫;",
+        "zh": "警戒",
+        "ex": []
+      },
+      {
+        "pos": "SENTENCE SUBSTITUTE",
+        "tip": "",
+        "en": "watch out! 当心;",
+        "zh": "提防",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 洞穴，山洞；地窖",
+      "v. 洞穴探险；（在压力下）屈服，屈从；挖洞；塌落",
+      "int. 当心！",
+      "【名】 （Cave）（美、爱）凯夫（人名）"
+    ]
+  },
+  "occupation": {
+    "w": "occupation",
+    "p": "ˌɑːkjuˈpeɪʃn; ˌɑːkjəˈpeɪʃən",
+    "uk": "ˌɒkjuˈpeɪʃn; ˌɒkjəˈpeɪʃən",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Your occupation is your job or profession.",
+        "zh": "职业",
+        "ex": [
+          {
+            "en": "I suppose I was looking for an occupation which was going to be an adventure.",
+            "zh": "我想我那时在寻找一份冒险型职业。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An occupation is something that you spend time doing, either for pleasure or because it needs to be done.",
+        "zh": "消遣",
+        "ex": [
+          {
+            "en": "Parachuting is a dangerous occupation.",
+            "zh": "跳伞是一种危险的消遣。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "The occupation of a country happens when it is entered and controlled by a foreign army.",
+        "zh": "占领",
+        "ex": [
+          {
+            "en": "...the occupation of Poland.",
+            "zh": "…对波兰的占领。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 工作，职业；消遣，业余活动；（尤指军队的）占领，控制；（房屋等地方的）居住，使用",
+      "adj. 仅供土地占有者使用的"
+    ]
+  },
+  "thebes": {
+    "w": "thebes",
+    "p": "θiːbz",
+    "uk": "θiːbz",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "an inner satellite of Jupiter discovered in 1979",
+        "zh": "木卫十四",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 底比斯（古希腊波奥提亚的主要城邦；古埃及尼罗河畔城市，今埃及卢克索一带）"
+    ]
+  },
+  "ambassador": {
+    "w": "ambassador",
+    "p": "æmˈbæsədər",
+    "uk": "æmˈbæsədə(r)",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An ambassador is an important official who lives in a foreign country and represents his or her own country's interests there.",
+        "zh": "大使",
+        "ex": [
+          {
+            "en": "...the German ambassador to Poland.",
+            "zh": "…德国驻波兰大使。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 大使，使节；（体育项目、行业等的）代表人物"
+    ]
+  },
+  "jan": {
+    "w": "jan",
+    "p": "dʒæn",
+    "uk": "dʒæn",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "abbr. 一月（january）",
+      "n. （Jan）人名；（阿富、巴基、印）贾恩；（德、荷、丹、挪、捷、波、俄、瑞典、芬、塞）扬；（英）简；（法、罗）让"
+    ]
+  },
+  "grounds": {
+    "w": "grounds",
+    "p": "ɡraʊndz",
+    "uk": "ɡraʊndz",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "The ground is the surface of the earth.",
+        "zh": "地面",
+        "ex": [
+          {
+            "en": "Forty or fifty women were sitting cross-legged on the ground.",
+            "zh": "四五十个妇女正盘腿坐在地上。"
+          },
+          {
+            "en": "We slid down the roof and dropped to the ground.",
+            "zh": "我们从屋顶滑下来，掉到地上。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "Something that is below ground is under the Earth's surface or under a building. Something that is above ground is on top of the earth's surface. 在地面上/",
+        "zh": "在地面下",
+        "ex": []
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "If you say that something takes place on the ground, you mean it takes place on the surface of the earth and not in the air.",
+        "zh": "在地面上",
+        "ex": [
+          {
+            "en": "Coordinating airline traffic on the ground is as complicated as managing the traffic in the air.",
+            "zh": "协调飞机在地面上的交通和掌控空中交通一样复杂。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "The ground is the soil and rock on the earth's surface.",
+        "zh": "地面土壤和石头",
+        "ex": [
+          {
+            "en": "The ground had eroded.",
+            "zh": "地表已遭腐蚀。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （常用复数）根据，理由，基础；（建筑物周围的）庭园，场地；（特定用途）的场地（如运动场地、渔场）；渣滓，沉淀物（如咖啡渣、茶渣）",
+      "v. （ground 的第三人称单数）把…放在地上；使（飞机等）停飞；把…建立在牢固的基础上；给…上底色；使接地"
+    ]
+  },
+  "reasonable": {
+    "w": "reasonable",
+    "p": "ˈriːz(ə)nəb(ə)l",
+    "uk": "ˈriːznəbl",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you think that someone is fair and sensible you can say that they are reasonable.",
+        "zh": "通情达理的",
+        "ex": [
+          {
+            "en": "He's a reasonable sort of person.",
+            "zh": "他是那种通情达理的人。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "通情达理地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "\"I'm sorry, Andrew,\" she said reasonably.",
+            "zh": "“对不起，安德鲁，”她通情达理地说。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you say that a decision or action is reasonable, you mean that it is fair and sensible. (决定或行动)",
+        "zh": "合理的",
+        "ex": [
+          {
+            "en": "...a perfectly reasonable decision.",
+            "zh": "…一个完全合理的决定。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you say that an expectation or explanation is reasonable, you mean that there are good reasons why it may be correct. (期望或解释)",
+        "zh": "有道理的",
+        "ex": [
+          {
+            "en": "It seems reasonable to expect rapid urban growth.",
+            "zh": "看起来期待城市会飞速发展是有道理的。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 有道理的，合情理的；（人）通情达理的，讲道理的；适度的，合适的；（价格）公道的；还算好的，尚可的；相当大的，（数量）不少的"
+    ]
+  },
+  "hezbollah": {
+    "w": "hezbollah",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "an organization of militant Shiite Muslims based in Lebanon 赫兹布拉派;",
+        "zh": "建于黎巴嫩的激进什叶派穆斯林组织",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. （黎巴嫩）真主党（等于 Hizbollah）"
+    ]
+  },
+  "toilets": {
+    "w": "toilets",
+    "p": "ˈtɔɪlɪts",
+    "uk": "ˈtɔɪlɪts",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A toilet is a large bowl with a seat, or a platform with a hole, which is connected to a water system and which you use when you want to get rid of urine or faeces from your body.",
+        "zh": "抽水马桶",
+        "ex": [
+          {
+            "en": "She made Tina flush the pills down the toilet.",
+            "zh": "她让蒂娜把药丸冲下抽水马桶。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A toilet is a room in a house or public building that contains a toilet.",
+        "zh": "厕所",
+        "ex": [
+          {
+            "en": "She had gone in to use the toilet.",
+            "zh": "她已经去上洗手间了。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "You can say that someone goes to the toilet to mean that they get rid of waste substances from their body, especially when you want to avoid using words that you think may offend people.",
+        "zh": "上厕所",
+        "ex": [
+          {
+            "en": "Although he had been treated with antibiotics, he went to the toilet repeatedly.",
+            "zh": "尽管已经用抗菌素治疗过了，他还是频繁地去洗手间。"
+          },
+          {
+            "en": "I had to go to the toilet, but I didn't want to use that awful outhouse. So I went off in the woods.",
+            "zh": "我不得不上卫生间，但是我不想用那糟糕的户外厕所，所以我到树林里去了。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 厕所，洗手间，卫生间（toilet 的复数）；坐便器，抽水马桶，马桶（toilet 的复数）",
+      "v. 上厕所（toilet 的第三人称单数）；梳妆，梳洗打扮（toilet 的第三人称单数）"
+    ]
+  },
+  "exist": {
+    "w": "exist",
+    "p": "ɪɡˈzɪst",
+    "uk": "ɪɡˈzɪst",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If something exists, it is present in the world as a real thing.",
+        "zh": "存在",
+        "ex": [
+          {
+            "en": "He thought that if he couldn't see something, it didn't exist.",
+            "zh": "他认为如果他看不见某种东西，它就不存在。"
+          },
+          {
+            "en": "Research opportunities exist in a wide range of areas.",
+            "zh": "研究机会存在于广泛的领域中。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "To exist means to live, especially under difficult conditions or with very little food or money. (尤指在困境中)",
+        "zh": "生存",
+        "ex": [
+          {
+            "en": "I was barely existing.",
+            "zh": "我几乎活不下去了。"
+          },
+          {
+            "en": "Some people exist on melons or coconuts for weeks at a time.",
+            "zh": "有些人一度数周靠各种瓜与椰子生存。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 存在，实际上有；持续存在，生存"
+    ]
+  },
+  "candlestick": {
+    "w": "candlestick",
+    "p": "ˈkændlstɪk",
+    "uk": "ˈkændlstɪk",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A candlestick is a narrow object with a hole at the top which holds a candle.",
+        "zh": "烛台",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 烛台；（金融）蜡烛图中的单根价格柱，亦泛指蜡烛图、阴阳线；（《圣经》旧译）灯台"
+    ]
+  },
+  "titled": {
+    "w": "titled",
+    "p": "ˈtaɪtld",
+    "uk": "ˈtaɪtld",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "In Britain, someone who is titled has a title such as \"Lord,\" \"Lady,\" \"Sir,\" or \"Princess\" before their name, showing that they have a high rank in society.",
+        "zh": "有头衔的",
+        "ex": [
+          {
+            "en": "Her mother was a titled lady.",
+            "zh": "她母亲曾是个有爵位的贵夫人。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 有头衔的（尤指有贵族爵位的）；名为……的，题为……的，有标题的（用于书籍、歌曲、文章、影片等作品）",
+      "v. 给……加标题，为……题名，把……称为；授予……称号（title 的过去式和过去分词）"
+    ]
+  },
+  "farthings": {
+    "w": "farthings",
+    "p": "ˈfɑːrðɪŋ",
+    "uk": "ˈfɑːðɪŋ",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "a former British bronze coin, worth a quarter of an old penny, that ceased to be legal tender in 1961 法寻; 英国旧时铜币，币值为1/4便士，1961",
+        "zh": "年被取消",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 法新（英国旧铜币，1961 年起不再流通，币值为四分之一旧便士）；一点儿，极少量；Farthing（人名，法辛）"
+    ]
+  },
+  "ascendance": {
+    "w": "ascendance",
+    "p": "əˈsendəns",
+    "uk": "əˈsendəns",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 上升，升高；权势，优势地位"
+    ]
+  },
+  "aligned": {
+    "w": "aligned",
+    "p": "əˈlaɪnd",
+    "uk": "əˈlaɪnd",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you align yourself with a particular group, you support them because you have the same political aim.",
+        "zh": "与…结盟",
+        "ex": [
+          {
+            "en": "When war broke out, they aligned themselves with the rebel forces.",
+            "zh": "战争爆发以后，他们与叛军结了盟。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you align something, you place it in a certain position in relation to something else, usually parallel to it.",
+        "zh": "使对齐",
+        "ex": [
+          {
+            "en": "A tripod will be useful to align and steady the camera.",
+            "zh": "三脚架会有助于对齐稳住照相机。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. align 的过去式和过去分词：结盟，支持；使成一直线；校准；安放，排列；使一致",
+      "adj. 对齐的，成一直线的，排列整齐的；一致的，赞同的，立场相同的；结盟的；（专业）定向的，取向排列的"
+    ]
+  },
+  "consolidating": {
+    "w": "consolidating",
+    "p": "kənˈsɒlɪdeɪtɪŋ",
+    "uk": "kənˈsɒlɪdeɪtɪŋ",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you consolidate something that you have, for example power or success, you strengthen it so that it becomes more effective or secure.",
+        "zh": "巩固",
+        "ex": [
+          {
+            "en": "The question is: will the junta consolidate its power by force?",
+            "zh": "问题是，这个军政府会通过武力来巩固它的政权吗？"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To consolidate a number of small groups or companies means to make them into one large organization.",
+        "zh": "合并",
+        "ex": [
+          {
+            "en": "Judge Charles Schwartz is giving the state 60 days to disband and consolidate Louisiana's four higher education boards.",
+            "zh": "查尔斯·施瓦茨法官给该州60天解散且合并路易斯安那的4个高等教育委员会。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 巩固，加固；合并，整合"
+    ]
+  },
+  "hardliners": {
+    "w": "hardliners",
+    "p": "ˌhɑːrdˈlaɪnər",
+    "uk": "ˌhɑːdˈlaɪnə(r)",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 强硬路线者，强硬派人物"
+    ]
+  },
+  "mohsen": {
+    "w": "mohsen",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. （Mohsen）人名；（阿拉伯、伊朗）穆赫辛"
+    ]
+  },
+  "mojtaba": {
+    "w": "mojtaba",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. （美、伊朗、英、瑞典）莫吉塔巴（人名）"
+    ]
+  },
+  "khamenei": {
+    "w": "khamenei",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. （Khamenei）人名；（伊朗）哈梅内伊"
+    ]
+  },
+  "rezaei": {
+    "w": "rezaei",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. （Rezaei）人名；（伊朗）礼萨伊"
+    ]
+  },
+  "son": {
+    "w": "son",
+    "p": "sʌn",
+    "uk": "sʌn",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Someone's son is their male child.",
+        "zh": "儿子",
+        "ex": [
+          {
+            "en": "He shared a pizza with his son Laurence.",
+            "zh": "他与他的儿子劳伦斯共吃一个比萨饼。"
+          },
+          {
+            "en": "Sam is the seven-year-old son of Eric Davies.",
+            "zh": "萨姆是埃里克•戴维斯的7岁儿子。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A man, especially a famous man, can be described as a son of the place he comes from. 来自某地的人 (尤指名人)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "...New Orleans's most famous son, Louis Armstrong.",
+            "zh": "…新奥尔良最有名气的人，路易斯•阿姆斯特朗。"
+          }
+        ]
+      },
+      {
+        "pos": "N-VOC",
+        "tip": "称呼名词",
+        "en": "Some people use son as a form of address when they are showing kindness or affection to a boy or a man who is younger than them. 孩子 (用于称呼年龄小于自己的男子)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Don't be frightened by failure, son.",
+            "zh": "不要被失败吓倒了，孩子。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 儿子；孩子（长者对男孩或年轻男子的称呼）；（某国或地区出生并能作其代表的）男性，子；圣子（耶稣基督）（the Son）；（动物的）雄性后代；男性后裔；（某个人、某种影响或某种环境）熏陶出的人；（司铎对男子或男孩的称呼）孩子（my son）",
+      "【名】 （Son）（土、老、柬）松，（法、罗）索恩，（日）存（人名）"
+    ]
+  },
+  "parent": {
+    "w": "parent",
+    "p": "ˈperənt",
+    "uk": "ˈpeərənt",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Your parents are your mother and father.",
+        "zh": "父母亲",
+        "ex": [
+          {
+            "en": "Children need their parents.",
+            "zh": "孩子们需要父母。"
+          },
+          {
+            "en": "This is where a lot of parents go wrong.",
+            "zh": "正是在这一点上许多父母都错了。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "An organization's parent organization is the organization that created it and usually still controls it. 创始的 (组织); 母 (公司)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Each unit including the parent company has its own, local management.",
+            "zh": "每家单位，包括母公司，都有自己的地方管理层。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 父亲（或母亲）；（动植物的）亲代，亲本；母公司，总公司；母体，本体",
+      "v. 做……的父亲（或母亲）；为人父母",
+      "【名】 （Parent）（英、西）帕伦特，（法）帕朗（人名）"
+    ]
+  },
+  "wasn’t": {
+    "w": "wasn’t",
+    "p": "ˈwʌznt",
+    "uk": "ˈwɒznt",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "",
+        "tip": "",
+        "en": "Wasn't is the usual spoken form of \"was not.\" (was not)",
+        "zh": "的常用口语形式",
+        "ex": []
+      }
+    ],
+    "d": [
+      "abbr. 不是，非（was not 的缩略形式）"
+    ]
+  },
+  "tracked": {
+    "w": "tracked",
+    "p": "trækt",
+    "uk": "trækt",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A track is a rough, unpaved road or path. (崎岖不平的)",
+        "zh": "小路",
+        "ex": [
+          {
+            "en": "We set off once more, over a rough mountain track.",
+            "zh": "我们又一次出发了，走在一条崎岖不平的山间小路上。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A track is a piece of ground, often oval-shaped, that is used for races involving running, cars, bicycles, horses, or dogs called greyhounds.",
+        "zh": "跑道",
+        "ex": [
+          {
+            "en": "...the athletics track.",
+            "zh": "…那条运动员跑道。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Railway tracks are the rails that a train travels along.",
+        "zh": "铁轨",
+        "ex": [
+          {
+            "en": "A cow stood on the tracks.",
+            "zh": "一头奶牛站在铁轨上。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A track is one of the songs or pieces of music on a CD, record, or tape. (录制在CD、唱片或磁带上的) 一首歌曲;",
+        "zh": "一首乐曲",
+        "ex": [
+          {
+            "en": "I only like two of the ten tracks on this CD.",
+            "zh": "我只喜欢这张CD上的10首歌曲中的2首。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 有履带的，履带式的；被跟踪的，被追踪的",
+      "v. 跟踪，追踪，追查（track 的过去式和过去分词）"
+    ]
+  },
+  "guns": {
+    "w": "guns",
+    "p": "ɡʌnz",
+    "uk": "ɡʌnz",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 枪，枪支（gun 的复数）；（军事）炮，火炮（gun 的复数）；（美式俚语）臂肌，肱二头肌",
+      "v. 用枪射击（gun 的第三人称单数）；加速（gun 的第三人称单数）"
+    ]
+  },
+  "reliability": {
+    "w": "reliability",
+    "p": "rɪˌlaɪəˈbɪləti",
+    "uk": "rɪˌlaɪəˈbɪləti",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 可靠性；可信度"
+    ]
+  },
+  "reciprocity": {
+    "w": "reciprocity",
+    "p": "ˌresɪˈprɑːsəti; ˌresəˈprɑːsəti",
+    "uk": "ˌresɪˈprɒsəti; ˌresəˈprɒsəti",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Reciprocity is the exchange of something between people or groups of people when each person or group gives or allows something to the other.",
+        "zh": "互惠",
+        "ex": [
+          {
+            "en": "They said they would press for reciprocity with Greece in the issuing of visas.",
+            "zh": "他们说，他们将会对希腊施压，以达成签证发放的互惠。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 互惠，互换"
+    ]
+  },
+  "perceptions": {
+    "w": "perceptions",
+    "p": "pərˈsepʃən",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Your perception of something is the way that you think about it or the impression you have of it. 理解;",
+        "zh": "看法",
+        "ex": [
+          {
+            "en": "He is interested in how our perceptions of death affect the way we live.",
+            "zh": "他对我们的死亡观如何影响我们的生活方式感兴趣。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Someone who has perception realizes or notices things that are not obvious.",
+        "zh": "洞察力",
+        "ex": [
+          {
+            "en": "It did not require a lot of perception to realize the interview was over.",
+            "zh": "不需要很强的洞察力就可以意识到面试结束了。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Perception is the recognition of things using your senses, especially the sense of sight. (尤指通过视觉的)",
+        "zh": "感知",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 观念；看法；理解；感知；知觉；认知（perception 的复数）"
+    ]
+  },
+  "varied": {
+    "w": "varied",
+    "p": "ˈverid",
+    "uk": "ˈveərid",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Something that is varied consists of things of different types, sizes, or qualities.",
+        "zh": "各种各样的",
+        "ex": [
+          {
+            "en": "It is essential that your diet is varied and balanced.",
+            "zh": "重要的是你的饮食应当是多样而平衡的。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 各种各样的，形形色色的；多变的；杂色的",
+      "v. （使）不同，（使）呈现差异；（根据情况而）变化，改变；改变，使……变化（vary 的过去式和过去分词）"
+    ]
+  },
+  "uk-argentina": {
+    "w": "uk-argentina",
+    "miss": true
+  },
+  "usefulness": {
+    "w": "usefulness",
+    "p": "ˈjuːsflnəs",
+    "uk": "ˈjuːsflnəs; ˈjuːsfəlnɪs",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 有用，用处，实用性"
+    ]
+  },
+  "giraffes": {
+    "w": "giraffes",
+    "p": "dʒɪˈrɑːfs; dʒəˈræfs",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 长颈鹿（giraffe 的复数）"
+    ]
   }
 }
