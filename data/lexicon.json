@@ -230039,5 +230039,1366 @@
     "d": [
       "n. 长颈鹿（giraffe 的复数）"
     ]
+  },
+  "sample": {
+    "w": "sample",
+    "p": "ˈsæmp(ə)l",
+    "uk": "ˈsɑːmp(ə)l",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A sample of a substance or product is a small quantity of it that shows you what it is like. 样品;",
+        "zh": "样本",
+        "ex": [
+          {
+            "en": "You'll receive samples of paint, curtains and upholstery.",
+            "zh": "你将收到涂料、窗帘和座套的样品。"
+          },
+          {
+            "en": "We're giving away 2,000 free samples.",
+            "zh": "我们正在赠送2000件免费样品。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A sample of a substance is a small amount of it that is examined and analysed scientifically. (用于检验、分析的)",
+        "zh": "试样",
+        "ex": [
+          {
+            "en": "They took samples of my blood.",
+            "zh": "他们采了我的血样。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A sample of people or things is a number of them chosen out of a larger group and then used in tests or used to provide information about the whole group.",
+        "zh": "抽样",
+        "ex": [
+          {
+            "en": "We based our analysis on a random sample of more than 200 males.",
+            "zh": "我们把我们的分析基于二百多名男性的一组随机抽样。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you sample food or drink, you taste a small amount of it in order to find out if you like it.",
+        "zh": "品尝",
+        "ex": [
+          {
+            "en": "We sampled a selection of different bottled waters.",
+            "zh": "我们品尝了挑选出来的各种瓶装水。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 样本，样品；试用产品，试样；（供科学或医学检测用的）抽样样本；（抽查的）样本，抽选人员；（用于新乐曲中的）选录的歌曲片段",
+      "v. 品尝，尝试（食品、饮料）；体验（活动）；对……作抽样调查；节录，选录（歌曲等，用于其他录音）；确定（模拟信号）瞬时值",
+      "adj. 样品的，实例的",
+      "【名】 （Sample）（美、英、爱尔兰）桑普尔（人名）"
+    ]
+  },
+  "relate": {
+    "w": "relate",
+    "p": "rɪˈleɪt",
+    "uk": "rɪˈleɪt",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If something relates to a particular subject, it concerns that subject.",
+        "zh": "与…有关",
+        "ex": [
+          {
+            "en": "Other recommendations relate to the details of how such data is stored.",
+            "zh": "其他建议与如何存储这种数据的一些细节有关。"
+          }
+        ]
+      },
+      {
+        "pos": "V-RECIP",
+        "tip": "相互动词",
+        "en": "The way that two things relate, or the way that one thing relates to another, is the sort of connection that exists between them. 发生联系;",
+        "zh": "与…相联系",
+        "ex": [
+          {
+            "en": "I don't think he understood the dynamics of how the police and the city administration relate.",
+            "zh": "我认为他不理解警方与市政部门如何发生联系的动态原理。"
+          },
+          {
+            "en": "Trainees should be invited to relate new ideas to their past experiences.",
+            "zh": "应该要求实习生把新想法与他们的以往经历相联系。"
+          }
+        ]
+      },
+      {
+        "pos": "V-RECIP",
+        "tip": "相互动词",
+        "en": "If you can relate to someone, you can understand how they feel or behave so that you are able to communicate with them or deal with them easily.",
+        "zh": "与…息息相通",
+        "ex": [
+          {
+            "en": "He is unable to relate to other people.",
+            "zh": "他不能够与别人沟通。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 联系，使有联系；涉及，关于；叙述，讲述；认同，理解；相处，交往（描述人们如何交谈、相处和对待他人）"
+    ]
+  },
+  "supermarket": {
+    "w": "supermarket",
+    "p": "ˈsuːpərmɑːrkɪt",
+    "uk": "ˈsuːpəmɑːkɪt; ˈsuːpəˌmɑːkət",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A supermarket is a large shop which sells all kinds of food and some household goods.",
+        "zh": "超市",
+        "ex": [
+          {
+            "en": "Most of us do our food shopping in the supermarket.",
+            "zh": "我们大多数人在这家超市采购食品。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 超级市场，超市"
+    ]
+  },
+  "apologises": {
+    "w": "apologises",
+    "p": "əˈpɑːlədʒaɪz",
+    "uk": "əˈpɒlədʒaɪz",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "vi. 道歉，谢罪（apologize 的英式拼写，常与 to sb 或 for sth 连用）"
+    ]
+  },
+  "customers’": {
+    "w": "customers’",
+    "miss": true
+  },
+  "boosting": {
+    "w": "boosting",
+    "p": "ˈbuːstɪŋ",
+    "uk": "ˈbuːstɪŋ",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If one thing boosts another, it causes it to increase, improve, or be more successful.",
+        "zh": "促进",
+        "ex": [
+          {
+            "en": "Lower interest rates can boost the economy by reducing borrowing costs for consumers and businesses.",
+            "zh": "低利率可以通过为消费者和商家降低借贷成本来促进经济发展。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Boost is also a noun.",
+        "zh": "推动力",
+        "ex": [
+          {
+            "en": "It would get the economy going and give us the boost that we need.",
+            "zh": "这会推动经济发展并带给我们所需要的推动力。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If something boosts your confidence or morale, it improves it. 增强 (信心、士气)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "We need a big win to boost our confidence.",
+            "zh": "我们需要一个大的胜利来增强我们的自信心。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Boost is also a noun. (信心、士气的)",
+        "zh": "增强",
+        "ex": [
+          {
+            "en": "It did give me a boost to win such a big event.",
+            "zh": "赢了这么一场大型比赛，的确使我士气大振。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 促进，提高，增强；推进（boost 的现在分词／动名词）",
+      "n. 助推，促进，增强；（工程）升压，加力；（机器学习）提升方法（集成学习方法）；（矿井、隧道通风）局部通风，辅助通风"
+    ]
+  },
+  "arab-led": {
+    "w": "arab-led",
+    "miss": true
+  },
+  "minority": {
+    "w": "minority",
+    "p": "maɪˈnɔːrəti",
+    "uk": "maɪˈnɒrəti",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "If you talk about a minority of people or things in a larger group, you are referring to a number of them that forms less than half of the larger group, usually much less than half.",
+        "zh": "少数",
+        "ex": [
+          {
+            "en": "Local authority child-care provision covers only a tiny minority of working mothers.",
+            "zh": "地方政府提供的儿童保育服务只惠及了极少数上班族母亲们。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If people are in a minority or in the minority, they belong to a group of people or things that form less than half of a larger group.",
+        "zh": "占少数",
+        "ex": [
+          {
+            "en": "Even in the 1960s, politically active students and academics were in a minority.",
+            "zh": "即使是在20世纪60年代，政治上活跃的学生和高校教师也是占少数。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A minority is a group of people of the same race, culture, or religion who live in a place where most of the people around them are of a different race, culture, or religion. 少数民族;",
+        "zh": "信仰其他宗教的少数派",
+        "ex": [
+          {
+            "en": "...the region's ethnic minorities.",
+            "zh": "…这个地区的少数民族。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 少数，少数派；少数民族，少数群体；未成年时期，未成年身份；唯一持不同意见者；（议会）少数党得（或投）的票",
+      "adj. 少数的；少数民族的"
+    ]
+  },
+  "right-wing": {
+    "w": "right-wing",
+    "p": "ˌraɪt ˈwɪŋ",
+    "uk": "ˌraɪt ˈwɪŋ",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A right-wing person or group has conservative or capitalist views. 右翼的;",
+        "zh": "右派的",
+        "ex": [
+          {
+            "en": "...a right-wing government.",
+            "zh": "…一个右翼政府。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "The right wing of a political party consists of the members who have the most conservative or the most capitalist views. 右翼;",
+        "zh": "右派",
+        "ex": [
+          {
+            "en": "...the right wing of the Republican Party.",
+            "zh": "…共和党右翼。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 右翼的；右派的"
+    ]
+  },
+  "confounding": {
+    "w": "confounding",
+    "p": "kənˈfaʊndɪŋ",
+    "uk": "kənˈfaʊndɪŋ",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone or something confounds you, they make you feel surprised or confused, often by showing you that your opinions or expectations of them were wrong. 使吃惊;",
+        "zh": "使困惑",
+        "ex": [
+          {
+            "en": "He momentarily confounded his critics by his cool handling of the hostage crisis.",
+            "zh": "他通过冷静处理人质危机顿时使他的批评者们大吃一惊。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. （confound 的现在分词）使困惑，弄糊涂；使混淆；使惊讶；证明……有错；使（预期）落空；挫败（计划等）",
+      "adj. 令人困惑的，使人糊涂的，费解的",
+      "n. （统计学）混杂（作用）；（实验设计）交络"
+    ]
+  },
+  "usual": {
+    "w": "usual",
+    "p": "ˈjuːʒuəl; ˈjuːʒəl",
+    "uk": "ˈjuːʒuəl; ˈjuːʒəl",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Usual is used to describe what happens or what is done most often in a particular situation. 常见的;",
+        "zh": "平常的",
+        "ex": [
+          {
+            "en": "It is a neighbourhood beset by all the usual inner-city problems.",
+            "zh": "这是个受所有常见市中心区问题所困扰的市区。"
+          },
+          {
+            "en": "After lunch there was a little more clearing up to do than usual.",
+            "zh": "午餐之后有比平常多的清扫工作要做。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "Usual is also a noun. 往常的 (饭食、饮料等)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The stout barman in a bow tie presented himself to take their order. \"Good morning, sir. The usual?\"",
+            "zh": "那位系着领结的粗壮的酒吧男招待走过来请他们点菜。“早上好，先生。跟以往一样？”"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "You use as usual to indicate that you are describing something that normally happens or that is normally the case.",
+        "zh": "和往常一样",
+        "ex": [
+          {
+            "en": "As usual there will be the local and regional elections on June the twelfth.",
+            "zh": "和往常一样，6月12日将举行地方及地区选举。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If something happens as usual, it happens in the way that it normally does, especially when other things have changed.",
+        "zh": "照常",
+        "ex": [
+          {
+            "en": "Surgery was scheduled, but life went on as usual.",
+            "zh": "手术定好了时间，而生活照常继续。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 通常的，惯常的",
+      "n. 常事（the usual）；常喝的饮料（尤指酒）（the usual）"
+    ]
+  },
+  "generational": {
+    "w": "generational",
+    "p": "ˌdʒenəˈreɪʃənl",
+    "uk": "ˌdʒenəˈreɪʃənl; ˌdʒenəˈreɪʃənəl",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Generational means relating to a particular generation, or to the relationship between particular generations. 一代的;",
+        "zh": "两代之间的",
+        "ex": [
+          {
+            "en": "People's lifestyles are usually fixed by generational habits and fashions.",
+            "zh": "人们的生活方式通常取决于那一代的生活习惯和流行时尚。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 一代的；代际的；（计算机）分代的"
+    ]
+  },
+  "towards": {
+    "w": "towards",
+    "p": "tɔːrdz",
+    "uk": "təˈwɔːdz",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "prep. 向，朝着；接近达到（目的）；接近，将近（某一时间）；接近，靠近（某地）；对，关于；（钱）用于"
+    ]
+  },
+  "wwf-australia": {
+    "w": "wwf-australia",
+    "miss": true
+  },
+  "israeli": {
+    "w": "israeli",
+    "p": "ɪzˈreɪli",
+    "uk": "ɪzˈreɪli",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Israeli means belonging or relating to Israel, or to its people or culture. 以色列的; 以色列人的;",
+        "zh": "以色列文化的",
+        "ex": []
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An Israeli is an Israeli citizen, or a person of Israeli origin.",
+        "zh": "以色列人",
+        "ex": []
+      }
+    ],
+    "d": [
+      "adj. 以色列的；以色列人的",
+      "n. 以色列人"
+    ]
+  },
+  "preparing": {
+    "w": "preparing",
+    "p": "prɪˈperɪŋ",
+    "uk": "prɪˈpeərɪŋ",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you prepare something, you make it ready for something that is going to happen.",
+        "zh": "准备",
+        "ex": [
+          {
+            "en": "Two technicians were preparing a videotape recording of last week's programme.",
+            "zh": "两名技师正在准备上周节目的录像。"
+          },
+          {
+            "en": "On average each report requires 1,000 hours to prepare.",
+            "zh": "平均每份报告需要1000个小时来准备。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you prepare for an event or action that will happen soon, you get yourself ready for it or make the necessary arrangements. (为…) 作准备; 准备 (做某事)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The party leadership is using management consultants to help prepare for the next election.",
+            "zh": "该政党的领导层正聘用管理顾问来帮助准备下一次选举。"
+          },
+          {
+            "en": "He had to go back to his hotel and prepare to catch a train for New York.",
+            "zh": "他不得不回宾馆准备赶火车去纽约。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When you prepare food, you get it ready to be eaten, for example, by cooking it. 准备 (食物)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "She made her way to the kitchen, hoping to find someone preparing dinner.",
+            "zh": "她朝厨房走去，希望看到有人在准备晚餐。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 准备（prepare 的现在分词）"
+    ]
+  },
+  "southern": {
+    "w": "southern",
+    "p": "ˈsʌðərn",
+    "uk": "ˈsʌðən",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Southern means in or from the south of a region, state, or country.",
+        "zh": "南部的",
+        "ex": [
+          {
+            "en": "The Everglades National Park stretches across the southern tip of Florida.",
+            "zh": "埃弗格莱兹国家公园一直延伸到佛罗里达州南端。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 在南方的，向南的；南方的；美国南部地区的（Southern）；（风）从南面吹来的",
+      "n. 南方人（Southern）",
+      "【名】 （Southern）（英）萨瑟恩（人名）"
+    ]
+  },
+  "resists": {
+    "w": "resists",
+    "p": "rɪˈzɪsts",
+    "uk": "rɪˈzɪsts",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you resist something such as a change, you refuse to accept it and try to prevent it.",
+        "zh": "抵制",
+        "ex": [
+          {
+            "en": "They resisted our attempts to modernize the distribution of books.",
+            "zh": "他们抵制我们将书籍发行现代化的努力。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you resist someone or resist an attack by them, you fight back against them.",
+        "zh": "反抗",
+        "ex": [
+          {
+            "en": "The man was shot outside his house as he tried to resist arrest.",
+            "zh": "那个男人因为试图拒捕在他住宅外被击中。"
+          },
+          {
+            "en": "When she attempted to cut his nails he resisted.",
+            "zh": "当她试图给他剪指甲时，他反抗了。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you resist doing something, or resist the temptation to do it, you stop yourself from doing it although you would like to do it.",
+        "zh": "抗拒",
+        "ex": [
+          {
+            "en": "Congress should resist the temptation to try quick economic fixes.",
+            "zh": "国会应该抗拒尝试快速经济调整的诱惑。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone or something resists damage of some kind, they are not damaged.",
+        "zh": "抵抗住",
+        "ex": [
+          {
+            "en": "...bodies trained and toughened to resist the cold.",
+            "zh": "…经过锻炼和强化能抵抗寒冷的身体。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. resist 的第三人称单数：阻挡，抵制，拒绝接受；抵抗，反抗，回击；忍住，克制（诱惑等）；耐得住，抵挡"
+    ]
+  },
+  "lebanon": {
+    "w": "lebanon",
+    "p": "ˈlebənɑːn; ˈlebəˌnən",
+    "uk": "ˈlebənən",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 黎巴嫩（西南亚国家，位于地中海东岸）"
+    ]
+  },
+  "disarmament": {
+    "w": "disarmament",
+    "p": "dɪsˈɑːrməmənt",
+    "uk": "dɪsˈɑːməmənt",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Disarmament is the act of reducing the number of weapons, especially nuclear weapons, that a country has. 裁减军备 (尤指核武器)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The goal would be to increase political stability in the region and accelerate the pace of nuclear disarmament.",
+            "zh": "目标会是促进区内政局的稳定并加快核武器裁减的步伐。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 裁减军备"
+    ]
+  },
+  "vows": {
+    "w": "vows",
+    "p": "vaʊz",
+    "uk": "vaʊz",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you vow to do something, you make a serious promise or decision that you will do it.",
+        "zh": "发誓",
+        "ex": [
+          {
+            "en": "While many models vow to go back to college, few do.",
+            "zh": "很多模特儿发誓要重返大学，但几乎无人做到。"
+          },
+          {
+            "en": "I solemnly vowed that someday I would return to live in Europe.",
+            "zh": "我郑重起誓总有一天我要重回欧洲生活。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A vow is a serious promise or decision to do a particular thing.",
+        "zh": "誓言",
+        "ex": [
+          {
+            "en": "I made a silent vow to be more careful in the future.",
+            "zh": "我默默发誓今后要更加小心。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Vows are a particular set of serious promises, such as the promises two people make when they are getting married.",
+        "zh": "誓约",
+        "ex": [
+          {
+            "en": "I took my marriage vows and kept them.",
+            "zh": "我结婚时立下了誓言而且一直信守诺言。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 誓言，誓约（vow 的复数）；婚誓",
+      "v. 发誓；郑重声明（vow 的三单形式）"
+    ]
+  },
+  "colombia’s": {
+    "w": "colombia’s",
+    "miss": true
+  },
+  "tacking": {
+    "w": "tacking",
+    "p": "ˈtækɪŋ",
+    "uk": "ˈtækɪŋ",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A tack or a thumbtack is a short pin with a wide head that you can push with your thumb, especially for a bulletin board.",
+        "zh": "图钉",
+        "ex": [
+          {
+            "en": "...a box of carpet tacks.",
+            "zh": "…一盒地毯钉。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A tack is a short nail with a broad, flat head, especially one that is used for fastening carpets to the floor.",
+        "zh": "平头钉",
+        "ex": [
+          {
+            "en": "...a box of carpet tacks.",
+            "zh": "…一盒地毯钉。"
+          }
+        ]
+      },
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "food, esp when regarded as inferior or distasteful",
+        "zh": "粗劣食品",
+        "ex": []
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you tack something to a surface, you pin it there with tacks or thumbtacks.",
+        "zh": "用平头钉或图钉钉住",
+        "ex": [
+          {
+            "en": "He had tacked this note to her door.",
+            "zh": "他已经把这张便条用图钉钉在了她的门上。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 抢风换舷，迎风换舷，顶风转向（航海）；粗缝，暂缝针脚（缝纫）；定位焊（焊接）；用平头钉固定，紧钉（工艺）",
+      "v. 用平头钉或图钉固定住；粗缝，暂时缝上；附加，添加（常与 on 连用）；抢风转向，改变航向（航海）（均为 tack 的现在分词/动名词）"
+    ]
+  },
+  "requires": {
+    "w": "requires",
+    "p": "rɪˈkwaɪrz",
+    "uk": "rɪˈkwaɪəz",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you require something or if something is required, you need it or it is necessary.",
+        "zh": "需要",
+        "ex": [
+          {
+            "en": "If you require further information, you should consult the registrar.",
+            "zh": "如果你需要进一步的信息，你应该向注册主任咨询。"
+          },
+          {
+            "en": "This isn't the kind of crisis that requires us to drop everything else.",
+            "zh": "这不是需要我们抛下其他一切的那种危机。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If a law or rule requires you to do something, you have to do it.",
+        "zh": "要求",
+        "ex": [
+          {
+            "en": "The rules also require employers to provide safety training.",
+            "zh": "这些规定也要求雇主们提供安全训练。"
+          },
+          {
+            "en": "At least 35 manufacturers have flouted a law requiring prompt reporting of such malfunctions.",
+            "zh": "至少有三十五位制造商已经对要求即刻汇报这类故障的规定嗤之以鼻了。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "vt. 需要；要求（require 的第三人称单数形式）"
+    ]
+  },
+  "peace-building": {
+    "w": "peace-building",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "和平建设"
+    ]
+  },
+  "war’": {
+    "w": "war’",
+    "miss": true
+  },
+  "cutting-edge": {
+    "w": "cutting-edge",
+    "p": "ˌkʌtɪŋ ˈedʒ",
+    "uk": "ˌkʌtɪŋ ˈedʒ",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "If you are at the cutting edge of a particular field of activity, you are involved in its most important or most exciting developments.",
+        "zh": "前沿",
+        "ex": [
+          {
+            "en": "This shipyard is at the cutting edge of world shipbuilding technology.",
+            "zh": "这家造船厂位于世界造船技术的前沿。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Cutting-edge techniques or equipment are the most advanced that there are in a particular field.",
+        "zh": "尖端的",
+        "ex": [
+          {
+            "en": "What we are planning is cutting-edge technology never seen in Australia before.",
+            "zh": "我们正在筹划的是澳大利亚前所未见的尖端技术。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 领先的"
+    ]
+  },
+  "reynolds": {
+    "w": "reynolds",
+    "p": "ˈrenldz",
+    "uk": "ˈren(ə)ldz",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 雷诺兹（英语姓氏）"
+    ]
+  },
+  "behemoth": {
+    "w": "behemoth",
+    "p": "bɪˈhiːməθ; bəˈhiːmɑːθ",
+    "uk": "bɪˈhiːməθ; bəˈhiːmɒθ",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If you refer to something as a behemoth, you mean that it is extremely large, and often that it is unpleasant, inefficient, or difficult to manage. 庞然大物;",
+        "zh": "难以驾驭的事物",
+        "ex": [
+          {
+            "en": "The city is a sprawling behemoth with no heart.",
+            "zh": "这座城市像缺失中心的庞然大物向外延伸。"
+          },
+          {
+            "en": "...his behemoth 1,047 page book.",
+            "zh": "...他那本厚达1,047页的巨著。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 巨兽，庞然大物，巨头；贝希摩斯（《圣经》中的巨兽，常指河马，亦译比蒙）",
+      "adj. 巨大的，高大的"
+    ]
+  },
+  "artists": {
+    "w": "artists",
+    "p": "",
+    "uk": "",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An artist is someone who draws or paints pictures or creates sculptures as a job or a hobby.",
+        "zh": "美术家",
+        "ex": [
+          {
+            "en": "...the studio of a great artist.",
+            "zh": "…一位伟大美术家的工作室。"
+          },
+          {
+            "en": "Each poster is signed by the artist.",
+            "zh": "每张海报都由这位美术家签了名。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An artist is a person who creates novels, poems, films, or other things which can be considered as works of art.",
+        "zh": "文学艺术家",
+        "ex": [
+          {
+            "en": "His books are enormously easy to read, yet he is a serious artist.",
+            "zh": "他的书极易读，然而他却是一位严肃的文学艺术家。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An artist is a performer such as a musician, actor, or dancer.",
+        "zh": "表演艺术家",
+        "ex": [
+          {
+            "en": "...a popular artist who has sold millions of records.",
+            "zh": "…一位卖了上百万张唱片的、受人欢迎的表演艺术家。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 艺术家，设计师（artist 的复数）；（音乐）various artists 群星，合辑（指多位艺术家或歌手共同参与的作品署名用语）"
+    ]
+  },
+  "cellist": {
+    "w": "cellist",
+    "p": "ˈtʃelɪst",
+    "uk": "ˈtʃelɪst",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A cellist is someone who plays the cello.",
+        "zh": "大提琴手",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 大提琴手，大提琴演奏者，大提琴演奏家"
+    ]
+  },
+  "accompanying": {
+    "w": "accompanying",
+    "p": "əˈkʌmpəniɪŋ",
+    "uk": "əˈkʌmpəniɪŋ",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you accompany someone, you go somewhere with them.",
+        "zh": "陪伴",
+        "ex": [
+          {
+            "en": "Ken agreed to accompany me on a trip to Africa.",
+            "zh": "肯同意陪我去非洲旅行。"
+          },
+          {
+            "en": "She was accompanied by her younger brother.",
+            "zh": "她由她的弟弟陪着。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If one thing accompanies another, it happens or exists at the same time, or as a result of it.",
+        "zh": "与…相伴",
+        "ex": [
+          {
+            "en": "This volume of essays was designed to accompany an exhibition in Seattle.",
+            "zh": "这部论文集是为配合西雅图的展览设计的。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you accompany a singer or a musician, you play one part of a piece of music while they sing or play the main tune.",
+        "zh": "为…伴奏",
+        "ex": [
+          {
+            "en": "On Meredith's new recording, Eddie Higgins accompanies her on all but one song.",
+            "zh": "在梅瑞迪斯的新唱片中，艾迪·希金斯为她伴奏了除一首歌以外的所有歌曲。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 陪伴的，随行的；伴随的，附随的，同时发生的",
+      "v. 陪同，随行，陪伴；伴随，与……同时发生；为……伴奏（或伴唱）；附加（accompany 的现在分词）"
+    ]
+  },
+  "diy": {
+    "w": "diy",
+    "p": "ˌdiː aɪ ˈwaɪ",
+    "uk": "ˌdiː aɪ ˈwaɪ",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "DIY is the activity of making or repairing things yourself, especially in your home. DIY is an abbreviation for .",
+        "zh": "自己动手",
+        "ex": [
+          {
+            "en": "He's useless at DIY. He won't even put up a shelf.",
+            "zh": "他的动手能力很差，甚至连搭个架子都不会。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "abbr. 自己动手做（Do It Yourself）"
+    ]
+  },
+  "hans": {
+    "w": "hans",
+    "p": "hæns",
+    "uk": "hæns",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. （Hans）汉斯（人名，常作男性名字，通常大写为 Hans）"
+    ]
+  },
+  "soundtracks": {
+    "w": "soundtracks",
+    "p": "ˈsaʊndtræks",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The soundtrack of a movie is its sound, speech, and music. It is used especially to refer to the music. (电影的)",
+        "zh": "配音",
+        "ex": [
+          {
+            "en": "...the soundtrack to a movie called \"Judgement Night.\"",
+            "zh": "…一部名为《夜惊魂》的电影的配音。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 电影原声，电影配乐，原声带；音轨（soundtrack 的复数）"
+    ]
+  },
+  "industrialised": {
+    "w": "industrialised",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "v. （使）工业化，即建立产业体系并实现工业化（industrialise 的过去式和过去分词，industrialise 等于 industrialize）",
+      "adj. 工业化的，已实现工业化的（英式拼写，美式作 industrialized）"
+    ]
+  },
+  "orchestral": {
+    "w": "orchestral",
+    "p": "ɔːrˈkestrəl",
+    "uk": "ɔːˈkestrəl",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Orchestral means relating to an orchestra and the music it plays.",
+        "zh": "管弦乐的",
+        "ex": [
+          {
+            "en": "...an orchestral concert.",
+            "zh": "…一场管弦音乐会。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 管弦乐的；管弦乐队的"
+    ]
+  },
+  "zimmer’s": {
+    "w": "zimmer’s",
+    "miss": true
+  },
+  "coherent": {
+    "w": "coherent",
+    "p": "koʊˈhɪrənt",
+    "uk": "kəʊˈhɪərənt",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If something is coherent, it is well planned, so that it is clear and sensible and all its parts go well with each other.",
+        "zh": "连贯的",
+        "ex": [
+          {
+            "en": "He has failed to work out a coherent strategy for modernizing the service.",
+            "zh": "他无法想出一个连贯的策略来使该服务现代化。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "连贯性",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The campaign was widely criticized for making tactical mistakes and for a lack of coherence.",
+            "zh": "该运动遭到广泛批评，因其有策略错误且缺乏连贯性。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If someone is coherent, they express their thoughts in a clear and calm way, so that other people can understand what they are saying.",
+        "zh": "条理清楚的",
+        "ex": [
+          {
+            "en": "He's so calm when he answers questions in interviews. I wish I could be that coherent.",
+            "zh": "他如此镇定地回答了访谈中的问题。我希望我也能那样有条不紊。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "条理性",
+        "zh": "",
+        "ex": [
+          {
+            "en": "This was debated eagerly at first, but with diminishing coherence as the champagne took hold.",
+            "zh": "辩论一开始满热烈的，可是上了香槟后，条理性就降低了。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 有条理的，连贯的；说话条理清晰的，易于理解的；团结一致的，凝聚的；（波）相干的，相参的；黏着的，黏连的"
+    ]
+  },
+  "consistent": {
+    "w": "consistent",
+    "p": "kənˈsɪstənt",
+    "uk": "kənˈsɪstənt",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Someone who is consistent always behaves in the same way, has the same attitudes towards people or things, or achieves the same level of success in something.",
+        "zh": "始终如一的",
+        "ex": [
+          {
+            "en": "Becker was never the most consistent of players anyway.",
+            "zh": "贝克尔不管怎么说从来就不是一个很稳定的球员。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "始终如一地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "It's something I have consistently denied.",
+            "zh": "这是我始终否认的事。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If one fact or idea is consistent with another, they do not contradict each other.",
+        "zh": "相符的",
+        "ex": [
+          {
+            "en": "This result is consistent with the findings of Garnett & Tobin.",
+            "zh": "该结果与加尼特和托宾的发现相符合。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "An argument or set of ideas that is consistent is one in which no part contradicts or conflicts with any other part. (论点、观点)",
+        "zh": "前后一致的",
+        "ex": [
+          {
+            "en": "A theory should be internally consistent.",
+            "zh": "一套理论应当内在一致。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 始终如一的，一贯的；持续的，连续的；固守的，坚持的；一致的，吻合的"
+    ]
+  },
+  "ideologically": {
+    "w": "ideologically",
+    "p": "ˌaɪdiəˈlɑːdʒɪkli; ˌɪdiəˈlɑːdʒɪkli",
+    "uk": "ˌaɪdiəˈlɒdʒɪkli",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adv. 思想上，意识形态上"
+    ]
+  },
+  "election’s": {
+    "w": "election’s",
+    "miss": true
+  },
+  "positions": {
+    "w": "positions",
+    "p": "pəˈzɪʃnz",
+    "uk": "pəˈzɪʃnz",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The position of someone or something is the place where they are in relation to other things.",
+        "zh": "位置",
+        "ex": [
+          {
+            "en": "The ship was identified, and its name and position were reported to the Coast Guard.",
+            "zh": "该轮船的身份已得到确认，其名称和位置已报告给了海岸警卫队。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "When someone or something is in a particular position, they are sitting, lying, or arranged in that way.",
+        "zh": "姿势",
+        "ex": [
+          {
+            "en": "It is crucial that the upper back and neck are held in an erect position to give support for the head.",
+            "zh": "重要的是：上背和颈部要挺直以支撑头部，这一点很重要。"
+          },
+          {
+            "en": "Mr. Dambar had raised himself to a sitting position.",
+            "zh": "丹巴先生已坐了起来。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you position something somewhere, you put it there carefully, so that it is in the right place or position.",
+        "zh": "小心放置",
+        "ex": [
+          {
+            "en": "Position the cursor where you want the new margins to begin.",
+            "zh": "将光标放在你所要的新页边空白开端。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Your position in society is the role and the importance that you have in it. (社会)",
+        "zh": "地位",
+        "ex": [
+          {
+            "en": "Adjustment to their changing role and position in society can be painful for some old people.",
+            "zh": "对有些老年人适应他们在社会中不断变化的角色和地位可能是痛苦的。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 位置，地点（position 的复数）；定位；姿势，姿态，体位；职位，岗位；地位，身份；立场，态度，看法；处境，状况；名次，位次；（军事）阵地，军事位置；（体育）场上位置，球员位置；（金融）持仓，仓位",
+      "v. 放置，把……放在合适位置，给……定位（position 的第三人称单数）"
+    ]
+  },
+  "victories": {
+    "w": "victories",
+    "p": "ˈvɪktəriz",
+    "uk": "",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "A victory is a success in a struggle, war, or competition.",
+        "zh": "胜利",
+        "ex": [
+          {
+            "en": "Union leaders are heading for victory in their battle over workplace rights.",
+            "zh": "工会领袖们在争取工作场所权利的斗争中正迈向胜利。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you say that someone has won a moral victory, you mean that although they have officially lost a contest or dispute, they have succeeded in showing they are right about something.",
+        "zh": "精神胜利",
+        "ex": [
+          {
+            "en": "She said her party had won a moral victory.",
+            "zh": "她说她的党已赢得了精神上的胜利。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 胜利，获胜（victory 的复数）"
+    ]
+  },
+  "left’": {
+    "w": "left’",
+    "miss": true
+  },
+  "parties’": {
+    "w": "parties’",
+    "miss": true
   }
 }
