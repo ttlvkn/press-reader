@@ -231400,5 +231400,2139 @@
   "parties’": {
     "w": "parties’",
     "miss": true
+  },
+  "fortnight": {
+    "w": "fortnight",
+    "p": "ˈfɔːrtnaɪt",
+    "uk": "ˈfɔːtnaɪt",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A fortnight is a period of two weeks.",
+        "zh": "两周",
+        "ex": [
+          {
+            "en": "I hope to be back in a fortnight.",
+            "zh": "我希望两周后回来。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 两星期"
+    ]
+  },
+  "sixth": {
+    "w": "sixth",
+    "p": "sɪksθ",
+    "uk": "sɪksθ",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ORD",
+        "tip": "序数词",
+        "en": "The sixth item in a series is the one that you count as number six.",
+        "zh": "第六",
+        "ex": [
+          {
+            "en": "...the sixth round of the World Cup.",
+            "zh": "…世界杯足球赛的第6轮比赛。"
+          }
+        ]
+      },
+      {
+        "pos": "FRACTION",
+        "tip": "分数词",
+        "en": "A sixth is one of six equal parts of something. 1/6",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The company yesterday shed a sixth of its workforce.",
+            "zh": "该公司昨天削减了1/6的劳动力。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 第六，第六个；（比赛或竞赛的）第六名；六分之一；六年级；（音乐）六度音程；六度音；sixth sense：第六感，直觉；sixth form：（英国中学的）六年级，最高年级",
+      "adj. （与 the 连用）第六的，第六个的；六分之一的",
+      "adv. 第六（位）；以第六名"
+    ]
+  },
+  "neso": {
+    "w": "neso",
+    "miss": true
+  },
+  "generators": {
+    "w": "generators",
+    "p": "ˈdʒenəˌretər",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A generator is a machine which produces electricity.",
+        "zh": "发电机",
+        "ex": [
+          {
+            "en": "The house is far from water mains and electricity and relies on its own generators.",
+            "zh": "这座房子远离自来水总管和供电网，依靠自备的发电机。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A generator of something is a person, organization, product, or situation which produces it or causes it to happen.",
+        "zh": "促使…发生的人或事物",
+        "ex": [
+          {
+            "en": "The company has been a very good cash generator.",
+            "zh": "这家公司是台非常出色的赚钱机器。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （电）发电机；（计）生成器；发生器；产生者，促成者，来源（generator 的复数）"
+    ]
+  },
+  "crisis-hit": {
+    "w": "crisis-hit",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj．受危机影响的：指受到经济、政治、社会等方面危机影响的地区、国家或组织。"
+    ]
+  },
+  "shifting": {
+    "w": "shifting",
+    "p": "ˈʃɪftɪŋ",
+    "uk": "ˈʃɪftɪŋ",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Shifting is used to describe something which is made up of parts that are continuously moving and changing position in relation to other parts.",
+        "zh": "不断移动的",
+        "ex": [
+          {
+            "en": "The Croatian town of Ilok is a classic case of shifting populations.",
+            "zh": "伊洛卡的克罗地亚小镇就是人口不停流动的典型例子。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 不断移动的，不断变化的",
+      "v. 移动，转移，挪动；快速移动；转变，改变；变换，更替；改变观点（或态度、做事方式等）；推卸，转嫁（责任）；换（挡）（shift 的现在分词）；去除（污迹等）；销售，出售",
+      "n. 移动，移位"
+    ]
+  },
+  "meteorology": {
+    "w": "meteorology",
+    "p": "ˌmiːtiəˈrɑːlədʒi",
+    "uk": "ˌmiːtiəˈrɒlədʒi",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Meteorology is the study of the processes in the Earth's atmosphere that cause particular weather conditions, especially in order to predict the weather.",
+        "zh": "气象学",
+        "ex": []
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "气象学家",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Meteorologists have predicted mild rains for the next few days.",
+            "zh": "气象学家们已经预测接下来的几天有小雨。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 气象学；气象状态，天气状况"
+    ]
+  },
+  "accessed": {
+    "w": "accessed",
+    "p": "ˈæksest",
+    "uk": "",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If you have access to a building or other place, you are able or allowed to go into it. 进入手段;",
+        "zh": "进入权",
+        "ex": [
+          {
+            "en": "The facilities have been adapted to give access to wheelchair users.",
+            "zh": "这些设施已经过改装，使轮椅使用者们能够进入。"
+          },
+          {
+            "en": "For logistical and political reasons, scientists have only recently been able to gain access to the area.",
+            "zh": "因后勤与政治原因，科学家们直到最近才得以进入该地区。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If you have access to something such as information or equipment, you have the opportunity or right to see it or use it.",
+        "zh": "使用权",
+        "ex": [
+          {
+            "en": "...a Code of Practice that would give patients access to their medical records.",
+            "zh": "…一个给病人们使用自己病历权利的行业守则。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If you have access to a person, you have the opportunity or right to see them or meet them. 接触的机会;",
+        "zh": "接触的权利",
+        "ex": [
+          {
+            "en": "He was not allowed access to a lawyer.",
+            "zh": "他未被允许接触律师。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you access something, especially information held on a computer, you succeed in finding or obtaining it. 获取 (尤其电脑信息)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "You've illegally accessed and misused confidential security files.",
+            "zh": "你已经非法获取并盗用了机密文件。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. （计算机）访问，存取（access 的过去式和过去分词）"
+    ]
+  },
+  "overviews": {
+    "w": "overviews",
+    "p": "",
+    "uk": "",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An overview of a situation is a general understanding or description of it as a whole.",
+        "zh": "概述",
+        "ex": [
+          {
+            "en": "The central section of the book is a historical overview of drug use.",
+            "zh": "本书的中心部分是对药物使用的一个历史概述。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 概述（overview 的复数）"
+    ]
+  },
+  "dolby": {
+    "w": "dolby",
+    "p": "ˈdoʊlbi",
+    "uk": "ˈdɒlbi",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Dolby is a system which reduces the background noise on electronic cassette players.",
+        "zh": "杜比降噪系统",
+        "ex": [
+          {
+            "en": "...a cassette deck equipped with Dolby noise reduction.",
+            "zh": "...一台备有杜比降噪系统的盒式磁带仓。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 杜比（Dolby）：一种降低录音设备背景噪声的专有音频降噪系统及商标，亦指该品牌的声音处理技术；杜比实验室（Dolby Laboratories）的简称；英语姓氏（也用于人名），一般音译为“多尔比”，在雷·杜比（Ray Dolby）等品牌相关人名中多译“杜比”"
+    ]
+  },
+  "crystal": {
+    "w": "crystal",
+    "p": "ˈkrɪst(ə)l",
+    "uk": "ˈkrɪst(ə)l",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A crystal is a small piece of a substance that has formed naturally into a regular symmetrical shape.",
+        "zh": "结晶体",
+        "ex": [
+          {
+            "en": "...salt crystals.",
+            "zh": "…盐的结晶体。"
+          },
+          {
+            "en": "...ice crystals.",
+            "zh": "…冰晶。"
+          }
+        ]
+      },
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Crystal is a transparent rock that is used to make jewellery and ornaments.",
+        "zh": "水晶",
+        "ex": [
+          {
+            "en": "She was wearing a strand of crystal beads.",
+            "zh": "她戴着一串水晶珠子。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Crystal is a high quality glass, usually with patterns cut into its surface.",
+        "zh": "晶质玻璃",
+        "ex": [
+          {
+            "en": "Some of the finest drinking glasses are made from lead crystal.",
+            "zh": "一些最精致的酒杯是用铅晶质玻璃制成的。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 结晶，晶体；水晶；水晶玻璃；（钟表的）石英玻璃保护面，表蒙子",
+      "adj. 晶莹的，清澈透明的",
+      "【名】 （Crystal）（英）克里斯特尔，克丽丝特尔（人名）"
+    ]
+  },
+  "packs": {
+    "w": "packs",
+    "p": "pæks",
+    "uk": "pæks",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "When you pack a bag, you put clothes and other things into it, because you are leaving a place or going on holiday. 打点 (行装)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "When I was 17, I packed my bags and left home.",
+            "zh": "在我17岁的时候，打起行囊离开了家。"
+          },
+          {
+            "en": "I began to pack a few things for the trip.",
+            "zh": "我开始为旅行收拾些东西。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "打包;",
+        "zh": "包装",
+        "ex": [
+          {
+            "en": "She left Frances to finish her packing.",
+            "zh": "她让弗朗西斯把她的行李收拾完。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When people pack things, for example, in a factory, they put them into containers or boxes so that they can be shipped and sold. 包装;",
+        "zh": "把…装箱",
+        "ex": [
+          {
+            "en": "They offered me a job packing boxes in a warehouse.",
+            "zh": "他们为我提供了一份在仓库装箱的工作。"
+          },
+          {
+            "en": "Machines now exist to pack olives in jars.",
+            "zh": "现在有可以把橄榄装进罐里的机器。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "包装;",
+        "zh": "装箱",
+        "ex": [
+          {
+            "en": "The shipping and packing costs are passed along in the item price.",
+            "zh": "运输和装箱费用已经含在单价中了。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. pack 的复数形式：包裹；成包、成盒或成套出售的物品；资料袋；兽群，一群（动物）；背包，驮包",
+      "v. pack 的第三人称单数形式：包装，打包，装箱；塞满，挤满，压紧"
+    ]
+  },
+  "footprint": {
+    "w": "footprint",
+    "p": "ˈfʊtprɪnt",
+    "uk": "ˈfʊtprɪnt",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A footprint is a mark in the shape of a foot that a person or animal makes in or on a surface.",
+        "zh": "脚印",
+        "ex": [
+          {
+            "en": "His footprints were clearly evident in the heavy dust.",
+            "zh": "他的脚印在厚厚的尘土上清晰可见。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 脚印，足迹；占用空间；覆盖区"
+    ]
+  },
+  "speakers": {
+    "w": "speakers",
+    "p": "ˈspikər",
+    "uk": "",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A speaker at a meeting, conference, or other gathering is a person who is making a speech or giving a talk. 演讲者;",
+        "zh": "发言者",
+        "ex": [
+          {
+            "en": "Among the speakers at the gathering was Treasury Secretary Nicholas Brady.",
+            "zh": "在那次聚会上发言的人当中有财政部长尼古拉斯•布雷迪。"
+          },
+          {
+            "en": "Bruce Wyatt will be the guest speaker at next month's meeting.",
+            "zh": "布鲁斯•怀亚特将是下月会议上的特邀发言人。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A speaker of a particular language is a person who speaks it, especially one who speaks it as their first language.",
+        "zh": "说某种语言者",
+        "ex": [
+          {
+            "en": "...in the Ukraine, where a fifth of the population are Russian speakers.",
+            "zh": "…在有五分之一的人口说俄语的乌克兰。"
+          }
+        ]
+      },
+      {
+        "pos": "N-PROPER/N-VOC",
+        "tip": "",
+        "en": "In the legislature or parliament of many countries, the Speaker is the person who is in charge of meetings. (立法机构或议会的)",
+        "zh": "议长",
+        "ex": [
+          {
+            "en": "...the Speaker of the House.",
+            "zh": "…议院议长。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A speaker is a person who is speaking.",
+        "zh": "说话者",
+        "ex": [
+          {
+            "en": "From a simple gesture or the speaker's tone of voice, the Japanese listener gleans the whole meaning.",
+            "zh": "从一个简单的手势或说话者的声调这位日本听者捕捉到全部含义。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. speaker 的复数：（电子）扬声器，音箱，喇叭；发言者，演讲者，演说家；说某种语言的人（尤指母语者）；议长（常大写为 Speaker，议会主持官员）"
+    ]
+  },
+  "atmos": {
+    "w": "atmos",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 大气压（气压单位）；杜比全景声（Dolby Atmos）"
+    ]
+  },
+  "surpringly": {
+    "w": "surpringly",
+    "miss": true
+  },
+  "trimmings": {
+    "w": "trimmings",
+    "p": "ˈtrɪmɪŋz",
+    "uk": "ˈtrɪmɪŋz",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "The trimming on something such as a piece of clothing is the decoration, for example, along its edges, that is in a different colour or material.",
+        "zh": "镶边装饰",
+        "ex": [
+          {
+            "en": "...the lace trimming on her satin nightgown.",
+            "zh": "…她的绸缎睡衣上的花边装饰。"
+          }
+        ]
+      },
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "Trimmings are pieces of something, usually food, which are left over after you have cut what you need. (通常指食物切割后剩下的)",
+        "zh": "零头碎片",
+        "ex": [
+          {
+            "en": "Use the pastry trimmings to decorate the pie.",
+            "zh": "用油酥的零头碎片来装饰馅饼。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （主菜之外的）配菜；泛指与某事物相配的全套额外附加物（常作 all the trimmings）；剪屑，修剪下来的东西；（衣服等的）装饰品、镶边饰物（trimming 的复数）"
+    ]
+  },
+  "congratulations": {
+    "w": "congratulations",
+    "p": "kənˌɡrætʃəˈleɪʃ(ə)nz",
+    "uk": "kənˌɡrætʃəˈleɪʃ(ə)nz",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "CONVENTION",
+        "tip": "习惯表达",
+        "en": "You say \"Congratulations\" to someone in order to congratulate them on something nice that has happened to them or something good that they have done. 祝贺;",
+        "zh": "恭喜",
+        "ex": [
+          {
+            "en": "Congratulations, you have a healthy baby girl.",
+            "zh": "恭喜你，有个健康的千金宝宝！"
+          },
+          {
+            "en": "Congratulations on your interesting article.",
+            "zh": "祝贺你，文章写得很有趣！"
+          }
+        ]
+      },
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "If you offer someone your congratulations, you congratulate them on something nice that has happened to them or on something good that they have done.",
+        "zh": "祝贺的表示",
+        "ex": [
+          {
+            "en": "The club also offers its congratulations to D. Brown on her appointment as president.",
+            "zh": "俱乐部还就布朗被任命为会长一事向她表示了祝贺。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 祝贺，恭喜；贺词，祝词；贺词，祝词（congratulation 的复数形式）"
+    ]
+  },
+  "empty": {
+    "w": "empty",
+    "p": "ˈempti",
+    "uk": "ˈempti",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "An empty place, vehicle, or container is one that has no people or things in it.",
+        "zh": "空的",
+        "ex": [
+          {
+            "en": "The room was bare and empty.",
+            "zh": "房间空荡荡的。"
+          },
+          {
+            "en": "...empty cans of beer.",
+            "zh": "…空啤酒罐。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "An empty gesture, threat, or relationship has no real value or meaning.",
+        "zh": "无实在意义的",
+        "ex": [
+          {
+            "en": "His father had threatened disinheritance, but both men had known it was an empty threat.",
+            "zh": "他父亲威胁要剥夺他的继承权，但是两人都知道这是虚张声势。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you describe a person's life or a period of time as empty, you mean that nothing interesting or valuable happens in it.",
+        "zh": "空虚的",
+        "ex": [
+          {
+            "en": "My life was very hectic but empty before I met him.",
+            "zh": "我的生活在遇见他之前忙碌却空虚。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you feel empty, you feel unhappy and have no energy, usually because you are very tired or have just experienced something upsetting.",
+        "zh": "消沉的",
+        "ex": [
+          {
+            "en": "I feel so empty, my life just doesn't seem worth living any more.",
+            "zh": "我感到非常消沉，我的生活简直好像不值得再过下去了。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 空的；空洞的，无意义的；空虚的；无知的，愚蠢的；无用的，徒劳的",
+      "v. 清空；变空；流入；使失去",
+      "n. 空容器"
+    ]
+  },
+  "foster": {
+    "w": "foster",
+    "p": "ˈfɑːstər",
+    "uk": "ˈfɒstə(r)",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Foster parents are people who officially take a child into their family for a period of time, without becoming the child's legal parents. The child is referred to as their foster child.",
+        "zh": "收养的",
+        "ex": [
+          {
+            "en": "Little Jack was placed with foster parents.",
+            "zh": "小杰克被安置在养父母家。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you foster a child, you take it into your family for a period of time, without becoming its legal parent.",
+        "zh": "收养",
+        "ex": [
+          {
+            "en": "She has since gone on to find happiness by fostering more than 100 children.",
+            "zh": "她此后又通过收养一百多个孩子找到了快乐。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To foster something such as an activity or idea means to help it to develop.",
+        "zh": "促进",
+        "ex": [
+          {
+            "en": "He said that developed countries had a responsibility to foster global economic growth to help new democracies.",
+            "zh": "他说发达国家有一种促进全球经济增长以帮助新兴民主国家的责任。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 促进，培养；领养，收养",
+      "adj. 代养的，寄养的",
+      "【名】 （Foster） 福斯特（人名）"
+    ]
+  },
+  "kennedy": {
+    "w": "kennedy",
+    "p": "ˈkenədi",
+    "uk": "ˈkenədi",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 肯尼迪（姓氏，美国第35任总统）"
+    ]
+  },
+  "lies": {
+    "w": "lies",
+    "p": "laɪz",
+    "uk": "laɪz",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "the INTERNET DOMAIN NAME for",
+        "tip": "",
+        "en": "Libyan Arab Jamahiriya",
+        "zh": "利比亚",
+        "ex": []
+      }
+    ],
+    "d": [
+      "v. （lie 的第三人称单数形式）躺卧或平放；位于，坐落；在于；说谎",
+      "n. 谎言，谎话（lie 的复数）；(Lies) 人名，可音译为莱斯（英）、列斯（塞、芬）、利斯（德）"
+    ]
+  },
+  "anka": {
+    "w": "anka",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 安卡（阿拉伯神话中的一种鸟类）"
+    ]
+  },
+  "fenced": {
+    "w": "fenced",
+    "p": "fenst",
+    "uk": "fenst",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A fence is a barrier between two areas of land, made of wood or wire supported by posts.",
+        "zh": "栅栏",
+        "ex": [
+          {
+            "en": "Villagers say the fence would restrict public access to the hills.",
+            "zh": "村民们说栅栏将限制公众进入山区。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A fence in show jumping or horse racing is an obstacle or barrier that horses have to jump over.",
+        "zh": "障碍物",
+        "ex": [
+          {
+            "en": "The horse fell at the last fence.",
+            "zh": "这匹马在最后一道障碍那里跌倒了。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you fence an area of land, you surround it with a fence.",
+        "zh": "圈起",
+        "ex": [
+          {
+            "en": "The first task was to fence the wood to exclude sheep.",
+            "zh": "第一项任务是要把小树林圈起来使羊进入。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you sit on the fence, you avoid supporting a particular side in a discussion or argument.",
+        "zh": "保持中立",
+        "ex": [
+          {
+            "en": "They are sitting on the fence and refusing to commit themselves.",
+            "zh": "他们保持中立，拒绝明确表态。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 用栅栏（或围墙）围起来的，有围栏的；（常作 fenced in，比喻）受束缚的，受限制的",
+      "v. fence 的过去式和过去分词：用栅栏围起，围住；（fence off 的过去分词）用栅栏隔开；参加击剑"
+    ]
+  },
+  "barbara": {
+    "w": "barbara",
+    "p": "ˈbɑːrbrə",
+    "uk": "ˈbɑːb(ə)rə",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 芭芭拉（女子名）"
+    ]
+  },
+  "mamet": {
+    "w": "mamet",
+    "p": "ˈmæmət",
+    "uk": "ˈmæmɪt",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "马梅特"
+    ]
+  },
+  "mandrell": {
+    "w": "mandrell",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "曼德雷尔（人名）"
+    ]
+  },
+  "newsletter": {
+    "w": "newsletter",
+    "p": "ˈnuːzletər",
+    "uk": "ˈnjuːzletə(r)",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A newsletter is one or more printed sheets of paper containing information about an organization that is sent regularly to its members. (组织等定期印发给其成员的)",
+        "zh": "内部通讯",
+        "ex": [
+          {
+            "en": "The organization now has around 18,000 members who receive a quarterly newsletter.",
+            "zh": "该组织目前约有18000名会员收到内部通讯季刊。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （机构定期寄发给成员的）通讯，简报"
+    ]
+  },
+  "solutions": {
+    "w": "solutions",
+    "p": "səˈlʊʃən",
+    "uk": "",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A solution to a problem or difficult situation is a way of dealing with it so that the difficulty is removed.",
+        "zh": "解决办法",
+        "ex": [
+          {
+            "en": "Although he has sought to find a peaceful solution, he is facing pressure to use greater military force.",
+            "zh": "虽然他已设法寻找一个和平的解决办法，但他正面临着使用更大军事力量的压力。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The solution to a puzzle is the answer to it.",
+        "zh": "谜底",
+        "ex": [
+          {
+            "en": "We invited readers who completed the puzzle to send in their solutions.",
+            "zh": "我们邀请解完谜的读者交出谜底。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A solution is a liquid in which a solid substance has been dissolved.",
+        "zh": "溶液",
+        "ex": [
+          {
+            "en": "...a warm solution of liquid detergent.",
+            "zh": "…液体洗洁精的温热稀释溶液。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （问题、困难等的）解决办法，解决方案；解答，答案；溶液（solution 的复数）；（数学、计算机科学）解"
+    ]
+  },
+  "long-awaited": {
+    "w": "long-awaited",
+    "p": "ˌlɔːŋ əˈweɪtɪd",
+    "uk": "ˌlɒŋ əˈweɪtɪd",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A long-awaited event or thing is one that someone has been waiting for for a long time.",
+        "zh": "等待已久的",
+        "ex": [
+          {
+            "en": "...the long-awaited signing of a peace agreement.",
+            "zh": "...一个期待已久的和平协议的签订。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. （常用于名词前）期待已久的，等待已久的，被期待已久的"
+    ]
+  },
+  "capability": {
+    "w": "capability",
+    "p": "ˌkeɪpəˈbɪləti",
+    "uk": "ˌkeɪpəˈbɪləti; ˌkeɪpəˈbɪlɪti",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "If you have the capability or the capabilities to do something, you have the ability or the qualities that are necessary to do it. 能力;",
+        "zh": "才能",
+        "ex": [
+          {
+            "en": "People experience differences in physical and mental capability depending on the time of day.",
+            "zh": "视一天中的不同时候而定，人们会经历体能和智能上的差异。"
+          }
+        ]
+      },
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "A country's military capability is its ability to fight in a war.",
+        "zh": "军事力量",
+        "ex": [
+          {
+            "en": "Their military capability has gone down because their air force has proved not to be an effective force.",
+            "zh": "他们的军事力量已经削弱了，因为其空军被证明不是一只有战斗力的队伍。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 能力，才能；（国家的）军事力量；计算机性能"
+    ]
+  },
+  "pictures": {
+    "w": "pictures",
+    "p": "ˈpɪktʃərz",
+    "uk": "ˈpɪktʃəz",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A picture consists of lines and shapes that are drawn, painted, or printed on a surface and show a person, thing, or scene.",
+        "zh": "图画",
+        "ex": [
+          {
+            "en": "...drawing a small picture with coloured chalk.",
+            "zh": "…用彩色粉笔画一幅小画。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A picture is a photograph.",
+        "zh": "照片",
+        "ex": [
+          {
+            "en": "The tourists have nothing to do but take pictures of each other.",
+            "zh": "游客们无事可做，只有相互拍照。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Television pictures are the scenes that you see on a television screen. (电视)",
+        "zh": "画面",
+        "ex": [
+          {
+            "en": "...heartrending television pictures of human suffering.",
+            "zh": "…令人心碎的人类受难的电视画面。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To be pictured somewhere, for example, in a newspaper or magazine, means to appear in a photograph or picture. (在报纸、杂志上)",
+        "zh": "登载照片",
+        "ex": [
+          {
+            "en": "The golfer is pictured on many of the front pages, kissing his trophy as he holds it aloft.",
+            "zh": "这位高尔夫球手高举奖杯亲吻的照片被刊登在许多报纸的头版上。"
+          },
+          {
+            "en": "...a woman who claimed she had been pictured dancing with a celebrity in a nightclub.",
+            "zh": "…一位声称自己和一位名人在夜总会跳舞的照片被刊登的女人。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 图片，照片，图画，绘画作品（picture 的复数）；电视画面；（英式，非正式） the pictures：电影院或电影",
+      "v. 画，描绘；设想，想象；用图表示（picture 的第三人称单数）"
+    ]
+  },
+  "glimpse": {
+    "w": "glimpse",
+    "p": "ɡlɪmps",
+    "uk": "ɡlɪmps",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If you get a glimpse of someone or something, you see them very briefly and not very well.",
+        "zh": "一瞥",
+        "ex": [
+          {
+            "en": "Some of the fans had waited 24 hours outside the hotel to catch a glimpse of their heroine.",
+            "zh": "某些追星族为了一睹女杰的风采已在宾馆外守候了24小时。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you glimpse someone or something, you see them very briefly and not very well.",
+        "zh": "瞥见",
+        "ex": [
+          {
+            "en": "She glimpsed a group of people standing on the bank of a river.",
+            "zh": "她瞥见一群人站在河岸上。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A glimpse of something is a brief experience of it or an idea about it that helps you understand or appreciate it better.",
+        "zh": "初步的感受",
+        "ex": [
+          {
+            "en": "As university campuses become increasingly multiethnic, they offer a glimpse of the conflicts society will face tomorrow.",
+            "zh": "大学校园种族群体日趋多样化，使人们初步感受到未来社会面临的诸多冲突。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 一瞥，一看；短暂的感受，短暂的体验",
+      "v. 瞥见；开始理解；闪烁，隐约出现"
+    ]
+  },
+  "scan": {
+    "w": "scan",
+    "p": "skæn",
+    "uk": "skæn",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "When you scan written material, you look through it quickly in order to find important or interesting information.",
+        "zh": "浏览",
+        "ex": [
+          {
+            "en": "She scanned the advertisement pages of the newspapers.",
+            "zh": "她浏览了报纸的广告页。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "Scan is also a noun.",
+        "zh": "浏览",
+        "ex": [
+          {
+            "en": "I just had a quick scan through your book again.",
+            "zh": "我刚刚把你的书又作了一次浏览。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "When you scan a place or group of people, you look at it carefully, usually because you are looking for something or someone.",
+        "zh": "仔细察看",
+        "ex": [
+          {
+            "en": "The officer scanned the room.",
+            "zh": "警察仔细察看了那个房间。"
+          },
+          {
+            "en": "She was nervous and kept scanning the crowd for Paul.",
+            "zh": "她很紧张，一直在人群中寻找保罗。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If people scan something such as luggage, they examine it using a machine that can show or find things inside it that cannot be seen from the outside. (用机器) 扫描 (行李等)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Their approach is to scan every checked-in bag with a bomb detector.",
+            "zh": "他们的做法是用炸弹探测器扫描每一个办理了登机手续的箱包。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "vt. 细看，审视；粗略看，浏览；扫描检查（物体或身体部位等）；（机器或计算机程序）扫描，察看；将（文件、照片等）扫描进计算机；（用声呐或雷达）扫描，扫掠；（诗）符合格律，韵节合拍；用（光束）扫描；电视扫描",
+      "n. 快速查阅，浏览；（医疗）扫描检查；扫描图；胎儿扫描检查"
+    ]
+  },
+  "telescope’s": {
+    "w": "telescope’s",
+    "miss": true
+  },
+  "murphy": {
+    "w": "murphy",
+    "p": "ˈmɜːrfi",
+    "uk": "ˈmɜːfi",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. （非正式或方言）马铃薯，土豆（复数 murphies）；（Murphy）墨菲（英、葡、瑞典姓氏，亦作人名）"
+    ]
+  },
+  "brenner": {
+    "w": "brenner",
+    "p": "ˈbrenər",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 布伦纳风；喷嘴，烧嘴",
+      "n. （Brenner）人名；（德、英、葡、瑞典、俄、罗、捷、匈）布伦纳；（法）布雷内"
+    ]
+  },
+  "named": {
+    "w": "named",
+    "p": "neɪmd",
+    "uk": "nemd",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The name of a person, place, or thing is the word or group of words that is used to identify them.",
+        "zh": "名字",
+        "ex": [
+          {
+            "en": "\"What's his name?\"—\"Peter.\"",
+            "zh": "“他叫什么名字？”—“彼得。”"
+          },
+          {
+            "en": "I don't even know if Sullivan's his real name.",
+            "zh": "我甚至不知道沙利文是不是他的真名。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When you name someone or something, you give them a name, usually at the beginning of their life.",
+        "zh": "给…取名",
+        "ex": [
+          {
+            "en": "My mother insisted on naming me Horace.",
+            "zh": "我母亲执意给我取名叫霍勒斯。"
+          },
+          {
+            "en": "...a man named John T. Benson.",
+            "zh": "…一个叫约翰·T·本森的男子。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you name someone or something after another person or thing, you give them the same name as that person or thing. 以 (某人或某物的名字)",
+        "zh": "命名",
+        "ex": [
+          {
+            "en": "Why haven't you named any of your sons after yourself?",
+            "zh": "为什么你没用你名字给你儿子中的任何一个命名？"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you name someone, you identify them by stating their name.",
+        "zh": "说出…的名称",
+        "ex": [
+          {
+            "en": "It's nearly thirty years since a journalist was jailed for refusing to name a source.",
+            "zh": "一名记者因拒绝说出消息来源而入狱已近三十年了。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 命名的，名叫……的，被命名为……的；指定的，被指名的，非匿名的",
+      "v. name 的过去式和过去分词；给……取名，命名；以……命名；称呼，叫出……的名字；确定，说定（价格、时间、数额等）；任命，提名；提及，引述；（英国下议院议长）点名开除……的议员身份"
+    ]
+  },
+  "mom": {
+    "w": "mom",
+    "p": "mɑːm",
+    "uk": "mɒm",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-FAMILY",
+        "tip": "家庭成员名词",
+        "en": "Your mom is your mother.",
+        "zh": "妈妈",
+        "ex": [
+          {
+            "en": "We waited for Mom and Dad to get home.",
+            "zh": "我们等着爸爸妈妈回家。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 妈妈，母亲（非正式，主要用于北美英语；作称呼语时常大写为 Mom）；soccer mom：足球妈妈（北美文化用语，指非常重视子女休闲活动、常亲自开车接送孩子参加体育活动的母亲）；（Mom）人名（柬埔寨音译“蒙”）"
+    ]
+  },
+  "self-described": {
+    "w": "self-described",
+    "p": "ˌself dɪˈskraɪbd",
+    "uk": "ˌself dɪˈskraɪbd",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj. 自我描述的"
+    ]
+  },
+  "vilification": {
+    "w": "vilification",
+    "p": "ˌvɪlɪfɪˈkeɪʃn",
+    "uk": "ˌvɪlɪfɪˈkeɪʃn",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 诽谤，中伤，污蔑"
+    ]
+  },
+  "medicaid": {
+    "w": "medicaid",
+    "p": "ˈmedɪkeɪd; ˈmedɪˌkeɪd",
+    "uk": "ˈmedɪkeɪd",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "In the United States, Medicaid is a government programme that helps to pay medical costs for people. (美国)",
+        "zh": "医疗补助署",
+        "ex": [
+          {
+            "en": "For her medical care, the family was forced to turn to Medicaid.",
+            "zh": "为了她的医疗，家人被迫求助于医疗补助署。"
+          },
+          {
+            "en": "Some doctors won't accept Medicaid patients.",
+            "zh": "一些医生不接待医疗补助署的病人。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （美）医疗补助计划"
+    ]
+  },
+  "ohio’s": {
+    "w": "ohio’s",
+    "miss": true
+  },
+  "assault": {
+    "w": "assault",
+    "p": "əˈsɔːlt",
+    "uk": "əˈsɔːlt",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An assault by an army is a strong attack made on an area held by the enemy.",
+        "zh": "猛攻",
+        "ex": [
+          {
+            "en": "The rebels are poised for a new assault on the government garrisons.",
+            "zh": "叛乱分子作好了对政府卫戍部队的新一轮猛攻的准备。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Assault weapons such as rifles are intended for soldiers to use in battle rather than for purposes such as hunting. 用于战争的 (武器)",
+        "zh": "",
+        "ex": []
+      },
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "An assault on a person is a physical attack on them.",
+        "zh": "袭击",
+        "ex": [
+          {
+            "en": "The attack is one of a series of savage sexual assaults on women in the university area.",
+            "zh": "这次袭击是一系列在大学区对女性的野蛮性侵犯之一。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To assault someone means to physically attack them.",
+        "zh": "袭击",
+        "ex": [
+          {
+            "en": "The gang assaulted him with iron bars.",
+            "zh": "该团伙用铁棒袭击了他。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （军事）袭击，攻击；人身攻击，侵犯人身（罪）；抨击；闯关，冲击（难关）",
+      "v. 袭击，殴打；使（感官）难受"
+    ]
+  },
+  "backward": {
+    "w": "backward",
+    "p": "ˈbækwərd",
+    "uk": "ˈbækwəd",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A backward movement or look is in the direction that your back is facing.",
+        "zh": "向后的",
+        "ex": [
+          {
+            "en": "He unlocked the door of apartment two and disappeared inside after a backward glance at Larry.",
+            "zh": "他打开2号公寓的门锁，向后瞥了拉里一眼之后走进去就不见了。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If someone takes a backward step or a step backward, they do something that does not change or improve their situation, but causes them to go back a stage.",
+        "zh": "退步的",
+        "ex": [
+          {
+            "en": "The current U.S. farm bill, however, is a big step backward.",
+            "zh": "然而，目前的美国农业法却倒退了一大步。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A backward country or society does not have modern industries and machines.",
+        "zh": "落后的",
+        "ex": [
+          {
+            "en": "We need to accelerate the pace of change in our backward country.",
+            "zh": "我们需要在我们这个落后的国家加快变革的步伐。。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A backward child has difficulty in learning. (后进的)",
+        "zh": "学习",
+        "ex": [
+          {
+            "en": "...research into teaching techniques to help backward children.",
+            "zh": "…对帮助后进生的教学技巧的研究。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 向后的，朝后的；倒退的；落后的；迟钝的",
+      "adv. 向后，朝后（=backwards）；反向地，逆向地（=backwards）；向过去（=backwards）；倒退地，退步地（=backwards）",
+      "n. 后面（或过去）的部分",
+      "【名】 （Backward）（美、俄）巴克克华尔德（人名）"
+    ]
+  },
+  "unraveling": {
+    "w": "unraveling",
+    "p": "ʌnˈrævlɪŋ",
+    "uk": "ʌnˈrævlɪŋ",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you unravel something that is knotted, woven, or knitted, or if it unravels, it becomes one straight piece again or separates into its different threads. 解开;",
+        "zh": "拆散",
+        "ex": [
+          {
+            "en": "He could unravel a knot that others wouldn't even attempt.",
+            "zh": "他能解开其他人甚至不敢尝试的绳结。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you unravel a mystery or puzzle, or it unravels, it gradually becomes clearer until you can work out the answer to it.",
+        "zh": "揭开",
+        "ex": [
+          {
+            "en": "A young mother has flown to Iceland to unravel the mystery of her husband's disappearance.",
+            "zh": "一个年轻母亲已飞到冰岛，去揭开她丈夫失踪之谜。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 解开，拆散（unravel 的现在分词/动名词）；阐明，弄清；解决；（局面、制度、计划等）瓦解，崩溃",
+      "n. （制度、协议、计划等的）瓦解，崩溃"
+    ]
+  },
+  "prevent": {
+    "w": "prevent",
+    "p": "prɪˈvent",
+    "uk": "prɪˈvent",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To prevent something means to ensure that it does not happen.",
+        "zh": "预防",
+        "ex": [
+          {
+            "en": "These methods prevent pregnancy.",
+            "zh": "这些方法预防怀孕。"
+          },
+          {
+            "en": "Further treatment will prevent cancer from developing.",
+            "zh": "进一步治疗将预防癌症恶化。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "预防",
+        "zh": "",
+        "ex": [
+          {
+            "en": "...the prevention of heart disease.",
+            "zh": "…心脏病的预防。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To prevent someone from doing something means to make it impossible for them to do it.",
+        "zh": "阻止",
+        "ex": [
+          {
+            "en": "He said this would prevent companies from creating new jobs.",
+            "zh": "他说这将阻止各公司创造新的职位。"
+          },
+          {
+            "en": "Its nationals may be prevented from leaving the country.",
+            "zh": "其公民可能会被阻止离开该国。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 阻止，阻碍；防止，预防；设置障碍"
+    ]
+  },
+  "uniform": {
+    "w": "uniform",
+    "p": "ˈjuːnɪfɔːrm",
+    "uk": "ˈjuːnɪfɔːm",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "A uniform is a special set of clothes which some people, for example soldiers or the police, wear to work in and which some children wear in school.",
+        "zh": "制服",
+        "ex": [
+          {
+            "en": "The police wear dark blue uniforms.",
+            "zh": "警察穿深蓝色制服。"
+          },
+          {
+            "en": "Felipe was in uniform for the parade.",
+            "zh": "费利佩穿着游行服装。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If something is uniform, it does not vary, but is even and regular throughout.",
+        "zh": "一致的",
+        "ex": [
+          {
+            "en": "Cut down between the bones so that all the chops are of uniform size.",
+            "zh": "在骨头之间砍削，使所有的排骨大小一致。"
+          },
+          {
+            "en": "All flowing water, though it appears to be uniform, is actually divided into extensive inner surfaces, or layers, moving against one another.",
+            "zh": "所有流水尽管看起来是一样的，实际上是分成了大量相互碰撞的内在表层。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "一致性",
+        "zh": "",
+        "ex": [
+          {
+            "en": "...the caramel that was used to maintain uniformity of colour in the brandy.",
+            "zh": "…为保持白兰地色泽一致而添加的焦糖。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you describe a number of things as uniform, you mean that they are all the same.",
+        "zh": "同样的",
+        "ex": [
+          {
+            "en": "Along each wall stretched uniform green metal filing cabinets.",
+            "zh": "沿每堵墙摆放着清一色的绿色金属档案柜。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 制服，校服；穿制服的警官；（某一群体的人穿的）典型服装，特有服装；（无线电通讯）字母 U 的代码",
+      "adj. 全部相同的，始终如一的；制服式的",
+      "v. 使一致；使穿制服"
+    ]
+  },
+  "inherit": {
+    "w": "inherit",
+    "p": "ɪnˈherɪt",
+    "uk": "ɪnˈherɪt; ɪnˈherət",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you inherit money or property, you receive it from someone who has died. 继承 (财产)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "He has no son to inherit his land.",
+            "zh": "他没有儿子来继承他的土地。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you inherit something such as a task, problem, or attitude, you get it from the people who used to have it, for example, because you have taken over their job or been influenced by them. 接手;",
+        "zh": "接任",
+        "ex": [
+          {
+            "en": "The Endara government inherited an impossibly difficult situation from its predecessors.",
+            "zh": "恩达拉政府从其前任手里接过了一个极为困难的局面。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you inherit a characteristic or quality, you are born with it, because your parents or ancestors also had it. 经遗传而得 (特征、品质等)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "We inherit from our parents many of our physical characteristics.",
+            "zh": "我们从父母的遗传中得到许多体貌特征。"
+          },
+          {
+            "en": "Her children have inherited her love of sports.",
+            "zh": "她的孩子们从她那里继承了对体育运动的爱好。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 继承（遗产）；经遗传获得（品质、身体特征等）；接手，承担；接收（前所有者的事物）；（尤作圣经翻译和典故用语）得到"
+    ]
+  },
+  "polarised": {
+    "w": "polarised",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "v. polarise 的过去式和过去分词：使（人、群体、观点等）分化成相互对立的两派；（群体、舆论等）两极分化（英式拼写；美式作 polarized）。",
+      "adj. 两极分化的，尖锐对立的；（物理、光学、工程）偏振的，极化的；有极性的（如电容器）。"
+    ]
+  },
+  "odds": {
+    "w": "odds",
+    "p": "ɑːdz",
+    "uk": "ɒdz",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "You refer to how likely something is to happen as the odds that it will happen.",
+        "zh": "可能性",
+        "ex": [
+          {
+            "en": "What are the odds of finding a parking space right outside the door?",
+            "zh": "就在门外找到一个停车位的可能性有多大？"
+          }
+        ]
+      },
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "In betting, odds are expressions with numbers such as \"10 to 1\" and \"7 to 2\" that show how likely something is thought to be, for example, how likely a particular horse is to lose or win a race. (赌博中的)",
+        "zh": "赔率",
+        "ex": [
+          {
+            "en": "We are offering odds of 6-1 on the fight ending in a knockout.",
+            "zh": "我们以6比1的赔率赌该拳击赛以击倒告终。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If someone is at odds with someone else, or if two people are at odds, they are disagreeing or arguing with each other. (与某人)",
+        "zh": "不合",
+        "ex": [
+          {
+            "en": "He was at odds with the boss.",
+            "zh": "他与老板不合。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you say that the odds are against something or someone, you mean that they are unlikely to succeed. (某人、某事物)",
+        "zh": "不大可能成功",
+        "ex": [
+          {
+            "en": "He reckons the odds are against the plan going ahead.",
+            "zh": "他认为该计划不太可能进行下去。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （事物发生的）可能性，机会；困难，不利条件；投注赔率；（力量、权力或资源上的）优势"
+    ]
+  },
+  "eisenkot": {
+    "w": "eisenkot",
+    "miss": true
+  },
+  "gadi": {
+    "w": "gadi",
+    "p": "ˈɡʌdɪ",
+    "uk": "ˈɡʌdɪ",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. （Gadi）人名；（以）加迪"
+    ]
+  },
+  "netanyahu’s": {
+    "w": "netanyahu’s",
+    "miss": true
+  },
+  "foreigners": {
+    "w": "foreigners",
+    "p": "ˈfɔːrənərz",
+    "uk": "ˈfɒrənəz",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A foreigner is someone who belongs to a country that is not your own.",
+        "zh": "外国人",
+        "ex": [
+          {
+            "en": "They are discouraged from becoming close friends with foreigners.",
+            "zh": "他们被劝不要同外国人成为密友。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 外国人；外地人；外人（foreigner 的复数）"
+    ]
+  },
+  "hostage": {
+    "w": "hostage",
+    "p": "ˈhɑːstɪdʒ",
+    "uk": "ˈhɒstɪdʒ",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A hostage is someone who has been captured by a person or organization and who may be killed or injured if people do not do what that person or organization demands.",
+        "zh": "人质",
+        "ex": [
+          {
+            "en": "It is hopeful that two hostages will be freed in the next few days.",
+            "zh": "两名人质有望在几天后获释。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If someone is taken hostage or is held hostage, they are captured and kept as a hostage.",
+        "zh": "将某人扣作人质",
+        "ex": [
+          {
+            "en": "He was taken hostage while on his first foreign assignment as a television journalist.",
+            "zh": "他第一次作为电视记者出国采访时就被扣作人质。"
+          }
+        ]
+      },
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "If you say you are hostage to something, you mean that your freedom to take action is restricted by things that you cannot control.",
+        "zh": "受到…的限制",
+        "ex": [
+          {
+            "en": "Wine growers say they've been held hostage to the interests of cereal farmers.",
+            "zh": "葡萄酒制造商们说他们已被谷物种植者的利益所左右。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 人质"
+    ]
+  },
+  "restive": {
+    "w": "restive",
+    "p": "ˈrestɪv",
+    "uk": "ˈrestɪv",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you are restive, you are impatient, bored, or dissatisfied. 不耐烦的; 感到厌烦的;",
+        "zh": "不满的",
+        "ex": [
+          {
+            "en": "The audience grew restive.",
+            "zh": "观众变得不耐烦了。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 难驾驭的；焦躁不安的，不耐烦的；（马）倔头倔脑不肯往前的，停下闹别扭的"
+    ]
+  },
+  "balochistan": {
+    "w": "balochistan",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "俾路支斯坦（巴基斯坦城市）"
+    ]
+  },
+  "separatists": {
+    "w": "separatists",
+    "p": "ˈseprətɪsts",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Separatist organizations and activities within a country involve members of a group of people who want to establish their own separate government or are trying to do so. 分裂主义的;",
+        "zh": "独立主义的",
+        "ex": [
+          {
+            "en": "Spanish police say they have arrested ten people suspected of being members of the Basque separatist movement.",
+            "zh": "西班牙警方说，他们已经逮捕了10名巴斯克独立运动的嫌疑分子。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Separatists are people who want their own separate government or are involved in separatist activities.",
+        "zh": "独立主义者",
+        "ex": [
+          {
+            "en": "The army has come under attack by separatists.",
+            "zh": "军队遭到独立分子的袭击。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 分离主义分子；分离派（separatist 的复数）"
+    ]
+  },
+  "insurgency": {
+    "w": "insurgency",
+    "p": "ɪnˈsɜːrdʒənsi",
+    "uk": "ɪnˈsɜːdʒənsi",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "An insurgency is a violent attempt to oppose a country's government carried out by citizens of that country.",
+        "zh": "暴动",
+        "ex": [
+          {
+            "en": "Extra troops have been sent to combat the insurgency in the north of the country.",
+            "zh": "更多的部队被派遣去平息北部的叛乱。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 叛乱；暴动；叛乱状态"
+    ]
+  },
+  "ideology": {
+    "w": "ideology",
+    "p": "ˌaɪdiˈɑːlədʒi",
+    "uk": "ˌaɪdiˈɒlədʒi",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "An ideology is a set of beliefs, especially the political beliefs on which people, parties, or countries base their actions.",
+        "zh": "意识形态",
+        "ex": [
+          {
+            "en": "...capitalist ideology.",
+            "zh": "…资本主义意识形态。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 意识形态，思想体系；观念学；空想"
+    ]
+  },
+  "cinematic": {
+    "w": "cinematic",
+    "p": "ˌsɪnəˈmætɪk",
+    "uk": "ˌsɪnəˈmætɪk; ˌsɪnɪˈmætɪk",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Cinematic means relating to films made for cinemas.",
+        "zh": "电影的",
+        "ex": [
+          {
+            "en": "...a cinematic masterpiece.",
+            "zh": "…一部电影杰作。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 电影的，影片的；电影般的，富有电影感的"
+    ]
+  },
+  "literally": {
+    "w": "literally",
+    "p": "ˈlɪtərəli",
+    "uk": "ˈlɪtərəli",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "You can use literally to emphasize an exaggeration. Some careful speakers of English think that this use is incorrect.",
+        "zh": "真地",
+        "ex": [
+          {
+            "en": "We've got to get the economy under control or it will literally eat us up.",
+            "zh": "我们必须控制住经济，否则它真地就会把我们困住。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "You use literally to emphasize that what you are saying is true, even though it seems exaggerated or surprising.",
+        "zh": "确实地",
+        "ex": [
+          {
+            "en": "Putting on an opera is a tremendous enterprise involving literally hundreds of people.",
+            "zh": "上演一台话剧是一项巨大的事业，它确实要几百个人参与。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "If a word or expression is translated literally, its most simple or basic meaning is translated.",
+        "zh": "字面上地",
+        "ex": [
+          {
+            "en": "The word \"volk\" translates literally as \"folk.\"",
+            "zh": "“”这个词照字面意思翻译为“”。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adv. 按照字面意义地，逐字地；真正地，确实地；（用于夸张地强调）简直"
+    ]
+  },
+  "versions": {
+    "w": "versions",
+    "p": "ˈvɜːrʒ(ə)nz",
+    "uk": "ˈvɜːʃ(ə)nz",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A version of something is a particular form of it in which some details are different from earlier or later forms. 版本;",
+        "zh": "变体",
+        "ex": [
+          {
+            "en": "...an updated version of his bestselling book.",
+            "zh": "…他这本畅销书的一个最新版本。"
+          },
+          {
+            "en": "Ludo is a version of an ancient Indian racing game.",
+            "zh": "“鲁多游戏”是一种古代印度竞赛游戏的变体。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Someone's version of an event is their own description of it, especially when it is different from other people's. (某人对某事有别于他人的)",
+        "zh": "说法",
+        "ex": [
+          {
+            "en": "Some former hostages contradicted the official version of events.",
+            "zh": "一些以前的人质反驳了官方对这些事件的说法。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 版本，变体；说法；译本；改编本（version 的复数）",
+      "v. 为……制作新版本（version 的第三人称单数）"
+    ]
+  },
+  "reflect": {
+    "w": "reflect",
+    "p": "rɪˈflekt",
+    "uk": "rɪˈflekt",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If something reflects an attitude or situation, it shows that the attitude or situation exists or it shows what it is like. 反映; 表现;",
+        "zh": "显示",
+        "ex": [
+          {
+            "en": "A newspaper report seems to reflect the view of most members of Congress.",
+            "zh": "报纸的一篇报导似乎反映了国会多数议员的观点。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "When light, heat, or other rays reflect off a surface or when a surface reflects them, they are sent back from the surface and do not pass through it.",
+        "zh": "反射",
+        "ex": [
+          {
+            "en": "The sun reflected off the snow-covered mountains.",
+            "zh": "阳光从被雪覆盖的山峦反射回来。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When something is reflected in a mirror or in water, you can see its image in the mirror or in the water.",
+        "zh": "映出",
+        "ex": [
+          {
+            "en": "His image was reflected many times in the mirror.",
+            "zh": "他的影像在那面镜子里映出了很多个。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "When you reflect on something, you think deeply about it.",
+        "zh": "深思",
+        "ex": [
+          {
+            "en": "We should all give ourselves time to reflect.",
+            "zh": "我们都应该给自己时间来深思。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 反射（光、热或声音）；反映，照出（影像）；显示，表明；深思，反省；深思后认为，深思后说；引起（某种）看法，带来影响"
+    ]
+  },
+  "socio-political": {
+    "w": "socio-political",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Sociopolitical systems and problems involve a combination of social and political factors.",
+        "zh": "社会政治的",
+        "ex": [
+          {
+            "en": "...contemporary sociopolitical issues such as ecology, human rights, and nuclear arms.",
+            "zh": "…诸如生态环境、人权和核武器等当代社会政治问题。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 社会政治的"
+    ]
   }
 }
