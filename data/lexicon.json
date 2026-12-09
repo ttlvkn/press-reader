@@ -233534,5 +233534,1526 @@
     "d": [
       "adj. 社会政治的"
     ]
+  },
+  "bbc": {
+    "w": "bbc",
+    "p": "ˌbiː biː ˈsiː",
+    "uk": "ˌbiː biː ˈsiː",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-PROPER",
+        "tip": "专有名词",
+        "en": "The BBC is a British organization which broadcasts programmes on radio and television. BBC is an abbreviation for \"British Broadcasting Corporation.\"",
+        "zh": "英国广播公司",
+        "ex": [
+          {
+            "en": "The concert will be broadcast live by the BBC.",
+            "zh": "这场音乐会将由英国广播公司实况转播。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "abbr. 英国广播公司（British Broadcasting Corporation）"
+    ]
+  },
+  "ignored": {
+    "w": "ignored",
+    "p": "ɪɡˈnɔːrd",
+    "uk": "ɪɡˈnɔːd",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you ignore someone or something, you pay no attention to them.",
+        "zh": "不理睬",
+        "ex": [
+          {
+            "en": "She said her husband ignored her.",
+            "zh": "她说她丈夫对她置之不理。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you say that an argument or theory ignores an important aspect of a situation, you are criticizing it because it fails to consider that aspect or to take it into account. (某论断或理论)",
+        "zh": "忽视",
+        "ex": [
+          {
+            "en": "Such arguments ignore the question of where ultimate responsibility lay.",
+            "zh": "此类争论忽视了最终责任何在的问题。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 忽略，不顾，不理会（ignore 的过去式和过去分词）",
+      "adj. 被忽视的，被忽略的，未被理会的"
+    ]
+  },
+  "financed": {
+    "w": "financed",
+    "p": "ˈfaɪnænst; faɪˈnænst; fəˈnænst",
+    "uk": "",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When someone finances something such as a project or a purchase, they provide the money that is needed to pay for them.",
+        "zh": "资助",
+        "ex": [
+          {
+            "en": "The fund has been used largely to finance the construction of federal prisons.",
+            "zh": "该基金大部分已用于资助联邦监狱的建造。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Finance is also a noun.",
+        "zh": "资助",
+        "ex": [
+          {
+            "en": "A United States delegation is in Japan seeking finance for a major scientific project.",
+            "zh": "1个美国代表团正在日本为一个重大科研项目寻求资助。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Finance is the commercial or government activity of managing money, debt, credit, and investment. 金融;",
+        "zh": "财政",
+        "ex": [
+          {
+            "en": "...a major player in the world of high finance.",
+            "zh": "…高层金融界的大腕。"
+          },
+          {
+            "en": "The report recommends an overhaul of public finances.",
+            "zh": "这份报告建议对公共财政进行彻底检视。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "You can refer to the amount of money that you have and how well it is organized as your finances.",
+        "zh": "财务状况",
+        "ex": [
+          {
+            "en": "Be prepared for unexpected news concerning your finances.",
+            "zh": "对关于你财务状况的意外消息要做好准备。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 提供资金，资助（finance 的过去式和过去分词）",
+      "adj. 受资助的，由…出资的"
+    ]
+  },
+  "cybersecurity": {
+    "w": "cybersecurity",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "the state of being safe from electronic crime and the measures taken to achieve this",
+        "zh": "网络安全",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 网络安全（指保护计算机系统、网络、程序及数据免受未授权访问、攻击、破坏或电子犯罪侵害的安全状态及相应措施，也指这一领域或行业）"
+    ]
+  },
+  "exploit": {
+    "w": "exploit",
+    "p": "ɪkˈsplɔɪt; ˈeksplɔɪt",
+    "uk": "ɪkˈsplɔɪt; ˈeksplɔɪt",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you say that someone is exploiting you, you think that they are treating you unfairly by using your work or ideas and giving you very little in return. 利用;",
+        "zh": "剥削",
+        "ex": [
+          {
+            "en": "Critics claim he exploited black musicians for personal gain.",
+            "zh": "批评家们声称他为私利利用了黑人音乐家们。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "利用;",
+        "zh": "剥削",
+        "ex": [
+          {
+            "en": "Extra payments should be made to protect the interests of the staff and prevent exploitation.",
+            "zh": "额外报酬应被支付以维护员工的利益和防止剥削。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you say that someone is exploiting a situation, you disapprove of them because they are using it to gain an advantage for themselves, rather than trying to help other people or do what is right. 利用 (某种情势)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The government and its opponents compete to exploit the troubles to their advantage.",
+            "zh": "政府及其反对者们竞相利用这些动乱来取得利益。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "(对某种情势的)",
+        "zh": "利用",
+        "ex": [
+          {
+            "en": "...the exploitation of the famine by local politicians.",
+            "zh": "…当地政客对饥荒的利用。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 剥削，压榨；利用（……为自己谋利）；运用，发挥；开发，开拓",
+      "n. 英勇事迹，壮举；大胆的表演，不凡的身手"
+    ]
+  },
+  "harrier": {
+    "w": "harrier",
+    "p": "ˈhæriər",
+    "uk": "ˈhæriə(r)",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "a person or thing that harries",
+        "zh": "掠夺者",
+        "ex": []
+      },
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "a smallish breed of hound used originally for hare-hunting",
+        "zh": "猎兔犬",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 猎兔犬；鹞属猛禽；越野赛跑者；侵扰者，骚扰者，劫掠者；鹞式战斗机（Harrier）"
+    ]
+  },
+  "distinguish": {
+    "w": "distinguish",
+    "p": "dɪˈstɪŋɡwɪʃ",
+    "uk": "dɪˈstɪŋɡwɪʃ",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you can distinguish one thing from another or distinguish between two things, you can see or understand how they are different. 辨别;",
+        "zh": "区分",
+        "ex": [
+          {
+            "en": "Could he distinguish right from wrong?",
+            "zh": "他能辨别是非吗？"
+          },
+          {
+            "en": "Research suggests that babies learn to see by distinguishing between areas of light and dark.",
+            "zh": "研究显示婴儿是通过区分明亮区域和黑暗区域来学会观看的。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "A feature or quality that distinguishes one thing from another causes the two things to be regarded as different, because only the first thing has the feature or quality.",
+        "zh": "有别于",
+        "ex": [
+          {
+            "en": "There is something about music that distinguishes it from all other art forms.",
+            "zh": "音乐中一些因素使之有别于其他艺术形式。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you can distinguish something, you can see, hear, or taste it although it is very difficult to detect.",
+        "zh": "辨别出",
+        "ex": [
+          {
+            "en": "There were cries, calls. He could distinguish voices.",
+            "zh": "有各种各样的哭声和叫喊声。他能从中分辨出声音。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you distinguish yourself, you do something that makes you famous or important.",
+        "zh": "使著名",
+        "ex": [
+          {
+            "en": "Over the next few years he distinguished himself as a leading constitutional scholar.",
+            "zh": "在随后的几年中，他作为宪法学的权威学者而享有盛誉。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 使有别于；看清，认出；区别，分清"
+    ]
+  },
+  "birds": {
+    "w": "birds",
+    "p": "bɜːrdz",
+    "uk": "bɜːdz",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A bird is a creature with feathers and wings. Female birds lay eggs. Most birds can fly.",
+        "zh": "鸟",
+        "ex": []
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you refer to two people as birds of a feather, you mean that they have the same interests or are very similar.",
+        "zh": "志趣相同的人",
+        "ex": [
+          {
+            "en": "We're birds of a feather, you and me, Mr. Plimpton.",
+            "zh": "我们志趣相投，我和你，普林顿先生。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "A bird in the hand is something that you already have and do not want to risk losing by trying to get something else.",
+        "zh": "已到手的东西",
+        "ex": [
+          {
+            "en": "Another temporary discount may not be what you want, but at least it is a bird in the hand.",
+            "zh": "再一次临时打折可能达不到你所希望的，但至少这是已经到手的东西。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you say that a little bird told you about something, you mean that someone has told you about it, but you do not want to say who it was.",
+        "zh": "消息灵通的人",
+        "ex": [
+          {
+            "en": "Incidentally, a little bird tells me that your birthday's coming up.",
+            "zh": "顺便提一句，有个消息灵通的人告诉我你的生日快到了。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 鸟，鸟类，禽（bird 的复数）",
+      "v. 打鸟；观察研究野鸟；起哄（bird 的第三人称单数形式）"
+    ]
+  },
+  "birders": {
+    "w": "birders",
+    "p": "ˈbɜːrdər",
+    "uk": "ˈbɜːdə(r)",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 观鸟者，鸟类观察者；猎鸟者"
+    ]
+  },
+  "retail": {
+    "w": "retail",
+    "p": "ˈriːteɪl; rɪˈteɪl",
+    "uk": "ˈriːteɪl; rɪˈteɪl",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Retail is the activity of selling products direct to the public, usually in small quantities. Compare .",
+        "zh": "零售",
+        "ex": [
+          {
+            "en": "Retail stores usually count on the Christmas season to make up to half of their annual profits.",
+            "zh": "零售商店通常指望圣诞节期间来赚取一半的年利润。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "If something is sold retail, it is sold in ordinary shops direct to the public.",
+        "zh": "以零售方式地",
+        "ex": [
+          {
+            "en": "We sell wholesale to several chains that sell retail to the public.",
+            "zh": "我们批发给几家向公众零售的连锁店。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If an item in a shop retails at or for a particular price, it is for sale at that price. (按某种价格)",
+        "zh": "零售",
+        "ex": [
+          {
+            "en": "It originally retailed at $23.50.",
+            "zh": "它起初按$23.50的价格零售。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 零售",
+      "v. 零售；以……价格销售；详说，述说（尤指别人的事情）",
+      "adv. 以零售方式",
+      "adj. 零售的"
+    ]
+  },
+  "labour’s": {
+    "w": "labour’s",
+    "miss": true
+  },
+  "favor": {
+    "w": "favor",
+    "p": "ˈfeɪvər",
+    "uk": "ˈfeɪvə(r)",
+    "s": 4,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "v. 较喜欢，偏爱，偏袒；支持，赞同；有利于，有助于；（非正式）长得像（尤指亲属）；（尤指受伤部位）小心对待，爱护；（正式）赐予，给予；（固定搭配 curry favor (with)）讨好，巴结，拍马屁",
+      "n. 帮助，恩惠，善举；赞同，支持，好感（常用于 in favor of）；偏袒，偏爱；有利条件，好处，优势（常用于 in someone's favor）；聚会小礼品，赠品（常作 party favor）；（委婉，常作 favors）性恩惠，性方面的允诺；（旧）表示支持或爱慕的饰带，徽章"
+    ]
+  },
+  "rocket": {
+    "w": "rocket",
+    "p": "ˈrɑːkɪt",
+    "uk": "ˈrɒkɪt",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A rocket is a space vehicle that is shaped like a long tube.",
+        "zh": "火箭",
+        "ex": [
+          {
+            "en": "...the Apollo 12 rocket that took astronauts to the moon.",
+            "zh": "…将宇航员送上了月球的阿波罗12号火箭。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A rocket is a missile containing explosives that is powered by gas.",
+        "zh": "火箭弹",
+        "ex": [
+          {
+            "en": "There has been a renewed rocket attack on the capital.",
+            "zh": "发生了对首都的新一轮火箭弹攻击。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A rocket is a firework that quickly goes high into the air and then explodes.",
+        "zh": "火箭弹烟花",
+        "ex": []
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If things such as prices or social problems rocket, they increase very quickly and suddenly. 飞速增加;",
+        "zh": "飞速上涨",
+        "ex": [
+          {
+            "en": "Fresh food is so scarce that prices have rocketed.",
+            "zh": "新鲜食物如此稀缺以致价格飞涨。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 火箭；火箭发动机（=rocket engine/rocket motor）；火箭武器，火箭弹；火箭式焰火，流星焰火（=skyrocket）；芝麻菜，大蒜芥；严厉的斥责；（像火箭般）快速行动者，飞快行进的物体",
+      "v. 快速增长，猛增；迅速移动，飞速行进；用火箭武器攻击；（使）迅速成功，迅速提高地位；用火箭运载"
+    ]
+  },
+  "yorkers": {
+    "w": "yorkers",
+    "p": "ˈjɔːkə(r)",
+    "uk": "ˈjɔːkə(r)",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "a ball bowled so as to pitch just under or just beyond the bat",
+        "zh": "贴板球",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. （投出后落在击球员前的）贴板球"
+    ]
+  },
+  "zohran": {
+    "w": "zohran",
+    "miss": true
+  },
+  "raise": {
+    "w": "raise",
+    "p": "reɪz",
+    "uk": "reɪz",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you raise something, you move it so that it is in a higher position.",
+        "zh": "举起",
+        "ex": [
+          {
+            "en": "He raised his hand to wave.",
+            "zh": "他举起手来挥动。"
+          },
+          {
+            "en": "Milton raised the glass to his lips.",
+            "zh": "米尔顿举起杯子放到嘴唇边。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you raise a flag, you display it by moving it up a pole or into a high place where it can be seen.",
+        "zh": "升起",
+        "ex": [
+          {
+            "en": "They had raised the white flag in surrender.",
+            "zh": "他们已经升起白旗投降。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you raise yourself, you lift your body so that you are standing up straight, or so that you are no longer lying flat. 站立;",
+        "zh": "起身",
+        "ex": [
+          {
+            "en": "He raised himself into a sitting position.",
+            "zh": "他起身坐了起来。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you raise the rate or level of something, you increase it.",
+        "zh": "增加",
+        "ex": [
+          {
+            "en": "The Federal Reserve Board is expected to raise interest rates.",
+            "zh": "联邦储备委员会预计将增加利率。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 提起，举起；（使）直立，站立；建造，树立（塑像等）；增加，提高；筹募，征集；提出，提起；引起，使出现；饲养，种植；抚养，养育；使自乘……次；比（对手）多下赌注；叫醒；使复活；终止，解除；与……取得联系；（海上人员）驶近能看见（陆地或其他船只）的地方；（免疫）刺激（抗血清、抗体等的）生成",
+      "n. 加薪；（扑克牌或勃莱格牌用语）赌注加码；（举重）（持杠铃时的）提，举",
+      "【名】 （Raise）（意、法、英、美）雷兹（人名）"
+    ]
+  },
+  "taxes": {
+    "w": "taxes",
+    "p": "ˈtæksɪz",
+    "uk": "ˈtæksɪz",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Tax is an amount of money that you have to pay to the government so that it can pay for public services such as road and schools.",
+        "zh": "税",
+        "ex": [
+          {
+            "en": "No-one enjoys paying tax.",
+            "zh": "没人喜欢缴税。"
+          },
+          {
+            "en": "...a pledge not to raise taxes on people below a certain income.",
+            "zh": "…一个对收入低于一定水平的人不提高税收的承诺。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When a person or company is taxed, they have to pay a part of their income or profits to the government. When goods are taxed, a percentage of their price has to be paid to the government. (对个人、公司、货物)",
+        "zh": "征税",
+        "ex": [
+          {
+            "en": "Husband and wife may be taxed separately on their incomes.",
+            "zh": "丈夫和妻子可能会分别被征收所得税。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. tax 的复数：税收，税金；税务；税捐",
+      "v. tax 的第三人称单数：对…征税，课税；使承担重负，耗费"
+    ]
+  },
+  "mamdani’s": {
+    "w": "mamdani’s",
+    "miss": true
+  },
+  "curse": {
+    "w": "curse",
+    "p": "kɜːrs",
+    "uk": "kɜːs",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you curse, you use very impolite or offensive language, usually because you are angry about something.",
+        "zh": "诅咒",
+        "ex": [
+          {
+            "en": "I cursed and hobbled to my feet.",
+            "zh": "我诅咒着，蹒跚着站起来。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Curse is also a noun.",
+        "zh": "诅咒",
+        "ex": [
+          {
+            "en": "He shot her an angry look and a curse.",
+            "zh": "他投给她愤怒的一瞥和一句诅咒。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you curse someone, you say insulting things to them because you are angry with them. 咒骂 (某人)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Grandma protested, but he cursed her and rudely pushed her aside.",
+            "zh": "奶奶反对，但他咒骂她，还粗暴地把她推到一边。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you curse something, you complain angrily about it, especially using very impolite language. 诅咒 (某事)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "So we set off again, cursing the delay, toward the west.",
+            "zh": "于是我们再次出发，诅咒着延误，向西走。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 骂人话，咒骂语；咒语，魔咒；祸根，祸因；月经，例假（the curse）",
+      "v. 诅咒，咒骂；（在心里）臭骂；念咒语诅咒"
+    ]
+  },
+  "criticisms": {
+    "w": "criticisms",
+    "p": "",
+    "uk": "",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Criticism is the action of expressing disapproval of something or someone. A criticism is a statement that expresses disapproval. 批评;",
+        "zh": "反对意见",
+        "ex": [
+          {
+            "en": "This policy had repeatedly come under strong criticism on Capitol Hill.",
+            "zh": "这项政策在国会反复受到强烈批评。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Criticism is a serious examination and judgment of something such as a book or play.",
+        "zh": "评论",
+        "ex": [
+          {
+            "en": "She has published more than 20 books including novels, poetry and literary criticism.",
+            "zh": "她已出版了二十多本书，其中包括小说、诗歌和文学评论。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 批评；评论（criticism 的复数形式）"
+    ]
+  },
+  "word-laden": {
+    "w": "word-laden",
+    "miss": true
+  },
+  "cheung": {
+    "w": "cheung",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 张（香港拼音）"
+    ]
+  },
+  "comic": {
+    "w": "comic",
+    "p": "ˈkɑːmɪk",
+    "uk": "ˈkɒmɪk",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you describe something as comic, you mean that it makes you laugh, and is often intended to make you laugh.",
+        "zh": "喜剧的",
+        "ex": [
+          {
+            "en": "The novel is comic and tragic.",
+            "zh": "这本小说兼有喜剧和悲剧的特点。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Comic is used to describe funny entertainment, and the actors and entertainers who perform it.",
+        "zh": "滑稽的",
+        "ex": [
+          {
+            "en": "Grodin is a fine comic actor.",
+            "zh": "格罗丁是一位好的滑稽演员。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A comic is an entertainer who tells jokes in order to make people laugh.",
+        "zh": "喜剧演员",
+        "ex": [
+          {
+            "en": "...the funniest comic in America.",
+            "zh": "…美国最有趣的喜剧演员。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "The comics is the part of a newspaper that contains the comic strips. (报刊的)",
+        "zh": "连环漫画栏",
+        "ex": [
+          {
+            "en": "She read the comics in the Philadelphia Inquirer.",
+            "zh": "她看了《费城调查者报》的连环漫画。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 滑稽的，好笑的；喜剧的",
+      "n. 喜剧演员；连环漫画"
+    ]
+  },
+  "gritty": {
+    "w": "gritty",
+    "p": "ˈɡrɪti",
+    "uk": "ˈɡrɪti",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Something that is gritty contains grit, is covered with grit, or has a texture like that of grit. 覆有沙砾的;",
+        "zh": "质地如沙砾般的",
+        "ex": [
+          {
+            "en": "The sheets fell on the gritty floor, and she just let them lie.",
+            "zh": "床单落在满是沙砾的地板上，而她却置之不理。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Someone who is gritty is brave and determined.",
+        "zh": "坚毅的",
+        "ex": [
+          {
+            "en": "We have to prove how gritty we are.",
+            "zh": "我们必须证明我们有多坚毅。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A gritty description of a tough or unpleasant situation shows it in a very realistic way. (对负面情形的描述)",
+        "zh": "逼真的",
+        "ex": [
+          {
+            "en": "...gritty social comment.",
+            "zh": "…写实的社会评论。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 有砂砾的，多沙的，像砂的；坚毅的，坚韧不拔的，勇敢而有决心的；（多指作品、场景等）粗粝写实的，不加粉饰的；（嗓音）沙哑粗砺的"
+    ]
+  },
+  "page": {
+    "w": "page",
+    "p": "peɪdʒ",
+    "uk": "peɪdʒ",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A page is one side of one of the pieces of paper in a book, magazine, or newspaper. Each page usually has a number printed at the top or bottom. (书、报刊等的) 页;",
+        "zh": "版",
+        "ex": [
+          {
+            "en": "Take out your book and turn to page 4.",
+            "zh": "拿出你的书，翻到第4页。"
+          },
+          {
+            "en": "...the front page of USA Today.",
+            "zh": "…《今日美国》的头版。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The pages of a book, magazine, or newspaper are the pieces of paper it consists of. (书、报刊等的)",
+        "zh": "纸页",
+        "ex": [
+          {
+            "en": "He turned the pages of his notebook.",
+            "zh": "他翻着他笔记本的纸页。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "You can refer to an important event or period of time as a page of history. (历史的)",
+        "zh": "一页",
+        "ex": [
+          {
+            "en": "...a new page in the country's political history.",
+            "zh": "…这个国家政治历史上新的一页。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone who is in a public place is paged, they receive a message, often over a speaker, telling them that someone is trying to contact them. (在公共场合通过扬声器)",
+        "zh": "呼叫",
+        "ex": [
+          {
+            "en": "He was paged repeatedly as the flight was boarding.",
+            "zh": "登机时，他被反复地呼叫着。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （书、报纸、文件等的）页，面；网页；历史重要事件（或时期），历史篇章；伴童，（新娘的）小男傧相；（旅馆或俱乐部中通常身穿制服的）男侍从，听差；（中世纪作为接受骑士训练服侍某个骑士的）学习骑士；（旧时高层人员的）男侍从；（美国议员的）青年助理（本身为学生）",
+      "v. （在公共场所）用扩音器呼叫（某人或发布信息）；用寻呼机呼叫（某人）；随意翻阅，浏览（page through）；（软件、数据的）分页（存储）；为……编页码，为……标注页码",
+      "【名】 （Page）（西）帕赫，（英）佩奇，（意）帕杰，（法）帕日（人名）"
+    ]
+  },
+  "legend": {
+    "w": "legend",
+    "p": "ˈledʒənd",
+    "uk": "ˈledʒənd",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "A legend is a very old and popular story that may be true.",
+        "zh": "传说",
+        "ex": [
+          {
+            "en": "...the legends of ancient Greece.",
+            "zh": "…古希腊的传说。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If you refer to someone as a legend, you mean that they are very famous and admired by a lot of people.",
+        "zh": "传奇人物",
+        "ex": [
+          {
+            "en": "...blues legends John Lee Hooker and B.B. King.",
+            "zh": "…布鲁斯音乐传奇人物约翰·李·胡克和B·B·金。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 传说，传奇故事；传奇人物；（标志、徽记、硬币等物品上的）刻印文字，铭文；（图片或地图的）文字说明，图例",
+      "adj. 十分出名的",
+      "【名】 （Legend）（英）莱金德，（西）莱亨德（人名）"
+    ]
+  },
+  "noirish": {
+    "w": "noirish",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj. 轮盘戏中黑色数字的（noir 的变形）"
+    ]
+  },
+  "nail": {
+    "w": "nail",
+    "p": "neɪl",
+    "uk": "neɪl",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A nail is a thin piece of metal with one pointed end and one flat end. You hit the flat end with a hammer in order to push the nail into something such as a wall.",
+        "zh": "钉子",
+        "ex": [
+          {
+            "en": "A mirror hung on a nail above the sink.",
+            "zh": "镜子挂在水池上方的一枚钉子上。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you nail something somewhere, you fasten it there using one or more nails. (用钉子)",
+        "zh": "钉住",
+        "ex": [
+          {
+            "en": "Frank put the first plank down and nailed it in place.",
+            "zh": "弗兰克放下第一块木板，把它钉到位。"
+          },
+          {
+            "en": "They nail shut the front door.",
+            "zh": "他们将前门钉死。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Your nails are the thin hard parts that grow at the ends of your fingers and toes. 指甲;",
+        "zh": "趾甲",
+        "ex": [
+          {
+            "en": "Keep your nails short and your hands clean.",
+            "zh": "指甲要短，保持双手清洁。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To nail someone means to catch them and prove that they have been breaking the law.",
+        "zh": "逮住并证明…犯法",
+        "ex": [
+          {
+            "en": "The prosecution still managed to nail him for robberies at the homes of leading industrialists.",
+            "zh": "原告律师仍设法证明他因在知名实业家的家中抢劫而犯法。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 钉子；指甲，趾甲；（一些软喙鸟类）上喙的硬甲壳；纳尔（布匹长度单位）",
+      "v. （用钉子）钉住，钉牢；抓住，证明……有罪；戳穿，揭露；（尤指体育运动中）获得，赢得；（选手）锁定（胜局）；用力击打；完美地完成，漂亮地做；(棒球)（外场手）把（跑垒者）杀出局；（选手）击败（或智胜）（对手）；（男性）与……性交；（外场手）把（跑垒者）杀出局",
+      "【名】 （Nail）（英、美、法、俄）纳伊（人名）"
+    ]
+  },
+  "coffin": {
+    "w": "coffin",
+    "p": "ˈkɔːfɪn",
+    "uk": "ˈkɒfɪn; ˈkɒfən",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A coffin is a box in which a dead body is buried or cremated.",
+        "zh": "棺材",
+        "ex": []
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you say that one thing is a nail in the coffin of another thing, you mean that it will help bring about its end or failure.",
+        "zh": "断送",
+        "ex": [
+          {
+            "en": "A fine would be the final nail in the coffin of the airline.",
+            "zh": "一笔罚款将最终断送该航线。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 棺材",
+      "vt. 把（尸体）装入棺材；收殓"
+    ]
+  },
+  "richest": {
+    "w": "richest",
+    "p": "rɪtʃɪst",
+    "uk": "ˈrɪtʃɪst",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj. （rich 的最高级）最富有的，最富裕的；最丰富的，最充裕的，最肥沃的；（颜色、声音、气味、味道等）最浓烈的，最强烈的，最深的",
+      "n. （the richest）最富有的人，最富者"
+    ]
+  },
+  "rooted": {
+    "w": "rooted",
+    "p": "ˈruːtɪd",
+    "uk": "ˈruːtɪd",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you say that one thing is rooted in another, you mean that it is strongly influenced by it or has developed from it.",
+        "zh": "源于…的",
+        "ex": [
+          {
+            "en": "The crisis is rooted in deep rivalries between the two groups.",
+            "zh": "这次危机的根源在于两个集团间的严重对立。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If someone has deeply rooted opinions or feelings, they believe or feel something extremely strongly and are unlikely to change.",
+        "zh": "根深蒂固的",
+        "ex": [
+          {
+            "en": "Racism is a deeply rooted prejudice which has existed for thousands of years.",
+            "zh": "种族主义是一种已存在了数千年的根深蒂固的偏见。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you are rooted to the spot, you are unable to move because you are very frightened or shocked.",
+        "zh": "呆着不动的",
+        "ex": [
+          {
+            "en": "We just stopped there, rooted to the spot.",
+            "zh": "我们只是停在那里，呆着不动。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 根深蒂固的；植根于…的，源于…的（be rooted in）；生根的，有根的（植物、插条等）；（因恐惧或震惊而）呆住不动的，僵在原地的（rooted to the spot）；（数学）有根的（如 rooted tree 有根树、rooted graph 有根图）",
+      "v. 生根（root 的过去式和过去分词）"
+    ]
+  },
+  "poorest": {
+    "w": "poorest",
+    "p": "pʊrɪst; pɔːrɪst",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj. 最贫穷的，最贫困的；最低劣的，最差的；最可怜的，最不幸的（均为 poor 的最高级）",
+      "n. the poorest：最贫困者，最穷的人"
+    ]
+  },
+  "baloch": {
+    "w": "baloch",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. （Baloch）人名；（巴基）俾路支"
+    ]
+  },
+  "pakistan’s": {
+    "w": "pakistan’s",
+    "miss": true
+  },
+  "province": {
+    "w": "province",
+    "p": "ˈprɑːvɪns",
+    "uk": "ˈprɒvɪns",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A province is a large section of a country that has its own administration.",
+        "zh": "省",
+        "ex": [
+          {
+            "en": "...the Algarve, Portugal's southernmost province.",
+            "zh": "…阿尔加维，葡萄牙最南端的一个省。"
+          }
+        ]
+      },
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "The provinces are all the parts of a country except the part where the capital is situated.",
+        "zh": "外省",
+        "ex": [
+          {
+            "en": "The government plans to transfer some 30,000 government jobs from Paris to the provinces.",
+            "zh": "政府计划将30000个政府职位从巴黎下放到外省去。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "If you say that a subject or activity is a particular person's province, you mean that this person has a special interest in it, a special knowledge of it, or a special responsibility for it. (学识或活动的) 领域; (兴趣或职责的)",
+        "zh": "范围",
+        "ex": [
+          {
+            "en": "Tattooing is not just the province of sailors.",
+            "zh": "纹身不只是水手们才感兴趣的事。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （知识、兴趣、责任的）范围，领域；省；（由大主教负责管辖的）教省；外省，外地（the provinces）； 北爱尔兰（the Province）；（古罗马总督统治的意大利境外的）行省"
+    ]
+  },
+  "opposed": {
+    "w": "opposed",
+    "p": "əˈpoʊzd",
+    "uk": "əˈpəʊzd",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you are opposed to something, you disagree with it or disapprove of it.",
+        "zh": "反对的",
+        "ex": [
+          {
+            "en": "I am utterly opposed to any form of terrorism.",
+            "zh": "我坚决反对任何形式的恐怖主义。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "You say that two ideas or systems are opposed when they are opposite to each other or very different from each other.",
+        "zh": "对立的",
+        "ex": [
+          {
+            "en": "...people with policies almost diametrically opposed to his own.",
+            "zh": "…那些持有与他自己几乎截然相反政策的人们。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "You use as opposed to when you want to make it clear that you are talking about one particular thing and not something else.",
+        "zh": "而不是…",
+        "ex": [
+          {
+            "en": "We ate in the restaurant, as opposed to the bistro.",
+            "zh": "我们是在饭店吃的饭，而不是在小酒馆。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 反对的，敌对的；相反的，对立的",
+      "v. 反抗，阻碍；与……竞争，与……角逐（oppose 的过去式和过去分词）"
+    ]
+  },
+  "dismantled": {
+    "w": "dismantled",
+    "p": "dɪsˈmæntld",
+    "uk": "dɪsˈmæntld",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you dismantle a machine or structure, you carefully separate it into its different parts.",
+        "zh": "拆除",
+        "ex": [
+          {
+            "en": "He asked for immediate help from the United States to dismantle the warheads.",
+            "zh": "他向美国请求即时援助，拆除弹头。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To dismantle an organization or system means to cause it to stop functioning by gradually reducing its power or purpose.",
+        "zh": "逐步废除",
+        "ex": [
+          {
+            "en": "Public services of all kinds are being dismantled.",
+            "zh": "各种公共服务正被逐步废除。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. dismantle 的过去式和过去分词：拆卸，拆除（机器、设备、建筑物等）；逐步废除，撤销（组织、体制等）",
+      "adj. 已拆卸的，已拆除的；被逐步废除的，被撤销的"
+    ]
+  },
+  "yours": {
+    "w": "yours",
+    "p": "jɔːrz; jərz; jʊrz",
+    "uk": "jɔːz",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "PRON-POSS",
+        "tip": "所有格代词",
+        "en": "A speaker or writer uses yours to refer to something that belongs or relates to the person or people that they are talking or writing to. 你的; 你们的 (东西)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "I'll take my coat upstairs. Shall I take yours, Roberta?",
+            "zh": "我将把我的外套拿到楼上去。要我把你的拿上去吗，罗伯塔？"
+          },
+          {
+            "en": "I believe Paul was a friend of yours.",
+            "zh": "我相信保罗曾是你的一个朋友。"
+          }
+        ]
+      },
+      {
+        "pos": "CONVENTION",
+        "tip": "习惯表达",
+        "en": "People write yours, yours sincerely, sincerely yours, or yours truly at the end of a letter before they sign their name. 你…的 (常与)(truly)(或)(sincerely)(等词连用写于信末签名前)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "With best regards, Yours, George.",
+            "zh": "谨致问候。你真诚的：乔治。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "pron. 你（们）的东西；你的责任[义务]；你的家属；来信，尊函",
+      "adj. 你（们）的（东西）；信末署名前用语"
+    ]
+  },
+  "misconduct": {
+    "w": "misconduct",
+    "p": "ˌmɪsˈkɑːndʌkt",
+    "uk": "ˌmɪsˈkɒndʌkt",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Misconduct is bad or unacceptable behaviour, especially by a professional person.",
+        "zh": "不端行为",
+        "ex": [
+          {
+            "en": "A psychologist was found guilty of serious professional misconduct yesterday.",
+            "zh": "昨天一名心理学家被判严重的失职罪。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 不端行为；（冰球）对违反规则的处罚；管理不善，玩忽职守",
+      "v. 处理不当；行为不检（misconduct oneself）"
+    ]
+  },
+  "convenient": {
+    "w": "convenient",
+    "p": "kənˈviːniənt; kənˈviːnjənt",
+    "uk": "kənˈviːniənt",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If a way of doing something is convenient, it is easy, or very useful or suitable for a particular purpose.",
+        "zh": "方便的",
+        "ex": [
+          {
+            "en": "...a flexible and convenient way of paying for business expenses.",
+            "zh": "…一种灵活方便的支付商务费用的方式。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "方便",
+        "zh": "",
+        "ex": [
+          {
+            "en": "They may use a credit card for convenience.",
+            "zh": "他们可以为了方便而使用信用卡。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you describe a place as convenient, you are pleased because it is near to where you are, or because you can reach another place from there quickly and easily.",
+        "zh": "近便的",
+        "ex": [
+          {
+            "en": "The town is well placed for easy access to Washington D.C. and convenient for Dulles Airport.",
+            "zh": "这个小镇离华盛顿和杜勒斯机场都很近。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "近便地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "It was very conveniently situated just across the road from the City Reference Library.",
+            "zh": "它所处位置非常便利，就在市参考图书馆的马路对面。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 方便的，便利的；附近的，方便到达的；适当的"
+    ]
+  },
+  "downsides": {
+    "w": "downsides",
+    "p": "ˈdaʊnˌsaɪdz",
+    "uk": "",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "The downside of a situation is the aspect of it which is less positive, pleasant, or useful than its other aspects.",
+        "zh": "不利的一面",
+        "ex": [
+          {
+            "en": "The downside of this approach is a lack of clear leadership.",
+            "zh": "这种方式的不足之处是缺乏明确的指挥。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 缺点，消极面，不利之处（downside 的复数）；（金融）下降趋势，下行风险"
+    ]
+  },
+  "exchanges": {
+    "w": "exchanges",
+    "p": "ɪksˈtʃeɪndʒɪz",
+    "uk": "ɪksˈtʃeɪndʒɪz",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-RECIP",
+        "tip": "相互动词",
+        "en": "If two or more people exchange things of a particular kind, they give them to each other at the same time.",
+        "zh": "交换",
+        "ex": [
+          {
+            "en": "We exchanged addresses.",
+            "zh": "我们交换了地址。"
+          },
+          {
+            "en": "The two men exchanged glances.",
+            "zh": "那两个人交换了眼神。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Exchange is also a noun.",
+        "zh": "交换",
+        "ex": [
+          {
+            "en": "He ruled out any exchange of prisoners with the militants.",
+            "zh": "他拒绝考虑与好战分子交换囚犯。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you exchange something, you replace it with a different thing, especially something that is better or more satisfactory. 调换;",
+        "zh": "更换",
+        "ex": [
+          {
+            "en": "...the chance to sell back or exchange goods.",
+            "zh": "…回售或调换货物的机会。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An exchange is a brief conversation, usually an angry one. 短暂的交谈;",
+        "zh": "争吵",
+        "ex": [
+          {
+            "en": "There've been some bitter exchanges between the two groups.",
+            "zh": "两组之间有过些激烈的争吵。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 交换，互换；交流；交易所，交易市场；外汇市场（常作 foreign exchanges），外币兑换；（金融）票据交换总额（exchange 的复数形式）",
+      "v. 交换；调换；兑换（exchange 的第三人称单数形式）"
+    ]
+  },
+  "superintelligence": {
+    "w": "superintelligence",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n.超级智能；超级智能体"
+    ]
+  },
+  "cybernetics": {
+    "w": "cybernetics",
+    "p": "ˌsaɪbərˈnetɪks",
+    "uk": "ˌsaɪbəˈnetɪks",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Cybernetics is a branch of science which involves studying the way electronic machines and human brains work, and developing machines that do things or think in a similar way to people.",
+        "zh": "研究电子机械和人脑工作的一门科学，开发能近似人类思维方式的机器人",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 控制论"
+    ]
   }
 }
