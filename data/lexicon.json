@@ -235055,5 +235055,1865 @@
     "d": [
       "n. 控制论"
     ]
+  },
+  "cheshire": {
+    "w": "cheshire",
+    "p": "ˈtʃeʃər",
+    "uk": "ˈtʃeʃə(r)",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 柴郡（英国一郡名）"
+    ]
+  },
+  "realism’": {
+    "w": "realism’",
+    "miss": true
+  },
+  "runs": {
+    "w": "runs",
+    "p": "rʌnz",
+    "uk": "rʌnz",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "When you run, you move more quickly than when you walk, for example because you are in a hurry to get somewhere, or for exercise.",
+        "zh": "跑",
+        "ex": [
+          {
+            "en": "I excused myself and ran back to the telephone.",
+            "zh": "我道了歉，跑回去接电话。"
+          },
+          {
+            "en": "He ran the last block to the White House with two cases of gear.",
+            "zh": "他带着两箱工具跑过最后一个街区到了白宫。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "When someone runs in a race, they run in competition with other people. 参加…赛跑;",
+        "zh": "赛跑",
+        "ex": [
+          {
+            "en": "...when I was running in the New York Marathon.",
+            "zh": "…当我正参加纽约马拉松赛跑时。"
+          },
+          {
+            "en": "He ran a tremendous race.",
+            "zh": "他参加了一场大规模赛跑。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "When a horse runs in a race or when its owner runs it, it competes in a race. 使 (马) 参加比赛; (马)",
+        "zh": "参加比赛",
+        "ex": [
+          {
+            "en": "He was overruled by the owner, Peter Bolton, who insisted on Cool Ground running in the Gold Cup.",
+            "zh": "他的意见被坚持让酷地参加金杯赛的主人彼得•博尔顿否决了。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you say that something long, such as a road, runs in a particular direction, you are describing its course or position. You can also say that something runs the length or width of something else. (道路等)",
+        "zh": "延伸",
+        "ex": [
+          {
+            "en": "...the sun-dappled trail which ran through the beech woods.",
+            "zh": "…一条穿过山毛榉树林的阳光斑驳的小路。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. run 的第三人称单数形式：跑；运行，运作；经营，管理；竞选；赛跑；（马）参加比赛；（道路等）延伸；铺设（电线、管道等）；移动；（液体）流，淌；（特征、疾病等）在家族中遗传，世代相传",
+      "n. run 的复数形式：跑步，奔跑；赛跑；连续，连串；（棒球）得分；腹泻（the runs）"
+    ]
+  },
+  "televised": {
+    "w": "televised",
+    "p": "",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If an event or programme is televised, it is broadcast so that it can be seen on television.",
+        "zh": "在电视上播放",
+        "ex": [
+          {
+            "en": "His comeback fight will be televised on network TV.",
+            "zh": "他的复出之战将在网络电视上播出。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 电视播出的，通过电视播放的",
+      "v. televise 的过去式和过去分词（通过电视播放）"
+    ]
+  },
+  "winter": {
+    "w": "winter",
+    "p": "ˈwɪntər",
+    "uk": "ˈwɪntə(r)",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Winter is the season between fall and spring. In the winter the weather is usually cold.",
+        "zh": "冬季",
+        "ex": [
+          {
+            "en": "In winter the nights are long and cold.",
+            "zh": "冬季的夜晚又长又冷。"
+          },
+          {
+            "en": "...the late winter of 1941.",
+            "zh": "…1941年的晚冬。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 冬季，（天文）从冬至点到春分点的期间；年，岁",
+      "adj. 冬天的，冬天出现的；用于冬天的；（水果）冬季才成熟的；（麦等）秋季播种来年收获的，越冬的",
+      "v. （在某处）过冬，越冬；使度过冬季",
+      "【名】 （Winter）（英、德、西、法）温特（人名）"
+    ]
+  },
+  "influenza": {
+    "w": "influenza",
+    "p": "ˌɪnfluˈenzə",
+    "uk": "ˌɪnfluˈenzə",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Influenza is the same as . 同flu",
+        "zh": "",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 流行性感冒"
+    ]
+  },
+  "war-torn": {
+    "w": "war-torn",
+    "p": "ˈwɔːr tɔːrn",
+    "uk": "ˈwɔː tɔːn",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj. （地方）受战争破坏的，饱受战争摧残的，饱经战乱的（常作定语）"
+    ]
+  },
+  "shindig": {
+    "w": "shindig",
+    "p": "ˈʃɪndɪɡ",
+    "uk": "ˈʃɪndɪɡ",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A shindig is a large, noisy, enjoyable party.",
+        "zh": "盛大狂欢会",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 盛大舞会，热闹喧哗的社交聚会；吵嚷，喧哗（等于 shindy）"
+    ]
+  },
+  "blinded": {
+    "w": "blinded",
+    "p": "ˈblaɪndɪd",
+    "uk": "ˈblaɪndɪd",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Someone who is blind is unable to see because their eyes are damaged.",
+        "zh": "失明的",
+        "ex": [
+          {
+            "en": "I started helping him run the business when he went blind.",
+            "zh": "他失明以后，我就开始帮他打理生意。"
+          }
+        ]
+      },
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "The blind are people who are blind.",
+        "zh": "盲人",
+        "ex": [
+          {
+            "en": "He was a teacher of the blind.",
+            "zh": "他过去是位教盲人的老师。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "失明",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Early diagnosis and treatment can usually prevent blindness.",
+            "zh": "早期诊断和治疗通常可以防止失明。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If something blinds you, it makes you unable to see, either for a short time or permanently. 使看不见;",
+        "zh": "使失明",
+        "ex": [
+          {
+            "en": "The sun hit the windshield, momentarily blinding him.",
+            "zh": "阳光射在挡风玻璃上，使他一时看不见。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 瞎的，失明的；受蒙蔽的，失去判断力的，看不清真相的；不知情的；设盲的（临床试验中不知道分组情况的）；不合理的，盲目的",
+      "v. 使失明，使看不见；蒙蔽（使看不清真相）；使眼花缭乱；使黑暗（blind 的过去式和过去分词）"
+    ]
+  },
+  "cells": {
+    "w": "cells",
+    "p": "selz",
+    "uk": "",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A cell is the smallest part of an animal or plant that is able to function independently. Every animal or plant is made up of millions of cells.",
+        "zh": "细胞",
+        "ex": [
+          {
+            "en": "Those cells divide and give many other different types of cells.",
+            "zh": "那些细胞分裂后形成许多其他不同类型的细胞。"
+          },
+          {
+            "en": "...blood cells.",
+            "zh": "…血细胞。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A cell is a small room in which a prisoner is locked. A cell is also a small room in which a monk or nun lives. 小牢房;",
+        "zh": "小禅房",
+        "ex": [
+          {
+            "en": "Do you recall how many prisoners were placed in each cell?",
+            "zh": "你记得每间牢房里关了多少犯人吗？"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （生物学）细胞；单元格（cell 的复数）；牢房、小室、小屋；电池、电池单元；小隔间、巢室；基层组织、活动小组",
+      "v. 住在牢房或小室中（cell 的第三人称单数）"
+    ]
+  },
+  "glands": {
+    "w": "glands",
+    "p": "ɡlændz",
+    "uk": "ɡlændz",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A gland is an organ in the body which produces chemical substances for the body to use or get rid of.",
+        "zh": "腺",
+        "ex": [
+          {
+            "en": "...the hormones secreted by our endocrine glands.",
+            "zh": "…我们的内分泌腺分泌的荷尔蒙。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "a device that prevents leakage of fluid along a rotating shaft or reciprocating rod passing through a boundary between areas of high and low pressure. It often consists of a flanged metal sleeve bedding into a stuffing box",
+        "zh": "密封压盖",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 腺体（gland 的复数）；（口语）指淋巴结，尤见于 swollen glands；（机械工程）密封压盖，气封"
+    ]
+  },
+  "medications": {
+    "w": "medications",
+    "p": "",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Medication is medicine that is used to treat and cure illness.",
+        "zh": "药物",
+        "ex": [
+          {
+            "en": "When somebody comes for treatment I always ask them if they are on any medication.",
+            "zh": "有人来治疗时，我总是会问他们是否在服药。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 药物，药品（medication 的复数）"
+    ]
+  },
+  "explaining": {
+    "w": "explaining",
+    "p": "ɪkˈspleɪnɪŋ",
+    "uk": "ɪkˈspleɪnɪŋ",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you explain something, you give details about it or describe it so that it can be understood. 解释 (意思)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Not every judge, however, has the ability to explain the law in simple terms.",
+            "zh": "然而，并非每个法官都能用浅易的话来解释法律。"
+          },
+          {
+            "en": "Don't sign anything until your lawyer has explained the contract to you.",
+            "zh": "在你的律师向你解释该合同之前什么也别签。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you explain, or explain something that has happened, you give people reasons for it, especially in an attempt to justify it. 解释 (原因)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "\"Let me explain, sir.\"—\"Don't tell me about it. I don't want to know.\"",
+            "zh": "“让我来解释，先生。”—“别跟我说那事。我不想知道。”"
+          },
+          {
+            "en": "Before she ran away, she left a note explaining her actions.",
+            "zh": "逃走之前，她留下了张便条为她的行为作了解释。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 解释，说明，讲解（explain 的现在分词）",
+      "n. 解释情况（explain 的动名词，指解释的行为或需要作出的解释，如 have some explaining to do）"
+    ]
+  },
+  "recur": {
+    "w": "recur",
+    "p": "rɪˈkɜːr",
+    "uk": "rɪˈkɜː(r)",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If something recurs, it happens more than once. 再现;",
+        "zh": "屡次发生",
+        "ex": [
+          {
+            "en": "...a theme that was to recur frequently in his work.",
+            "zh": "…一个将在他的作品中多次出现的主题。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 再发生，反复出现；（思考或讲话时）重新回到，反复提及（recur to）；（小数）循环"
+    ]
+  },
+  "rogue": {
+    "w": "rogue",
+    "p": "roʊɡ",
+    "uk": "rəʊɡ",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A rogue is a man who behaves in a dishonest or criminal way. 流氓;",
+        "zh": "无赖",
+        "ex": [
+          {
+            "en": "Mr. Ward wasn't a rogue at all.",
+            "zh": "沃德先生根本不是个无赖。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If a man behaves in a way that you do not approve of but you still like him, you can refer to him as a rogue. 捣蛋鬼;",
+        "zh": "小坏蛋",
+        "ex": [
+          {
+            "en": "...Falstaff, the lovable rogue.",
+            "zh": "…福斯塔夫，这个可爱的捣蛋鬼。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A rogue element is someone or something that behaves differently from others of its kind, often causing damage.",
+        "zh": "行为异常的",
+        "ex": [
+          {
+            "en": "Computer systems throughout the country are being affected by a series of mysterious rogue programs, known as viruses.",
+            "zh": "全国的计算机系统正受到一系列称做病毒的神秘的异常程序的影响。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 淘气鬼，调皮鬼，捣蛋鬼；无赖，流氓；（尤指植物的）劣种",
+      "adj. 行为失常的，暴戾的；（野兽）离群而危险的",
+      "v. 除去（劣种，杂种），为（田地）的作物去劣（或去杂）；欺诈；游手好闲，流浪",
+      "【名】 （Rogue）（法）罗格（人名）"
+    ]
+  },
+  "secret": {
+    "w": "secret",
+    "p": "ˈsiːkrət",
+    "uk": "ˈsiːkrət",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If something is secret, it is known about by only a small number of people, and is not told or shown to anyone else. 秘密的;",
+        "zh": "保密的",
+        "ex": [
+          {
+            "en": "Soldiers have been training at a secret location.",
+            "zh": "士兵们一直在一个秘密的地方训练。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "秘密地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "He wore a hidden microphone to secretly tape-record conversations.",
+            "zh": "他戴了一个窃听器秘密录下了谈话。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A secret is a fact that is known by only a small number of people, and is not told to anyone else.",
+        "zh": "秘密",
+        "ex": [
+          {
+            "en": "I think he enjoyed keeping our love a secret.",
+            "zh": "我想他喜欢对我们的恋情保密。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "If you say that a particular way of doing things is the secret of achieving something, you mean that it is the best or only way to achieve it.",
+        "zh": "秘诀",
+        "ex": [
+          {
+            "en": "The secret of success is honesty and fair dealing.",
+            "zh": "成功的秘诀是诚实和公平交易。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 秘密的，保密的；（感情、担心、行动）不公开的，暗自的；（某人的行为）诡秘的，神秘的；善于掩饰自己的，严守秘密的",
+      "n. 秘密，内情；神秘，奥秘；秘诀，诀窍；（罗马天主教弥撒捐献仪式后牧师的）默祷",
+      "【名】 （Secret）（法）塞克雷（人名）"
+    ]
+  },
+  "bunkers": {
+    "w": "bunkers",
+    "p": "",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A bunker is a place, usually underground, that has been built with strong walls to protect it against heavy gunfire and bombing.",
+        "zh": "地堡",
+        "ex": [
+          {
+            "en": "...an extensive network of fortified underground bunkers.",
+            "zh": "…一个大范围的地下防御工事网络。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A bunker is a container for coal or other fuel.",
+        "zh": "燃料舱",
+        "ex": []
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "On a golf course, a bunker is a large area filled with sand that is deliberately put there as an obstacle that golfers must try to avoid. (高尔夫球场的)",
+        "zh": "沙坑",
+        "ex": [
+          {
+            "en": "He put his second shot in a bunker to the left of the green.",
+            "zh": "他把第二杆球打进了草地左边的沙坑。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （高尔夫球场的）沙坑；地堡，碉堡，掩体；燃料舱，煤仓，贮料仓；船用燃油，船用燃料（通常用复数）"
+    ]
+  },
+  "immune": {
+    "w": "immune",
+    "p": "ɪˈmjuːn",
+    "uk": "ɪˈmjuːn",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj. 免疫的；不受影响的；免除的，豁免的",
+      "n. 免疫者，免除者"
+    ]
+  },
+  "skin": {
+    "w": "skin",
+    "p": "skɪn",
+    "uk": "skɪn",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Your skin is the natural covering of your body.",
+        "zh": "皮肤",
+        "ex": [
+          {
+            "en": "His skin is clear and smooth.",
+            "zh": "他的皮肤光洁滑润。"
+          },
+          {
+            "en": "There are three major types of skin cancer.",
+            "zh": "皮肤癌有3大类。"
+          }
+        ]
+      },
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "An animal skin is skin which has been removed from a dead animal. Skins are used to make things such as coats and rugs. 兽皮;",
+        "zh": "毛皮",
+        "ex": [
+          {
+            "en": "That was real crocodile skin.",
+            "zh": "那是真正的鳄鱼皮。"
+          }
+        ]
+      },
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "The skin of a fruit or vegetable is its outer layer or covering. 果皮; (蔬菜的)",
+        "zh": "外皮",
+        "ex": [
+          {
+            "en": "The outer skin of the orange is called the \"zest.\"",
+            "zh": "橙子外层皮叫“橙皮”。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "If a skin forms on the surface of a liquid, a thin, fairly solid layer forms on it. (液体表面凝结的) 薄层;",
+        "zh": "薄皮",
+        "ex": [
+          {
+            "en": "Stir the custard occasionally to prevent a skin forming.",
+            "zh": "不时搅动蛋奶沙司，以免凝结奶皮。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 皮，皮肤；兽皮，皮毛；（水果或蔬菜的）外皮；香肠衣；（液体表面凝结的）薄皮，薄层；（建筑物、飞机等的）外壳；卷烟纸；（软件、网站等的）界面，皮肤；光头；（盛液体的）皮囊；雪橇外皮，防滑底层（用海豹皮或其他材料做成，系于雪橇下侧以防攀登时向后滑动）；（尤作爵士乐用语）鼓，鼓面；色情文学作品（或影片）；斯金牌戏（每一位玩牌者有一张牌，各自打赌这张牌不会是第一张与发出的牌配对）",
+      "v. 剥皮，削皮；擦破（身体某部位）；（伤口）长出新皮；皮肤愈合；（选手）轻松过球；彻底击败，轻易击败（对手）；骗取（某人的）钱财；制作大麻香烟（skin up）"
+    ]
+  },
+  "businesswoman": {
+    "w": "businesswoman",
+    "p": "ˈbɪznəswʊmən",
+    "uk": "ˈbɪznəswʊmən",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A businesswoman is a woman who works in business.",
+        "zh": "女商人",
+        "ex": [
+          {
+            "en": "...a successful businesswoman who runs her own international cosmetics company.",
+            "zh": "…一个经营着自己的国际化妆品公司的成功的女商人。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 女商人，女实业家，女企业家"
+    ]
+  },
+  "smuggle": {
+    "w": "smuggle",
+    "p": "ˈsmʌɡl",
+    "uk": "ˈsmʌɡl",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone smuggles things or people into a place or out of it, they take them there illegally or secretly. 走私;",
+        "zh": "偷运",
+        "ex": [
+          {
+            "en": "My message is \"If you try to smuggle drugs you are stupid.\"",
+            "zh": "我的讯息是，“你若企图走私毒品，那是犯傻。”"
+          },
+          {
+            "en": "Police have foiled an attempt to smuggle a bomb into Belfast airport.",
+            "zh": "警方挫败了一个将炸弹偷带进贝尔法斯特机场的企图。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "走私",
+        "zh": "",
+        "ex": [
+          {
+            "en": "An air hostess was arrested and charged with drug smuggling.",
+            "zh": "一位空姐被抓了起来，并被指控走私毒品。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 走私，偷运；偷偷携带，夹带"
+    ]
+  },
+  "suit": {
+    "w": "suit",
+    "p": "suːt",
+    "uk": "suːt",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A man's suit consists of a jacket, trousers, and sometimes a vest, all made from the same fabric. (男)",
+        "zh": "套装",
+        "ex": [
+          {
+            "en": "...a dark pin-striped business suit.",
+            "zh": "…一套黑色细条纹男职业装。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A woman's suit consists of a jacket and skirt, or sometimes trousers, made from the same fabric. (女)",
+        "zh": "套装",
+        "ex": [
+          {
+            "en": "I was wearing my tweed suit.",
+            "zh": "我那时穿着我的花呢套装。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A particular type of suit is a piece of clothing that you wear for a particular activity. (特定活动时穿的)",
+        "zh": "服装",
+        "ex": [
+          {
+            "en": "The six survivors only lived through their ordeal because of the special rubber suits they were wearing.",
+            "zh": "6位幸存者因穿着特殊橡胶服度过了大难。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If something suits you, it is convenient for you or is the best thing for you in the circumstances. (某事物) 适合 (某人)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "They will only release information if it suits them.",
+            "zh": "他们只会发布合他们意的消息。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 套装，西装；（从事特定活动时穿的）成套服装；诉讼；同花色的一组纸牌；（企业或机构中的）高级管理人员；一套蓬帆；追求（常指求婚）；（向当权者提出的）请愿，请求",
+      "v. （服装、风格、颜色）使显得漂亮，与……相配；对（某人）方便，满足（某人）需要，合（某人）心意；适合，适宜；随自己的意愿，随性子；（尤指为特定的活动）穿衣"
+    ]
+  },
+  "satchel": {
+    "w": "satchel",
+    "p": "ˈsætʃəl",
+    "uk": "ˈsætʃəl",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A satchel is a bag with a long strap that schoolchildren use for carrying books.",
+        "zh": "书包",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 书包，小背包"
+    ]
+  },
+  "leather": {
+    "w": "leather",
+    "p": "ˈleðər",
+    "uk": "ˈleðə(r)",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-MASS",
+        "tip": "集合名词",
+        "en": "Leather is treated animal skin, usually from cows, which is used for making shoes, clothes, bags, and furniture.",
+        "zh": "皮革",
+        "ex": [
+          {
+            "en": "He wore a leather jacket and dark trousers.",
+            "zh": "他穿着皮夹克和黑裤子。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 皮，皮革；（骑摩托车穿的）皮衣，皮夹克",
+      "v. 抽打",
+      "【名】 （Leather）（英）莱瑟（人名）"
+    ]
+  },
+  "sure": {
+    "w": "sure",
+    "p": "ʃʊr",
+    "uk": "ʃʊə(r); ʃɔː(r)",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you are sure that something is true, you are certain that it is true. If you are not sure about something, you do not know for certain what the true situation is.",
+        "zh": "确定的",
+        "ex": [
+          {
+            "en": "He'd never been in a class before and he was not even sure that he should have been teaching.",
+            "zh": "他以前从未讲过课，他甚至不能确定自己是否应当从事教学。"
+          },
+          {
+            "en": "The president has never been sure which direction he wanted to go in on this issue.",
+            "zh": "这位总统从未确定在这个问题上自己想要朝哪个方向走。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If someone is sure of getting something, they will definitely get it or they think they will definitely get it.",
+        "zh": "肯定的",
+        "ex": [
+          {
+            "en": "A lot of people think that it's better to pay for their education so that they can be sure of getting quality.",
+            "zh": "很多人认为最好是自己掏钱受教育，为的是能肯定得到高品质的教育。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you say that something is sure to happen, you are emphasizing your belief that it will happen.",
+        "zh": "一定",
+        "ex": [
+          {
+            "en": "With over 80 beaches to choose from, you are sure to find a place to lay your towel.",
+            "zh": "有八十多个海滩可供挑选，你一定能找到一个晒日光浴的地方。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Sure is used to emphasize that something such as a sign or ability is reliable or accurate. 可靠的;",
+        "zh": "准确的",
+        "ex": [
+          {
+            "en": "Sharpe's leg and shoulder began to ache, a sure sign of rain.",
+            "zh": "夏普的腿和肩开始痛了，这是要下雨的准确迹象。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 确信的，有把握的；肯定的，一定的；可靠的，准确的；一定会（发生或出现某种结果）的；紧紧的，坚定的；沉着自信的，胸有成竹的",
+      "adv. （表示同意）当然；确实，的确，诚然（用于肯定前半部分）；（回答他人的感谢）不用客气，应该的；真的，肯定，无疑（用于强调）",
+      "【名】 （Sure）（法、印、美、德）休尔（人名）"
+    ]
+  },
+  "tartan": {
+    "w": "tartan",
+    "p": "ˈtɑːrtn",
+    "uk": "ˈtɑːtn",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Tartan is a group of designs for cloth traditionally associated with Scotland. The design is made up of lines of different widths and colours crossing each other at right angles. Tartan is also used to refer to cloth which has this pattern. (苏格兰) 花格图案;",
+        "zh": "格子呢",
+        "ex": [
+          {
+            "en": "...traditional tartan kilts.",
+            "zh": "…传统的格子呢褶裙。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 格子呢（苏格兰），苏格兰格纹；（Tartan）人名；（土）塔尔坦",
+      "adj. 格子呢的，花格纹的"
+    ]
+  },
+  "existence": {
+    "w": "existence",
+    "p": "ɪɡˈzɪstəns",
+    "uk": "ɪɡˈzɪstəns",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "The existence of something is the fact that it is present in the world as a real thing.",
+        "zh": "存在",
+        "ex": [
+          {
+            "en": "...the existence of other galaxies.",
+            "zh": "…其他星系的存在。"
+          },
+          {
+            "en": "Public worries about accidents are threatening the very existence of the nuclear power industry.",
+            "zh": "公众对事故的担心正威胁着核电工业的生存。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "You can refer to someone's way of life as an existence, especially when they live under difficult conditions. (尤指困境中的)",
+        "zh": "生活方式",
+        "ex": [
+          {
+            "en": "You may be stuck with a miserable existence for the rest of your life.",
+            "zh": "你的余生可能会陷入悲惨的生活。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 存在，实有；生存，生活，生活方式；存在物，实体"
+    ]
+  },
+  "exhumation": {
+    "w": "exhumation",
+    "p": "ˌekshjuːˈmeɪʃn",
+    "uk": "ˌekshjuːˈmeɪʃn",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 发掘，尸体发掘，掘尸；（地质学）剥露（作用），指深埋岩石因侵蚀或构造作用向地表抬升的过程"
+    ]
+  },
+  "clive": {
+    "w": "clive",
+    "p": "klaɪv",
+    "uk": "klaɪv",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 克莱夫（Clive，英语男子名，也用作姓氏）；罗伯特·克莱夫（Robert Clive，英国将军及政治家，1725—1774）"
+    ]
+  },
+  "queen": {
+    "w": "queen",
+    "p": "kwiːn",
+    "uk": "kwiːn",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-TITLE/N-COUNT",
+        "tip": "",
+        "en": "A queen is a woman who rules a country as its monarch.",
+        "zh": "女王",
+        "ex": [
+          {
+            "en": "...Queen Victoria.",
+            "zh": "…维多利亚女王。"
+          }
+        ]
+      },
+      {
+        "pos": "N-TITLE/N-COUNT",
+        "tip": "",
+        "en": "A queen is a woman who is married to a king.",
+        "zh": "王后",
+        "ex": [
+          {
+            "en": "The king and queen had fled.",
+            "zh": "国王和王后已经逃跑。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If you refer to a woman as the queen of a particular activity, you mean that she is well-known for being very good at it.",
+        "zh": "出众的女子",
+        "ex": [
+          {
+            "en": "...the queen of crime writing.",
+            "zh": "…犯罪小说之王。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A queen is a male homosexual who dresses and speaks rather like a woman.",
+        "zh": "男同性恋中的女性角色",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 女王，女首领；王后；（某一活动的）出众的女子，精髓；（节日或活动中）当选要职的女子；（纸牌中的）Q牌，王后；（国际象棋中的）王后；（蜜蜂、蚂蚁等的）王，后；母猫；（举止像女人的）男同性恋者； 爱妻，女朋友",
+      "v. （国际象棋）使（兵）变后；（女人）对……摆架子，对……专横跋扈；使……成为女王或王后；做女王",
+      "【名】 （Queen）（英）奎因（人名）"
+    ]
+  },
+  "justify": {
+    "w": "justify",
+    "p": "ˈdʒʌstɪfaɪ",
+    "uk": "ˈdʒʌstɪfaɪ",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To justify a decision, action, or idea means to show or prove that it is reasonable or necessary.",
+        "zh": "证明…有理",
+        "ex": [
+          {
+            "en": "No argument can justify a war.",
+            "zh": "没有任何理由能证明一个战争有理。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To justify printed text means to adjust the spaces between the words so that each line of type is exactly the same length. 使 (文本)",
+        "zh": "对齐",
+        "ex": [
+          {
+            "en": "Click on this icon to align or justify text at both the left and right margins.",
+            "zh": "点击这个图标调整文本，使其左右两端对齐。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 是……的正当理由；对……作出解释，为……辩解；使（文本）对齐；（在上帝的眼中）称义，使有义；证明合法；整理版面"
+    ]
+  },
+  "owen": {
+    "w": "owen",
+    "p": "ˈəʊɪn",
+    "uk": "ˈəʊɪn",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 欧文（男子名）"
+    ]
+  },
+  "melissa": {
+    "w": "melissa",
+    "p": "məˈlɪsə",
+    "uk": "məˈlɪsə",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 梅利莎（女子名）；蜜蜂花"
+    ]
+  },
+  "mccarthy": {
+    "w": "mccarthy",
+    "p": "məˈkɑːrθi",
+    "uk": "məˈkɑːθi",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 麦卡锡（姓氏）"
+    ]
+  },
+  "menu": {
+    "w": "menu",
+    "p": "ˈmenjuː",
+    "uk": "ˈmenjuː",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "In a restaurant or café or at a formal meal, the menu is a list of the meals and drinks that are available.",
+        "zh": "菜单",
+        "ex": [
+          {
+            "en": "A waiter offered him the menu.",
+            "zh": "一个侍者给他送上了菜单。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A menu is the food that you serve at a meal.",
+        "zh": "饭菜",
+        "ex": [
+          {
+            "en": "Try out the menu on a few friends.",
+            "zh": "请几个朋友来尝尝这道菜。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "On a computer screen, a menu is a list of choices. Each choice represents something that you can do using the computer. (电脑屏幕上的)",
+        "zh": "菜单",
+        "ex": [
+          {
+            "en": "Hold down the shift key and press F7 to display the print menu.",
+            "zh": "按住键的同时按下键，以显示打印菜单。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 菜单；饭菜，菜肴；（电脑屏幕上的）菜单，功能选择单"
+    ]
+  },
+  "restaurant": {
+    "w": "restaurant",
+    "p": "ˈrestrɑːnt; ˈrestərɑːnt",
+    "uk": "ˈrestrɒnt",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A restaurant is a place where you can eat a meal and pay for it. In restaurants, your food is usually served to you at your table by a waiter or waitress.",
+        "zh": "餐馆",
+        "ex": [
+          {
+            "en": "They ate in an Italian restaurant in Forth Street.",
+            "zh": "他们在福斯大街的一家意大利餐馆吃了饭。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 餐馆，饭店"
+    ]
+  },
+  "chairs": {
+    "w": "chairs",
+    "p": "tʃerz",
+    "uk": "tʃeəz",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A chair is a piece of furniture for one person to sit on, with a back and four legs.",
+        "zh": "椅子",
+        "ex": [
+          {
+            "en": "He rose from his chair and walked to the window.",
+            "zh": "他从椅子上站起来走到窗户旁。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "At a university, a chair is the position or job of professor.",
+        "zh": "大学教授",
+        "ex": [
+          {
+            "en": "He has been appointed to the chair of sociology.",
+            "zh": "他受命任职社会学教授。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The person who is the chair of a committee or meeting is the person in charge of it.",
+        "zh": "主席",
+        "ex": [
+          {
+            "en": "She is the chair of the Defense Advisory Committee on Women in the Military.",
+            "zh": "她是军队女兵国防顾问委员会的主席。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you chair a meeting or a committee, you are the person in charge of it. 担任 (会议、委员会)",
+        "zh": "主席",
+        "ex": [
+          {
+            "en": "He was about to chair a meeting in Venice of E.U. foreign ministers.",
+            "zh": "他将担任威尼斯欧盟外交部长会议的主席 。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 椅子（chair 的复数）；主席，委员长（chair 的复数）；musical chairs 抢椅游戏，音乐椅游戏；人员或职位频繁更替、机构改组",
+      "v. 主持（会议、委员会），担任……主席（chair 的第三人称单数）"
+    ]
+  },
+  "disturbed": {
+    "w": "disturbed",
+    "p": "dɪˈstɜːrbd",
+    "uk": "dɪˈstɜːbd",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A disturbed person is very upset emotionally, and often needs special care or treatment.",
+        "zh": "心理不正常的",
+        "ex": [
+          {
+            "en": "...working with severely emotionally disturbed children.",
+            "zh": "…照料严重心理疾患的孩子们。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "You can say that someone is disturbed when they are very worried or anxious. 不安的;",
+        "zh": "焦虑的",
+        "ex": [
+          {
+            "en": "Doctors were disturbed that less than 30 percent of the patients were women.",
+            "zh": "医生们对女性病人占不到30％深感不安。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you describe a situation or period of time as disturbed, you mean that it is unhappy and full of problems. 不愉快的;",
+        "zh": "动荡不安的",
+        "ex": [
+          {
+            "en": "...women from disturbed backgrounds.",
+            "zh": "…出身凄苦的妇女们。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 有精神病的，心理不正常的；焦虑的，烦恼的；不幸的，多灾多难的；（睡眠）不安稳的，受干扰的",
+      "v. 打扰，妨碍；使焦虑，使烦恼（disturb 的过去式和过去分词形式）"
+    ]
+  },
+  "hearings": {
+    "w": "hearings",
+    "p": "",
+    "uk": "",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "A person's or animal's hearing is the sense which makes it possible for them to be aware of sounds.",
+        "zh": "听力",
+        "ex": [
+          {
+            "en": "His mind still seemed clear and his hearing was excellent.",
+            "zh": "他的头脑看来依然清醒，而且听力极好。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A hearing is an official meeting which is held in order to collect facts about an incident or problem.",
+        "zh": "听证会",
+        "ex": [
+          {
+            "en": "After more than two hours of pandemonium, the judge adjourned the hearing until next Tuesday.",
+            "zh": "在两个多小时的混乱之后，法官暂时中止了听证会，将其延至下周二。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If someone gives you a fair hearing or a hearing, they listen to you when you give your opinion about something.",
+        "zh": "发表意见的机会",
+        "ex": [
+          {
+            "en": "Weber gave a fair hearing to anyone who held a different opinion.",
+            "zh": "韦伯让任何持有不同意见的人有发言的机会。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If someone says something in your hearing or within your hearing, you can hear what they say because they are with you or near you.",
+        "zh": "某人听得见的范围内",
+        "ex": [
+          {
+            "en": "No one spoke disparagingly of her father in her hearing.",
+            "zh": "没有人在她跟前说过她父亲的坏话。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 听证会；倾听；（生理）听觉（hearing 的复数）"
+    ]
+  },
+  "amp": {
+    "w": "amp",
+    "p": "æmp",
+    "uk": "æmp",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An amp is the same as an .",
+        "zh": "安培",
+        "ex": [
+          {
+            "en": "Use a 3 amp fuse for equipment up to 720 watts.",
+            "zh": "最高720瓦的设备可用3安培的保险丝。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An amp is the same as an .",
+        "zh": "扩音器",
+        "ex": []
+      }
+    ],
+    "d": [
+      "abbr. 放大器（amplifier）；安培（ampere，电流强度的单位）",
+      "n. 电吉他"
+    ]
+  },
+  "arnolfini": {
+    "w": "arnolfini",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 阿尔诺非尼艺术中心（Arnolfini）：位于英格兰布里斯托尔的国际艺术中心和美术馆，提供当代艺术展览、艺术家表演、音乐和舞蹈活动、诗歌和书籍阅读、讲座以及电影。"
+    ]
+  },
+  "van": {
+    "w": "van",
+    "p": "væn",
+    "uk": "væn",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A van is a small or medium-sized road vehicle with one row of seats at the front and a space for carrying goods behind.",
+        "zh": "中小型货车",
+        "ex": []
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A van is a railway wagon, often without windows, which is used to carry luggage, goods, or mail.",
+        "zh": "行李车厢",
+        "ex": [
+          {
+            "en": "The coffin was loaded into the van of the train.",
+            "zh": "棺材被装进了火车的行李车厢内。"
+          }
+        ]
+      },
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "caravan",
+        "zh": "的缩写",
+        "ex": []
+      },
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "vanguard",
+        "zh": "的缩写",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. （厢式）小型货车；面包车；（铁路上运送包裹、邮件等的）车厢；拖车；先锋",
+      "v. 用车搬运",
+      "【名】 （Van）（老、泰、柬、缅）万（人名）"
+    ]
+  },
+  "eyck’s": {
+    "w": "eyck’s",
+    "miss": true
+  },
+  "visitors": {
+    "w": "visitors",
+    "p": "ˈvɪzɪtər",
+    "uk": "ˈvɪzɪtəz",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A visitor is someone who is visiting a person or place.",
+        "zh": "访问者",
+        "ex": [
+          {
+            "en": "The other day we had some visitors from Switzerland.",
+            "zh": "前几天我们接待了一些瑞士的来访者。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 访问者，游客，访客（visitor 的复数）"
+    ]
+  },
+  "brooke": {
+    "w": "brooke",
+    "p": "brʊk",
+    "uk": "brʊk",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 布鲁克（女子名）；布鲁克（姓氏）；鲁珀特·布鲁克（英国抒情诗人，1887—1915）"
+    ]
+  },
+  "xanthe": {
+    "w": "xanthe",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 赞茜（女子名）"
+    ]
+  },
+  "chatbot": {
+    "w": "chatbot",
+    "p": "ˈtʃætbɑːt",
+    "uk": "ˈtʃætbɒt",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "a computer program in the form of a virtual e-mail correspondent that can reply to messages from computer users",
+        "zh": "一种聊天程序",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 聊天机器人，一种能模拟人类对话并自动回复消息的聊天程序"
+    ]
+  },
+  "comics": {
+    "w": "comics",
+    "p": "ˈkɒmɪks",
+    "uk": "ˈkɒmɪks",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you describe something as comic, you mean that it makes you laugh, and is often intended to make you laugh.",
+        "zh": "喜剧的",
+        "ex": [
+          {
+            "en": "The novel is comic and tragic.",
+            "zh": "这本小说兼有喜剧和悲剧的特点。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Comic is used to describe funny entertainment, and the actors and entertainers who perform it.",
+        "zh": "滑稽的",
+        "ex": [
+          {
+            "en": "Grodin is a fine comic actor.",
+            "zh": "格罗丁是一位好的滑稽演员。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A comic is an entertainer who tells jokes in order to make people laugh.",
+        "zh": "喜剧演员",
+        "ex": [
+          {
+            "en": "...the funniest comic in America.",
+            "zh": "…美国最有趣的喜剧演员。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "The comics is the part of a newspaper that contains the comic strips. (报刊的)",
+        "zh": "连环漫画栏",
+        "ex": [
+          {
+            "en": "She read the comics in the Philadelphia Inquirer.",
+            "zh": "她看了《费城调查者报》的连环漫画。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 漫画，连环画；（报纸的）连环漫画栏（常与 the 连用）；喜剧演员，滑稽演员（comic 的复数形式）"
+    ]
+  },
+  "scholar": {
+    "w": "scholar",
+    "p": "ˈskɑːlər",
+    "uk": "ˈskɒlə(r)",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A scholar is a person who studies an academic subject and knows a lot about it.",
+        "zh": "学者",
+        "ex": [
+          {
+            "en": "The library attracts thousands of scholars and researchers.",
+            "zh": "这家图书馆吸引了数千名学者和研究人员。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 学者；有学问的人；奖学金获得者；聪颖勤奋的学生"
+    ]
+  },
+  "toys": {
+    "w": "toys",
+    "p": "tɔɪz",
+    "uk": "tɒɪz",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A toy is an object that children play with, for example, a doll or a model car.",
+        "zh": "玩具",
+        "ex": [
+          {
+            "en": "He was really too old for children's toys.",
+            "zh": "他确实过了玩孩子的玩具的年纪了。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 玩具，玩物（toy 的复数）",
+      "v. 摆弄，玩弄；调情；不很认真地考虑（toy 的第三人称单数，常与 with 连用）"
+    ]
+  },
+  "ai-enabled": {
+    "w": "ai-enabled",
+    "miss": true
+  },
+  "teams": {
+    "w": "teams",
+    "p": "tiːmz",
+    "uk": "tiːmz",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT-COLL",
+        "tip": "集体可数名词",
+        "en": "A team is a group of people who play a particular sport or game together against other similar groups of people.",
+        "zh": "运动队",
+        "ex": [
+          {
+            "en": "...football team.",
+            "zh": "…一支足球队。"
+          },
+          {
+            "en": "...the swim team.",
+            "zh": "…那支游泳队。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT-COLL",
+        "tip": "集体可数名词",
+        "en": "You can refer to any group of people who work together as a team. 团队;",
+        "zh": "组",
+        "ex": [
+          {
+            "en": "Each specialist has a team of doctors under him or her.",
+            "zh": "每位专家手下都有一组医生。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （游戏或体育运动的）队，小组；团队，工作组（team 的复数）",
+      "v. 协作，合作；组队（team 的第三人称单数，常与 up 连用）；使（颜色、布料、衣服）相配（team 的第三人称单数，常与 with 连用）"
+    ]
+  },
+  "toxic": {
+    "w": "toxic",
+    "p": "ˈtɑːksɪk",
+    "uk": "ˈtɒksɪk",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A toxic substance is poisonous.",
+        "zh": "有毒的",
+        "ex": [
+          {
+            "en": "...the cost of cleaning up toxic waste.",
+            "zh": "…清除有毒废弃物的成本。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If a financial asset is described as toxic, it is likely to cause significant loss to the holder 有毒的(资产)",
+        "zh": "",
+        "ex": []
+      }
+    ],
+    "d": [
+      "adj. 有毒的，引起中毒的；令人极不愉快的，极其有害的，恶毒的；中毒的，中毒性的；（财政）（债务）有毒的，风险高的；（证券）有毒的",
+      "n. 有毒物质，毒药（toxics）"
+    ]
+  },
+  "wastewater": {
+    "w": "wastewater",
+    "p": "ˈweɪstwɔːtər",
+    "uk": "ˈweɪstwɔːtə(r)",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 废水，污水"
+    ]
+  },
+  "expelling": {
+    "w": "expelling",
+    "p": "ɪkˈspelɪŋ",
+    "uk": "ɪkˈspelɪŋ",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone is expelled from a school or organization, they are officially told to leave because they have behaved badly.",
+        "zh": "开除",
+        "ex": [
+          {
+            "en": "More than five-thousand high school students have been expelled for cheating.",
+            "zh": "五千多名中学生因考试作弊而被开除。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If people are expelled from a place, they are made to leave it, often by force.",
+        "zh": "逐出",
+        "ex": [
+          {
+            "en": "An American academic was expelled from the country yesterday.",
+            "zh": "一名美国学者昨天被逐出该国。"
+          },
+          {
+            "en": "They were told that they should expel the refugees.",
+            "zh": "他们被告知应该逐出那些难民。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To expel something means to force it out from a container or from your body.",
+        "zh": "排出",
+        "ex": [
+          {
+            "en": "As the lungs exhale this waste, gas is expelled into the atmosphere.",
+            "zh": "当肺呼出这股废气，气体就被排到空气中。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 驱逐；开除；排出；（技术，常见于 oil expelling 等搭配）压榨法，榨油",
+      "v. 驱逐（expel 的 ing 形式）；排出"
+    ]
+  },
+  "saxony-anhalt": {
+    "w": "saxony-anhalt",
+    "miss": true
+  },
+  "watershed": {
+    "w": "watershed",
+    "p": "ˈwɔːtərʃed",
+    "uk": "ˈwɔːtəʃed",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If something such as an event is a watershed in the history or development of something, it is very important because it represents the beginning of a new stage in it. 分水岭;",
+        "zh": "转折点",
+        "ex": [
+          {
+            "en": "The election of Mary Robinson in 1990 was a watershed in Irish politics.",
+            "zh": "1990年玛丽·鲁滨逊的当选是爱尔兰政治的分水岭。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （地理）分水岭，分水线；流域，集水区；转折点，分水岭；（电视）儿童不宜节目通常要到晚间才开始播出的分水岭时段",
+      "adj. 标志转折点的，分水岭的"
+    ]
+  },
+  "deutschland": {
+    "w": "deutschland",
+    "p": "ˈdɔɪtʃˌlɑːnt",
+    "uk": "ˈdɔɪtʃlənd",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. （德）德国（等于 Germany）"
+    ]
+  },
+  "buffett": {
+    "w": "buffett",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 巴菲特（男子名）"
+    ]
+  },
+  "rests": {
+    "w": "rests",
+    "p": "rests",
+    "uk": "rests",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "QUANT",
+        "tip": "数量词",
+        "en": "The rest is used to refer to all the parts of something or all the things in a group that remain or that you have not already mentioned.",
+        "zh": "其余部分",
+        "ex": [
+          {
+            "en": "It was an experience I will treasure for the rest of my life.",
+            "zh": "这是一次我将终生珍视的经历。"
+          }
+        ]
+      },
+      {
+        "pos": "PRON",
+        "tip": "代词",
+        "en": "Rest is also a pronoun.",
+        "zh": "其余部分",
+        "ex": [
+          {
+            "en": "The first payment was made yesterday, and the rest will be paid next month.",
+            "zh": "第一笔款在昨天支付了，其余部分将在下个月支付。"
+          }
+        ]
+      },
+      {
+        "pos": "V",
+        "tip": "动词",
+        "en": "to continue to be (as specified); remain 仍然是;",
+        "zh": "保持不变",
+        "ex": [
+          {
+            "en": "rest assured",
+            "zh": ""
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "You can add and the rest or all the rest of it to the end of a statement or list when you want to refer in a vague way to other things that are associated with the ones you have already mentioned. 诸如此类;",
+        "zh": "如此等等",
+        "ex": [
+          {
+            "en": "...a man with nice clothes, an SUV, and the rest.",
+            "zh": "…一个衣着考究、开一辆四轮驱动，诸如此类的男人。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. rest 的第三人称单数形式：休息，歇息；（正式）取决于，在于（rest on/rest with）；倚靠，搁放；（法律）结束举证，陈述完毕（rest one's case）",
+      "n. rest 的复数形式：休息；休止符；支架，托架"
+    ]
   }
 }
