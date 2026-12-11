@@ -236915,5 +236915,1792 @@
       "v. rest 的第三人称单数形式：休息，歇息；（正式）取决于，在于（rest on/rest with）；倚靠，搁放；（法律）结束举证，陈述完毕（rest one's case）",
       "n. rest 的复数形式：休息；休止符；支架，托架"
     ]
+  },
+  "unchanged": {
+    "w": "unchanged",
+    "p": "ʌnˈtʃeɪndʒd",
+    "uk": "ʌnˈtʃeɪndʒd",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If something is unchanged, it has stayed the same for a particular period of time.",
+        "zh": "未改变过的",
+        "ex": [
+          {
+            "en": "For many years prices have remained virtually unchanged.",
+            "zh": "多年来价格几乎没变过。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 未改变的，未变化的，保持原状的"
+    ]
+  },
+  "de-escalation": {
+    "w": "de-escalation",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 缓和，降级，降低（战争、冲突、危机等的）强度或范围"
+    ]
+  },
+  "barrel": {
+    "w": "barrel",
+    "p": "ˈbærəl",
+    "uk": "ˈbærəl",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A barrel is a large, round container for liquids or food.",
+        "zh": "桶",
+        "ex": [
+          {
+            "en": "The wine is aged for almost a year in oak barrels.",
+            "zh": "这葡萄酒在橡木桶里陈了将近一年。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "In the oil industry, a barrel is a unit of measurement equal to 42 gallons (159 litres). 桶 (石油计量单位，等于42 加仑或159升)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "In 1989, Kuwait was exporting 1.5 million barrels of oil a day.",
+            "zh": "1989年，科威特每天出口150万桶石油。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The barrel of a gun is the tube through which the bullet moves when the gun is fired. 枪管;",
+        "zh": "炮管",
+        "ex": [
+          {
+            "en": "He pushed the barrel of the gun into the other man's open mouth.",
+            "zh": "他把枪管插入另一个人张开着的嘴里。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If a vehicle or person is barrelling in a particular direction, they are moving very quickly in that direction.",
+        "zh": "高速行驶",
+        "ex": [
+          {
+            "en": "The car was barrelling down the street at a crazy speed.",
+            "zh": "汽车沿着街道发疯一般地高速行驶。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 桶；一桶（的量）；枪管，炮管；（马等四足动物的）躯干",
+      "v. 飞奔，高速行驶；把……装入桶内",
+      "【名】 （Barrel）（法、意）巴雷尔（人名）"
+    ]
+  },
+  "crude": {
+    "w": "crude",
+    "p": "kruːd",
+    "uk": "kruːd",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A crude method or measurement is not exact or detailed, but may be useful or correct in a rough, general way.",
+        "zh": "粗略的",
+        "ex": [
+          {
+            "en": "Standard measurements of blood pressure are an important but crude way of assessing the risk of heart disease or strokes.",
+            "zh": "标准的血压测量是评估心脏病或中风风险的一种重要却粗略的方法。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "粗略地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The donors can be split – a little crudely – into two groups.",
+            "zh": "捐献者们可以分成–大致地–两个组。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you describe an object that someone has made as crude, you mean that it has been made in a very simple way or from very simple parts.",
+        "zh": "粗制的",
+        "ex": [
+          {
+            "en": "...crude wooden boxes.",
+            "zh": "…粗制的木盒子。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "粗糙地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "...a crudely carved wooden form.",
+            "zh": "…一件粗糙的木头雕刻。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 粗略的，大概的；粗糙的，粗制的；冒犯的，粗俗的；天然的，自然的",
+      "n. 原油；天然的物质"
+    ]
+  },
+  "blast": {
+    "w": "blast",
+    "p": "blæst",
+    "uk": "blɑːst",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A blast is a big explosion, especially one caused by a bomb. (尤指炸弹引起的)",
+        "zh": "大爆炸",
+        "ex": [
+          {
+            "en": "250 people were killed in the blast.",
+            "zh": "250人在这次大爆炸中丧生。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If something is blasted into a particular place or state, an explosion causes it to be in that place or state. If a hole is blasted in something, it is created by an explosion. 由爆炸生成;",
+        "zh": "由爆炸引起",
+        "ex": [
+          {
+            "en": "There is a risk that toxic chemicals might be blasted into the atmosphere.",
+            "zh": "有毒化学品有爆炸后进入空气的危险。"
+          },
+          {
+            "en": "The explosion which followed blasted out the wall of her apartment.",
+            "zh": "随后的爆炸炸开了她房间的那面墙。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If workers are blasting rock, they are using explosives to make holes in it or destroy it, for example, so that a road or tunnel can be built.",
+        "zh": "用炸药炸",
+        "ex": [
+          {
+            "en": "Local workmen were blasting the rock face beside the track in order to make it wider.",
+            "zh": "当地工人正在用炸药炸开小路旁边的岩石面以便将其拓宽。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To blast someone means to shoot them with a gun.",
+        "zh": "向…射击",
+        "ex": [
+          {
+            "en": "A son blasted his father to death after a lifetime of bullying, a court was told yesterday.",
+            "zh": "昨天有人告知法庭，一个儿子因长期受欺凌而开枪打死了其父亲。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 爆炸，爆破；冲击波；爆炸声，爆破声；强劲的（气或水）流，疾风；吹奏声，轰鸣；严厉的批评；狂欢，有趣的事；（球队或选手的）猛烈进攻；枪击；（公司、组织等发出的）群发电子邮件",
+      "v. 炸毁，爆破；轰开，炸开（通路）；向……射击，枪击；发出刺耳的高音；严厉批评，痛斥；由爆炸引起；用力踢，猛击；喷射（水流、气流等）；使枯萎；轻易击败；损坏，摧毁；开，炸开（通路）",
+      "int. 该死，讨厌",
+      "【名】 （Blast）（德）布拉斯特（人名）"
+    ]
+  },
+  "shaped": {
+    "w": "shaped",
+    "p": "ʃeɪpt",
+    "uk": "ʃeɪpt",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Something that is shaped like a particular object or in a particular way has the shape of that object or a shape of that type.",
+        "zh": "有…形状的",
+        "ex": [
+          {
+            "en": "A new perfume from Russia came in a bottle shaped like a tank.",
+            "zh": "来自俄罗斯的一种新型香水装在坦克形状的瓶子里。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 具有（或呈）……形状的；以……方式制成（或形成）的；合适的",
+      "v. 使成形，塑造；形成（某种信仰、看法等），决定（某事物的发展等）；（运动员）摆姿势，做动作（shape 的过去式和过去分词）"
+    ]
+  },
+  "deportation": {
+    "w": "deportation",
+    "p": "ˌdiːpɔːrˈteɪʃn",
+    "uk": "ˌdiːpɔːˈteɪʃn",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 驱逐出境"
+    ]
+  },
+  "wreckage": {
+    "w": "wreckage",
+    "p": "ˈrekɪdʒ",
+    "uk": "ˈrekɪdʒ",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "When something such as a plane, car, or building has been destroyed, you can refer to what remains as wreckage or the wreckage. (飞机、汽车失事或房屋遭损毁后的)",
+        "zh": "残骸",
+        "ex": [
+          {
+            "en": "Mark was dragged from the burning wreckage of his car just before it exploded.",
+            "zh": "马克刚被人从他的燃烧着的汽车残骸里拉了出来，车就爆炸了。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 残货，残骸；（计划等失败或遭到破坏后的）残余；（船只等的）失事"
+    ]
+  },
+  "misused": {
+    "w": "misused",
+    "p": "ˌmɪsˈjuːzd",
+    "uk": "ˌmɪsˈjuːzd",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "The misuse of something is incorrect, careless, or dishonest use of it. 误用;",
+        "zh": "滥用",
+        "ex": [
+          {
+            "en": "...the misuse of power and privilege.",
+            "zh": "…权力和特权的滥用。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone misuses something, they use it incorrectly, carelessly, or dishonestly. 误用;",
+        "zh": "滥用",
+        "ex": [
+          {
+            "en": "She misused her position in the appointment of 26,000 party supporters to government jobs.",
+            "zh": "她滥用职权任命了26000名党派支持者从事政府工作。"
+          },
+          {
+            "en": "Tess would like a dollar for every time she had heard that word misused by television journalists.",
+            "zh": "特丝每次听到电视台记者用错那个词，都恨不得收他们一美元。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. （misuse 的过去式和过去分词）误用，滥用：使用不当，不符合预期目的或以不恰当的方式使用。",
+      "adj. 被误用的，使用不当的。"
+    ]
+  },
+  "martial": {
+    "w": "martial",
+    "p": "ˈmɑːrʃl; ˈmɑːrʃəl",
+    "uk": "ˈmɑːʃl",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Martial is used to describe things relating to soldiers or war. 军人的;",
+        "zh": "军事的",
+        "ex": [
+          {
+            "en": "The paper was actually twice banned under the martial regime.",
+            "zh": "这份报纸在军人统治时期确实曾两次被禁。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 军事的，战争的",
+      "【名】 （Martial）（法）马夏尔（人名）"
+    ]
+  },
+  "applications": {
+    "w": "applications",
+    "p": "ˌæpləˈkeiʃ(ə)nz  ",
+    "uk": "ˌæplɪˈkeɪʃ(ə)nz",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An application for something such as a job or membership of an organization is a formal written request for it.",
+        "zh": "申请",
+        "ex": [
+          {
+            "en": "His application for membership of the organization was rejected.",
+            "zh": "他对该组织会员资格的申请被拒绝了。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "In computing, an application is a piece of software designed to carry out a particular task.",
+        "zh": "应用软件",
+        "ex": [
+          {
+            "en": "The service works as a software application that is accessed via the internet.",
+            "zh": "该业务是一个可以通过因特网访问的软件应用程序。"
+          }
+        ]
+      },
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "The application of a rule or piece of knowledge is the use of it in a particular situation.",
+        "zh": "应用",
+        "ex": [
+          {
+            "en": "Students learned the practical application of the theory they had learned in the classroom.",
+            "zh": "学生们学会了课堂上学到的理论的实际应用。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Application is hard work and concentration on what you are doing over a period of time.",
+        "zh": "勤奋",
+        "ex": [
+          {
+            "en": "...his immense talent, boundless energy and unremitting application.",
+            "zh": "…他的巨大天资、无限精力与不懈努力。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 申请，申请书；应用程序，应用软件（application 的复数）；应用，运用；敷用，涂抹，施用"
+    ]
+  },
+  "grant": {
+    "w": "grant",
+    "p": "ɡrænt",
+    "uk": "ɡrɑːnt",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A grant is an amount of money that a government or other institution gives to an individual or to an organization for a particular purpose such as education or home improvements.",
+        "zh": "补助金",
+        "ex": [
+          {
+            "en": "They'd got a special grant to encourage research.",
+            "zh": "他们已得到了一笔用来支持研究的特别补助金。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone in authority grants you something, or if something is granted to you, you are allowed to have it.",
+        "zh": "准予",
+        "ex": [
+          {
+            "en": "France has agreed to grant him political asylum.",
+            "zh": "法国已经同意给予他政治庇护。"
+          },
+          {
+            "en": "Single parents tend to grant more independence to their children than other parents do.",
+            "zh": "单亲父母往往比其他父母给予孩子们更多的自主性。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you grant that something is true, you accept that it is true, even though your opinion about it does not change.",
+        "zh": "承认",
+        "ex": [
+          {
+            "en": "The magistrates granted that the charity was justified in bringing the action.",
+            "zh": "这些地方法官承认该慈善机构提起诉讼是有正当理由的。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you say that someone takes you for granted, you are complaining that they benefit from your help, efforts, or presence without showing that they are grateful.",
+        "zh": "对某人无感激之心",
+        "ex": [
+          {
+            "en": "What right has the family to take me for granted, Martin?",
+            "zh": "这一家子有什么资格认为我所做的一切都是应该的，马丁？"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 授予，给予；承认",
+      "n. 补助金，拨款；（政府给予的）土地；给予，授予；合法转让",
+      "【名】 （Grant）（美）格朗（人名）"
+    ]
+  },
+  "beaten": {
+    "w": "beaten",
+    "p": "ˈbiːtn",
+    "uk": "ˈbiːtn",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "",
+        "tip": "",
+        "en": "Beaten is the past participle of . (beat)",
+        "zh": "的过去分词",
+        "ex": []
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "A place that is off the beaten track is in an area where not many people live or go.",
+        "zh": "人迹罕至",
+        "ex": [
+          {
+            "en": "Tiny secluded beaches can be found off the beaten track.",
+            "zh": "极小的与世隔绝的海滩能在鲜有人至之处找到。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 打败（beat 的过去分词）",
+      "adj. 被殴打的；被打败的；筋疲力竭的；锤薄的；踏平的",
+      "n. 比滕（Beaten 的英译人名）"
+    ]
+  },
+  "compact": {
+    "w": "compact",
+    "p": "kəmˈpækt; ˈkɑːmpækt",
+    "uk": "kəmˈpækt; ˈkɒmpækt",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Compact things are small or take up very little space. You use this word when you think this is a good quality.",
+        "zh": "小巧的",
+        "ex": [
+          {
+            "en": "...my compact office in Washington.",
+            "zh": "…我在华盛顿的小巧办公室。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A compact person is small but looks strong.",
+        "zh": "矮小结实的",
+        "ex": [
+          {
+            "en": "He was compact, probably no taller than me.",
+            "zh": "他矮小结实，大概没我高。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A compact or a compact car is a car that is smaller than the average car, and that is economical to run.",
+        "zh": "小型汽车",
+        "ex": []
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "a small flat case containing a mirror, face powder, etc, designed to be carried in a woman's handbag",
+        "zh": "化妆盒",
+        "ex": []
+      }
+    ],
+    "d": [
+      "adj. 小型的，袖珍的；紧凑的；紧密的，坚实的；矮小而健壮的；（演讲，作品）简洁的，简练的",
+      "n. 带镜小粉盒；合约，协定；小型汽车；袖珍物；坯块",
+      "v. 压紧，压实；缩短，精简；订立（或签订）（协定）"
+    ]
+  },
+  "high-profile": {
+    "w": "high-profile",
+    "p": "ˌhaɪ ˈproʊfaɪl",
+    "uk": "ˌhaɪ ˈprəʊfaɪl",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A high-profile person or a high-profile event attracts a lot of attention or publicity.",
+        "zh": "引人注目的",
+        "ex": [
+          {
+            "en": "...high-profile criminal defence lawyer, Gerald Shargel.",
+            "zh": "…备受关注的刑事辩护律师，杰拉尔德·夏盖尔。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 高调的，备受瞩目的，知名度高的"
+    ]
+  },
+  "liang": {
+    "w": "liang",
+    "p": "ljɑːŋ",
+    "uk": "lɪɑːŋ",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 两（中国衡量单位，亦指银两）；（Liang）人名，常作中文姓氏“梁”的罗马化拼写；（泰）良；（中）梁（普通话·威妥玛）；（中）梁（广东话·威妥玛）"
+    ]
+  },
+  "immigrant": {
+    "w": "immigrant",
+    "p": "ˈɪmɪɡrənt; ˈɪməɡrənt",
+    "uk": "ˈɪmɪɡrənt; ˈɪməɡrənt",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An immigrant is a person who has come to live in a country from some other country. Compare . (外来)",
+        "zh": "移民",
+        "ex": [
+          {
+            "en": "...illegal immigrants.",
+            "zh": "…非法移民。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （外来）移民，侨民",
+      "adj. 移民的，迁入的"
+    ]
+  },
+  "jacky": {
+    "w": "jacky",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "a native Australian",
+        "zh": "澳大利亚本地人",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 水手；杜松子酒"
+    ]
+  },
+  "teenagers": {
+    "w": "teenagers",
+    "p": "ˈtiːneɪdʒərz",
+    "uk": "",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A teenager is someone who is between thirteen and nineteen years old. 十几岁 (指13至19岁)",
+        "zh": "的人",
+        "ex": [
+          {
+            "en": "As a teenager he attended Tulse Hill Senior High School.",
+            "zh": "十几岁时，他上了塔尔斯山高级中学。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 青少年（teenager 的复数，指 13 至 19 岁的年轻人）"
+    ]
+  },
+  "subway": {
+    "w": "subway",
+    "p": "ˈsʌbweɪ",
+    "uk": "ˈsʌbweɪ",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A subway is an underground railway.",
+        "zh": "地铁",
+        "ex": []
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A subway is the same as an .",
+        "zh": "地下通道",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 地铁；地下通道",
+      "v. 乘地铁"
+    ]
+  },
+  "order": {
+    "w": "order",
+    "p": "ˈɔːrdər",
+    "uk": "ˈɔːdə(r)",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you do something in order to achieve a particular thing or in order that something can happen, you do it because you want to achieve that thing.",
+        "zh": "为了",
+        "ex": [
+          {
+            "en": "Most schools are extremely unwilling to cut down on staff in order to cut costs.",
+            "zh": "大多数学校都极不愿意为了减少开支而裁员。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If someone must be in a particular situation in order to achieve something they want, they cannot achieve that thing if they are not in that situation. (唯有…)",
+        "zh": "才能",
+        "ex": [
+          {
+            "en": "We need to get rid of the idea that we must be liked all the time in order to be worthwhile.",
+            "zh": "我们需要摆脱那种必须一直受人爱戴才有价值的观念。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If something must happen in order for something else to happen, the second thing cannot happen if the first thing does not happen.",
+        "zh": "为了使",
+        "ex": [
+          {
+            "en": "In order for their computers to trace a person's records, they need both the name and address of the individual.",
+            "zh": "为了使他们的计算机跟踪某个人的记录，他们需要这个人的名字和地址。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If a person in authority orders someone to do something, they tell them to do it.",
+        "zh": "命令",
+        "ex": [
+          {
+            "en": "Williams ordered him to leave.",
+            "zh": "威廉斯命令他离开。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 顺序，次序；条理；秩序，治安；命令，指示；点餐，订购；点的餐，订购的货物；汇票，送货单；（社会的）制度，结构；社会阶级，阶层；种类，水准；（会议的）程序，规程；宗教团体，（尤指）修道会；秘密组织（社团）；圣职，牧师职（orders）；勋位，勋爵士团；（动植物）目；（军）专用装备；勋章；装饰样式；（数）阶；（计算机的）等待队列",
+      "v. 命令，指示；订购，订货；点（酒菜等）；排列，整理"
+    ]
+  },
+  "published": {
+    "w": "published",
+    "p": "ˈpʌblɪʃt",
+    "uk": "ˈpʌblɪʃt",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When a company publishes a book or magazine, it prints copies of it, which are sent to stores to be sold.",
+        "zh": "出版",
+        "ex": [
+          {
+            "en": "They publish reference books.",
+            "zh": "他们出版参考书。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When the people in charge of a newspaper or magazine publish a piece of writing or a photograph, they print it in their newspaper or magazine.",
+        "zh": "刊登",
+        "ex": [
+          {
+            "en": "Womens' magazines just don't publish articles on the harmful effects of smoking.",
+            "zh": "女性杂志就是不刊登关于吸烟有害的文章。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone publishes a book or an article that they have written, they arrange to have it published. 出版;",
+        "zh": "发表",
+        "ex": [
+          {
+            "en": "Walker has published four books of her verse.",
+            "zh": "沃克已经出版了4本诗集。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you publish information or an opinion, you make it known to the public by having it printed in a newspaper, magazine, or official document.",
+        "zh": "公开",
+        "ex": [
+          {
+            "en": "The demonstrators called on the government to publish a list of registered voters.",
+            "zh": "示威者要求政府公开已登记的选民名单。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 已出版的，已发行的，已发布的",
+      "v. publish 的过去式和过去分词：出版，发行（书、杂志等）；（作家、音乐家等）发表（自己的作品），使（作品）出版；刊登（文章等）；向公众公布（信息）；在互联网上发表，发布（内容）"
+    ]
+  },
+  "ado": {
+    "w": "ado",
+    "p": "əˈduː",
+    "uk": "əˈduː",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you do something without further ado or without more ado, you do it at once and do not discuss or delay it any longer. 废话;",
+        "zh": "耽搁",
+        "ex": [
+          {
+            "en": "\"And now, without further ado, let me introduce our benefactor.\"",
+            "zh": "“现在，闲话少说，让我来介绍一下我们的捐赠人。”"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 麻烦，困难；纷扰，忙乱；（Ado）（意、尼）阿杜（人名）"
+    ]
+  },
+  "soon": {
+    "w": "soon",
+    "p": "suːn",
+    "uk": "suːn",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "If something is going to happen soon, it will happen after a short time. If something happened soon after a particular time or event, it happened a short time after it.",
+        "zh": "不久",
+        "ex": [
+          {
+            "en": "You'll be hearing from us very soon.",
+            "zh": "你很快就会收到我们来信的。"
+          },
+          {
+            "en": "This chance has come sooner than I expected.",
+            "zh": "这个机会比我预想的来得快。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you say that something happens as soon as something else happens, you mean that it happens immediately after the other thing.",
+        "zh": "一…就",
+        "ex": [
+          {
+            "en": "As soon as relations improve they will be allowed to go.",
+            "zh": "关系一改善他们就会获准离开。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you say that you would just as soon do something or you'd just as soon do it, you mean that you would prefer to do it.",
+        "zh": "宁愿",
+        "ex": [
+          {
+            "en": "These people could afford to retire to Florida but they'd just as soon stay put.",
+            "zh": "这些人能负担得起退隐到佛罗里达，但他们宁愿留在原地。"
+          },
+          {
+            "en": "I'd just as soon not have to make this public.",
+            "zh": "我宁愿不公开此事。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adv. 很快，马上，不久；早，快；宁可，宁愿"
+    ]
+  },
+  "speeches": {
+    "w": "speeches",
+    "p": "ˈspiːtʃɪz",
+    "uk": "ˈspiːtʃɪz",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Speech is the ability to speak or the act of speaking. 言语能力;",
+        "zh": "说话",
+        "ex": [
+          {
+            "en": "...the development of speech in children.",
+            "zh": "…孩子言语能力的发展。"
+          },
+          {
+            "en": "Intoxication interferes with speech and coordination.",
+            "zh": "醉酒影响言语能力和协调性。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "Your speech is the way in which you speak.",
+        "zh": "说话方式",
+        "ex": [
+          {
+            "en": "His speech became increasingly thick and nasal.",
+            "zh": "他说话变得越来越带口音且鼻音越来越重。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Speech is spoken language.",
+        "zh": "口语",
+        "ex": [
+          {
+            "en": "He could imitate in speech or writing most of those he admired.",
+            "zh": "他能在口语或书写中模仿大多数他崇拜的人。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A speech is a formal talk which someone gives to an audience.",
+        "zh": "演说",
+        "ex": [
+          {
+            "en": "She is due to make a speech on the economy next week.",
+            "zh": "她将在下周作有关经济的演说。"
+          },
+          {
+            "en": "He delivered his speech in French.",
+            "zh": "他用法语作的演讲。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 演讲，发言，致辞（speech 的复数形式）；（戏剧）人物的台词，独白"
+    ]
+  },
+  "quotes": {
+    "w": "quotes",
+    "p": "kwoʊts",
+    "uk": "kwəʊts",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you quote someone as saying something, you repeat what they have written or said. 引用;",
+        "zh": "引述",
+        "ex": [
+          {
+            "en": "He quoted Mr. Polay as saying that peace negotiations were already underway.",
+            "zh": "他引用波利先生的话说，和平谈判已在进行。"
+          },
+          {
+            "en": "I gave the letter to the local press and they quoted from it.",
+            "zh": "我把信交给了当地的报社，他们从中引用了内容。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A quote from a book, poem, play, or speech is a passage or phrase from it. 引文;",
+        "zh": "引语",
+        "ex": [
+          {
+            "en": "The paper starts its editorial comment with a quote from an unnamed member of the House.",
+            "zh": "该报社论以一位匿名议员的引语展开。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you quote something such as a law or a fact, you state it because it supports what you are saying. 引用 (法律条款、事实等)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The Congresswoman quoted statistics saying that the standard of living of the poorest people had fallen.",
+            "zh": "这位女国会议员援引统计数据说，赤贫人口的生活水平已经下降。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone quotes a price for doing something, they say how much money they would charge you for a service they are offering or a for a job that you want them to do. 报 (价)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "A travel agent quoted her $260 for a flight from Boston to New Jersey.",
+            "zh": "一家旅行社给她从波士顿到新泽西的航班报价$260。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 引号；引用，引文，引语；（商业/金融）报价，行情（quote 的复数）",
+      "v. 引用，引述，复述；报价，报…的牌价（均为 quote 的第三人称单数）"
+    ]
+  },
+  "geminid": {
+    "w": "geminid",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "a member of a shower of meteors (the Geminids) occurring annually around December 13",
+        "zh": "双子座流星",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 双子座流星群"
+    ]
+  },
+  "meteor": {
+    "w": "meteor",
+    "p": "ˈmiːtiər; ˈmiːtiɔːr",
+    "uk": "ˈmiːtiə(r); ˈmiːtiɔː(r)",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A meteor is a piece of rock or metal that burns very brightly when it enters the Earth's atmosphere from space.",
+        "zh": "流星",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 流星；大气现象"
+    ]
+  },
+  "occur": {
+    "w": "occur",
+    "p": "əˈkɜːr",
+    "uk": "əˈkɜː(r)",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "When something occurs, it happens.",
+        "zh": "发生",
+        "ex": [
+          {
+            "en": "If headaches only occur at night, lack of fresh air and oxygen is often the cause.",
+            "zh": "如果头痛只发生在晚上，缺少新鲜空气和氧气常常是其原因。"
+          },
+          {
+            "en": "The crash occurred when the crew shut down the wrong engine.",
+            "zh": "机组人员关错发动机后就坠毁了。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "When something occurs in a particular place, it exists or is present there. (某事物在某地)",
+        "zh": "出现",
+        "ex": [
+          {
+            "en": "These snails do not occur on low-lying coral islands.",
+            "zh": "这些蜗牛不会出现在低洼的珊瑚岛上。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If a thought or idea occurs to you, you suddenly think of it or realize it. (想法、主意在某人脑海中)",
+        "zh": "突然出现",
+        "ex": [
+          {
+            "en": "It did not occur to me to check my insurance policy.",
+            "zh": "我没想到要核对我的保险单。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. （尤指意外地）发生；存在，出现；（想法）产生"
+    ]
+  },
+  "shower": {
+    "w": "shower",
+    "p": "ˈʃaʊər",
+    "uk": "ˈʃaʊə(r)",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A shower is a device for washing yourself. It consists of a pipe which ends in a flat cover with a lot of holes in it so that water comes out in a spray.",
+        "zh": "淋浴器",
+        "ex": [
+          {
+            "en": "She heard him turn on the shower.",
+            "zh": "她听见他拧开了淋浴器。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A shower is a small enclosed area containing a shower.",
+        "zh": "淋浴间",
+        "ex": [
+          {
+            "en": "Do you sing in the shower?",
+            "zh": "你在淋浴间里唱歌吗？"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The showers or the shower in a place such as a gym is the area containing showers. (体育馆等的)",
+        "zh": "浴室",
+        "ex": [
+          {
+            "en": "The showers are a mess.",
+            "zh": "那些浴室一片狼藉。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If you take a shower, you wash yourself by standing under a spray of water from a shower.",
+        "zh": "淋浴",
+        "ex": [
+          {
+            "en": "I think I'll take a shower before dinner.",
+            "zh": "我想晚饭前我要来次淋浴。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 淋浴器，花洒；淋浴间，淋浴室；淋浴，洗澡；阵雨，阵雪；（落下的东西）一大批，一阵； 流星雨；（为即将结婚或分娩的女子举行的）送礼聚会； 一群乌合之众，一群笨蛋",
+      "v. 淋浴，洗澡；洒落，（使）纷纷降落；朝......阵雨般地扔（大量小东西）（shower sb. with）；大量给予，慷慨给予"
+    ]
+  },
+  "plentiful": {
+    "w": "plentiful",
+    "p": "ˈplentɪf(ə)l",
+    "uk": "ˈplentɪf(ə)l",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Things that are plentiful exist in such large amounts or numbers that there is enough for people's wants or needs.",
+        "zh": "富足的",
+        "ex": [
+          {
+            "en": "Fish are plentiful in the lake.",
+            "zh": "这个湖里鱼很多。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 丰富的，众多的"
+    ]
+  },
+  "reliable": {
+    "w": "reliable",
+    "p": "rɪˈlaɪəbl",
+    "uk": "rɪˈlaɪəbl",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "People or things that are reliable can be trusted to work well or to behave in the way that you want them to.",
+        "zh": "可靠的",
+        "ex": [
+          {
+            "en": "She was efficient and reliable.",
+            "zh": "她既能干又可靠。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "可靠地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "It's been working reliably for years.",
+            "zh": "它多年来一直可靠地运转着。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Information that is reliable or that is from a reliable source is very likely to be correct. (信息)",
+        "zh": "可靠的",
+        "ex": [
+          {
+            "en": "There is no reliable information about civilian casualties.",
+            "zh": "还没有关于平民伤亡的可靠信息。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "可靠地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Sonia, we are reliably informed, loves her family very much.",
+            "zh": "我们得到可靠消息，索尼亚非常爱她的家人。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 可靠的，可信赖的；真实可信的，确凿的；（汽车、设备、系统等）耐用的，性能稳定的",
+      "n. 可靠的人（或物）"
+    ]
+  },
+  "showers": {
+    "w": "showers",
+    "p": "",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A shower is a device for washing yourself. It consists of a pipe which ends in a flat cover with a lot of holes in it so that water comes out in a spray.",
+        "zh": "淋浴器",
+        "ex": [
+          {
+            "en": "She heard him turn on the shower.",
+            "zh": "她听见他拧开了淋浴器。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A shower is a small enclosed area containing a shower.",
+        "zh": "淋浴间",
+        "ex": [
+          {
+            "en": "Do you sing in the shower?",
+            "zh": "你在淋浴间里唱歌吗？"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The showers or the shower in a place such as a gym is the area containing showers. (体育馆等的)",
+        "zh": "浴室",
+        "ex": [
+          {
+            "en": "The showers are a mess.",
+            "zh": "那些浴室一片狼藉。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If you take a shower, you wash yourself by standing under a spray of water from a shower.",
+        "zh": "淋浴",
+        "ex": [
+          {
+            "en": "I think I'll take a shower before dinner.",
+            "zh": "我想晚饭前我要来次淋浴。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （气象）阵雨（shower 的复数形式）；淋浴（shower 的复数形式，常作 take/have showers）；淋浴站、淋浴设备；淋浴间、淋浴区；一阵，大量落下之物（常作 showers of sth）；（Showers）人名；肖沃斯",
+      "v. 洗淋浴，洗澡（shower 的第三人称单数形式）；大量给予或抛撒（如 shower sb/sth with sth）"
+    ]
+  },
+  "toward": {
+    "w": "toward",
+    "p": "tɔːrd; twɔːrd; toʊrd",
+    "uk": "təˈwɔːd",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "PREP",
+        "tip": "介词",
+        "en": "If you move, look, or point toward something or someone, you move, look, or point in their direction.",
+        "zh": "向",
+        "ex": [
+          {
+            "en": "They were all moving toward him down the stairs.",
+            "zh": "他们都正朝着他走下楼梯。"
+          },
+          {
+            "en": "When he looked toward me, I smiled and waved.",
+            "zh": "他朝我看时，我微笑着挥了挥手。"
+          }
+        ]
+      },
+      {
+        "pos": "PREP",
+        "tip": "介词",
+        "en": "If things develop toward a particular situation, that situation becomes nearer in time or more likely to happen.",
+        "zh": "趋向",
+        "ex": [
+          {
+            "en": "The agreement is a major step toward peace.",
+            "zh": "这项协议是走向和平的一大步。"
+          }
+        ]
+      },
+      {
+        "pos": "PREP",
+        "tip": "介词",
+        "en": "If you have a particular attitude toward something or someone, you have that attitude when you think about them or deal with them.",
+        "zh": "对",
+        "ex": [
+          {
+            "en": "My attitude toward religion has been shaped by this man.",
+            "zh": "我对宗教的态度受到了这个男人的影响。"
+          }
+        ]
+      },
+      {
+        "pos": "PREP",
+        "tip": "介词",
+        "en": "If something happens toward a particular time, it happens just before that time. 接近 (时间)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "There was a forecast of cooler weather toward the end of the week.",
+            "zh": "天气预报说接近周末时天气会更凉爽。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "prep. 向，朝，往；趋向，趋于；对于；接近（时间）；靠近；用于，为了（同 towards）",
+      "adj. 即将来到的；进行中的"
+    ]
+  },
+  "hamas": {
+    "w": "hamas",
+    "p": "ˈhɑːmɑːs",
+    "uk": "ˈhɑːmɑːs",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "an organization founded in 1987 with the aim of establishing an Islamic state in Palestine 哈马斯;",
+        "zh": "以建立巴勒斯坦内的伊斯兰政府为目的的组织",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 伊斯兰抵抗运动"
+    ]
+  },
+  "deprived": {
+    "w": "deprived",
+    "p": "dɪˈpraɪvd",
+    "uk": "dɪˈpraɪvd",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Deprived people or people from deprived areas do not have the things that people consider to be essential in life, for example, acceptable living conditions or education.",
+        "zh": "贫困的",
+        "ex": [
+          {
+            "en": "...probably the most severely deprived children in the country.",
+            "zh": "…可能是该国最贫困的儿童们。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj.  贫困的，穷苦的，（物质上和文化上）严重匮乏的；（人）丧失的，被剥夺的",
+      "v. 剥夺，使丧失；革职（尤指革除神职人员的职务）（deprive 的过去式和过去分词）"
+    ]
+  },
+  "primed": {
+    "w": "primed",
+    "p": "praɪmd",
+    "uk": "praɪmd",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "You use prime to describe something that is most important in a situation.",
+        "zh": "主要的",
+        "ex": [
+          {
+            "en": "Political stability, meanwhile, will be a prime concern.",
+            "zh": "与此同时，政治稳定将是头等大事。"
+          },
+          {
+            "en": "It could be a prime target for guerrilla attack.",
+            "zh": "它会是游击队进攻的一个主要目标。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "You use prime to describe something that is of the best possible quality.",
+        "zh": "最佳的",
+        "ex": [
+          {
+            "en": "The location of these beaches makes them prime sites for development.",
+            "zh": "这些海滩的位置使它们成为开发的最佳选址。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "You use prime to describe an example of a particular kind of thing that is absolutely typical.",
+        "zh": "最典型的",
+        "ex": [
+          {
+            "en": "The prime example is Macy's, once the undisputed king of California retailers.",
+            "zh": "最典型的例子是梅西百货，曾是加州零售商们公认的王者。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If someone or something is in their prime, they are at the stage in their existence when they are at their strongest, most active, or most successful.",
+        "zh": "鼎盛时期",
+        "ex": [
+          {
+            "en": "Maybe I'm just coming into my prime now.",
+            "zh": "可能我刚迈入我的最佳时期。"
+          },
+          {
+            "en": "We've had a series of athletes trying to come back well past their prime.",
+            "zh": "我们有不少早已过了鼎盛时期的运动员在试图复出。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 待发的，准备就绪的（常作表语，后接 for 或 to do）；（心理学、免疫学等）受预刺激的，致敏的；（生物学）处于始发态的",
+      "v. （prime 的过去分词）使做好准备（常指事先交代信息、建议等）；装填，装好引信（用于武器、炸弹等）；使泵起动（注水以排除空气）；涂底漆"
+    ]
+  },
+  "babies": {
+    "w": "babies",
+    "p": "ˈbeɪbiz",
+    "uk": "",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A baby is a very young child, especially one that cannot yet walk or talk.",
+        "zh": "婴儿",
+        "ex": [
+          {
+            "en": "She used to take care of me when I was a baby.",
+            "zh": "她曾在我还是婴儿的时候照看过我。"
+          },
+          {
+            "en": "My wife has just had a baby.",
+            "zh": "我妻子刚生小孩。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A baby animal is a very young animal.",
+        "zh": "幼崽",
+        "ex": [
+          {
+            "en": "...a baby elephant.",
+            "zh": "…一头幼象。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If you refer to someone as a baby, you mean that they are behaving in a cowardly way or they are being too sensitive about something.",
+        "zh": "孩子气的人",
+        "ex": [
+          {
+            "en": "I know he's an ex-champion boxer, but he can be a big baby sometimes! He hates spiders.",
+            "zh": "我知道他是前拳击冠军，但有时他像个大孩子！他恨蜘蛛。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Baby vegetables are vegetables picked when they are very small. (蔬菜)",
+        "zh": "小的",
+        "ex": [
+          {
+            "en": "Cook the baby potatoes in their skins.",
+            "zh": "把这些小土豆连皮煮。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 婴儿，宝宝（baby 的复数）；幼崽（baby 的复数）；（Babies）人名（德语姓氏，译作巴比斯）",
+      "v. 娇纵，溺爱（baby 的第三人称单数）"
+    ]
+  },
+  "hemp": {
+    "w": "hemp",
+    "p": "hemp",
+    "uk": "hemp",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Hemp is a plant used for making rope or the drug marijuana. 大麻(植物)",
+        "zh": "",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 大麻；麻类植物；大麻烟卷",
+      "adj. 大麻类植物的",
+      "n. （Hemp）人名；（英）亨普"
+    ]
+  },
+  "lucrative": {
+    "w": "lucrative",
+    "p": "ˈluːkrətɪv",
+    "uk": "ˈluːkrətɪv",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A lucrative activity, job, or business deal is very profitable.",
+        "zh": "获利丰厚的",
+        "ex": [
+          {
+            "en": "Thousands of ex-army officers have found lucrative jobs in private security firms.",
+            "zh": "成千上万的退役军官在私人保安公司找到了薪水丰厚的工作。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 获利多的，赚大钱的"
+    ]
+  },
+  "colorado’s": {
+    "w": "colorado’s",
+    "miss": true
+  },
+  "pole": {
+    "w": "pole",
+    "p": "poʊl",
+    "uk": "pəʊl",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A pole is a long thin piece of wood or metal, used especially for supporting things. 柱;",
+        "zh": "杆",
+        "ex": [
+          {
+            "en": "The truck crashed into a telegraph pole.",
+            "zh": "卡车撞上了电线杆。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The Earth's poles are the two opposite ends of its axis, its most northern and southern points.",
+        "zh": "地极",
+        "ex": [
+          {
+            "en": "For six months of the year, there is hardly any light at the poles.",
+            "zh": "一年中的6个月里，地球的两极几乎没有任何光线。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The two poles of a magnet are the two ends of the magnet where the magnetic force is strongest.",
+        "zh": "磁极",
+        "ex": [
+          {
+            "en": "The important fact is that the two poles of the magnet work in opposite ways.",
+            "zh": "重要的事实是，磁体两极的运行方式完全相反。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The two poles of a range of qualities, opinions, or beliefs are the completely opposite qualities, opinions, or beliefs at either end of the range. (品质、观点或信仰)",
+        "zh": "截然相反的两极",
+        "ex": [
+          {
+            "en": "The two politicians represent opposite poles of the political spectrum.",
+            "zh": "这两位政治家代表了各种政治倾向中的两个极端。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 杆，柱；地极；截然相反的两极之一；磁极；滑雪杖（ski pole 的简称）；简易鱼竿；直干幼树；电极；车辕；（几何）（球体的）轴极；（几何）（极坐标的）极点；（细胞、器官、身体部分的）极；杆（尤指用来测量土地长度的单位）",
+      "v. 用篙撑（船）",
+      "n. （Pole）波兰人",
+      "【名】 （Pole）波列（人名）"
+    ]
+  },
+  "neutrino": {
+    "w": "neutrino",
+    "p": "nuːˈtriːnoʊ",
+    "uk": "njuːˈtriːnəʊ",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "a stable leptonic neutral elementary particle with very small or possibly zero rest mass and spin  that travels at the speed of light. Three types exist, associated with the electron, the muon, and the tau particle",
+        "zh": "中微子",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. （粒子物理学）中微子：一种电中性、质量极小的轻子，自旋为1/2，主要参与弱相互作用；亦译“微中子”。"
+    ]
+  },
+  "halzen": {
+    "w": "halzen",
+    "miss": true
+  },
+  "icecube": {
+    "w": "icecube",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 小方冰块"
+    ]
+  },
+  "metals": {
+    "w": "metals",
+    "p": "ˈmetlz",
+    "uk": "ˈmet(ə)lz",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-MASS",
+        "tip": "集合名词",
+        "en": "Metal is a hard substance such as iron, steel, gold, or lead.",
+        "zh": "金属",
+        "ex": [
+          {
+            "en": "...pieces of furniture in wood, metal, and glass.",
+            "zh": "…用木料、金属和玻璃制成的一件件家具。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 金属（metal 的复数形式）；（商业/工业）五金，金属制品"
+    ]
+  },
+  "kenneth": {
+    "w": "kenneth",
+    "p": "ˈkenɪθ",
+    "uk": "ˈkenɪθ",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 肯尼思（男子名）；名字寓意“英俊的领导者”"
+    ]
+  },
+  "cukier": {
+    "w": "cukier",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n．Cukier是波兰语中的“糖”的意思。"
+    ]
+  },
+  "lifeblood": {
+    "w": "lifeblood",
+    "p": "ˈlaɪfblʌd",
+    "uk": "ˈlaɪfblʌd",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "The lifeblood of an organization, area, or person is the most important thing that they need in order to exist, develop, or be successful.",
+        "zh": "生命线",
+        "ex": [
+          {
+            "en": "Small businesses are the lifeblood of the economy.",
+            "zh": "小型企业是经济的生力军。"
+          },
+          {
+            "en": "Coal and steel were the region's lifeblood.",
+            "zh": "煤炭和钢铁曾是这个地区的生命线。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 命脉，生命线，命根子；生命之血，维持生命所必需的血液（多用于文学或宗教语境）"
+    ]
   }
 }
