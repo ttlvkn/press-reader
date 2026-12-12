@@ -238702,5 +238702,1915 @@
     "d": [
       "n. 命脉，生命线，命根子；生命之血，维持生命所必需的血液（多用于文学或宗教语境）"
     ]
+  },
+  "hydrogen": {
+    "w": "hydrogen",
+    "p": "ˈhaɪdrədʒən",
+    "uk": "ˈhaɪdrədʒən",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Hydrogen is a colourless gas that is the lightest and commonest element in the universe.",
+        "zh": "氢",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 氢，氢气"
+    ]
+  },
+  "microscopes": {
+    "w": "microscopes",
+    "p": "ˈmaɪkrəˌskoʊps",
+    "uk": "",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A microscope is a scientific instrument which makes very small objects look bigger so that more detail can be seen.",
+        "zh": "显微镜",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. （光）显微镜（microscope 的复数）"
+    ]
+  },
+  "fir-shaped": {
+    "w": "fir-shaped",
+    "miss": true
+  },
+  "molecule": {
+    "w": "molecule",
+    "p": "ˈmɑːlɪkjuːl",
+    "uk": "ˈmɒlɪkjuːl",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A molecule is the smallest amount of a chemical substance which can exist by itself.",
+        "zh": "分子",
+        "ex": [
+          {
+            "en": "...the hydrogen bonds between water molecules.",
+            "zh": "…水分子之间的氢连接。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 分子，摩尔；少量，一点儿；微小颗粒，微粒"
+    ]
+  },
+  "promised": {
+    "w": "promised",
+    "p": "ˈprɑːmɪst",
+    "uk": "ˈprɒmɪst",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you promise that you will do something, you say to someone that you will definitely do it.",
+        "zh": "承诺",
+        "ex": [
+          {
+            "en": "The post office has promised to resume first class mail delivery to the area on Friday.",
+            "zh": "邮局已承诺在星期五恢复该地区第一类邮件的递送。"
+          },
+          {
+            "en": "He had promised that the rich and privileged would no longer get preferential treatment.",
+            "zh": "他已承诺富人和特权阶层将不会再得到优待。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you promise someone something, you tell them that you will definitely give it to them or make sure that they have it. 向 (某人) 承诺 (给予他们某物); 向 (某人) 保证 (他们获得某物)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "In 1920 the great powers promised them an independent state.",
+            "zh": "1920年，列强们曾答应让他们成为一个独立国家。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A promise is a statement that you make to a person in which you say that you will definitely do something or give them something.",
+        "zh": "诺言",
+        "ex": [
+          {
+            "en": "If you make a promise, you should keep it.",
+            "zh": "如果你许下一个诺言，你就应该遵守它。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If a situation or event promises to have a particular quality or to be a particular thing, it shows signs that it will have that quality or be that thing.",
+        "zh": "预示",
+        "ex": [
+          {
+            "en": "While it will be fun, the seminar also promises to be most instructive.",
+            "zh": "这次专题讨论会将会很有趣，也一定会非常有启发性。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. promise 的过去式和过去分词：允诺，许诺，答应；预示；给人以……的指望或希望；有指望，有前途；〈古〉许配",
+      "adj. 被承诺的，约定的，应许的；〈古〉许配的，已订婚的"
+    ]
+  },
+  "evasive": {
+    "w": "evasive",
+    "p": "ɪˈveɪsɪv",
+    "uk": "ɪˈveɪsɪv",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you describe someone as evasive, you mean that they deliberately avoid giving clear direct answers to questions.",
+        "zh": "避而不谈的",
+        "ex": [
+          {
+            "en": "He was evasive about the circumstances of his first meeting with Stanley Dean.",
+            "zh": "他对与斯坦利·迪安第一次见面的情形避而不谈。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "避而不谈地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "\"Until I can speak to your husband I can't come to any conclusion about that,\" Manuel said evasively.",
+            "zh": "“关于那件事情我要跟你丈夫谈了之后才能作出结论，”曼纽尔托辞说。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you take evasive action, you deliberately move away from someone or something in order to avoid meeting them or being hit by them.",
+        "zh": "采取退避行动",
+        "ex": [
+          {
+            "en": "At least four high-flying warplanes had to take evasive action.",
+            "zh": "至少有4架高空飞行战机不得不采取退避行动。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 不坦率的，模棱两可的；逃避的，规避的"
+    ]
+  },
+  "courier": {
+    "w": "courier",
+    "p": "ˈkəriər",
+    "uk": "ˈkʊriə(r)",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A courier is a person who is paid to take letters and packages direct from one place to another.",
+        "zh": "信使",
+        "ex": [
+          {
+            "en": "...a motorcycle courier.",
+            "zh": "…一名骑摩托车的信使。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you courier something somewhere, you send it there by courier.",
+        "zh": "让信使送",
+        "ex": [
+          {
+            "en": "I couriered it to Darren in New York.",
+            "zh": "我让信使把它送给在纽约的达伦。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 导游，旅游服务员；快递员，快递公司；（地下或间谍组织的）情报员",
+      "v. 专递投送，通过信使或递送员递送（货物或文件）",
+      "【名】 （Courier）（英、法）库里耶（人名）"
+    ]
+  },
+  "regulator": {
+    "w": "regulator",
+    "p": "ˈreɡjuleɪtər; ˈreɡjəˌleɪtər",
+    "uk": "ˈreɡjuleɪtə(r); ˈreɡjʊleɪtə; ˈreɡjəleɪtə",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A regulator is a person or organization appointed by a government to regulate an area of activity such as banking or industry. 监管人;",
+        "zh": "监管机构",
+        "ex": [
+          {
+            "en": "An independent regulator will be appointed to ensure fair competition.",
+            "zh": "一个独立的监管机构将受委派来确保公平竞争。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "监管的",
+        "zh": "",
+        "ex": [
+          {
+            "en": "...the U.S.'s financial regulatory system.",
+            "zh": "…美国的金融监管系统。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （某行业的）监管者，监管机构；调节器，校准器"
+    ]
+  },
+  "ofcom": {
+    "w": "ofcom",
+    "p": "ˈɒfkɒm",
+    "uk": "ˈɒfkɒm",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N ACRONYM for",
+        "tip": "",
+        "en": "Office of Communications: a government body regulating the telecommunications industries; a super-regulator merging the Radio Authority, Independent Television Commission, and Oftel (英国)",
+        "zh": "通信管理局",
+        "ex": []
+      }
+    ],
+    "d": [
+      "abbr. Office of Communications 通信管理局"
+    ]
+  },
+  "considers": {
+    "w": "considers",
+    "p": "kənˈsɪdərz",
+    "uk": "kənˈsɪdəz",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you consider a person or thing to be something, you have the opinion that this is what they are.",
+        "zh": "认为",
+        "ex": [
+          {
+            "en": "We don't consider our customers to be mere consumers; we consider them to be our friends.",
+            "zh": "我们没有视我们的顾客为纯粹的消费者；我们视他们为我们的朋友。"
+          },
+          {
+            "en": "I had always considered myself a strong, competent woman.",
+            "zh": "我曾一直以为自己是个坚强能干的女人。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you consider something, you think about it carefully. 仔细考虑 (某事物)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The administration continues to consider ways to resolve the situation.",
+            "zh": "政府继续仔细考虑解决这种情况的办法。"
+          },
+          {
+            "en": "You do have to consider the feelings of those around you.",
+            "zh": "你真的得仔细考虑你身边那些人的感受。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you are considering doing something, you intend to do it, but have not yet made a final decision whether to do it. 考虑 (做某事)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "I had seriously considered telling the story from the point of view of the wives.",
+            "zh": "我曾认真考虑过从妻子们的角度来讲述这个故事。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. consider 的第三人称单数一般现在时形式；考虑，思考：仔细思考某事物或某个问题，以便作出决定或形成观点（后接动名词时表示考虑做某事）；认为，把……看作：把某人或某事物看作具有某种特点或价值；顾及，体谅，考虑到：在判断、决定或行动时把某人的感受或相关因素考虑在内。"
+    ]
+  },
+  "rockers": {
+    "w": "rockers",
+    "p": "",
+    "uk": "",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A rocker is a chair that is built on two curved pieces of wood so that you can rock yourself backward and forward while you are sitting in it.",
+        "zh": "摇椅",
+        "ex": []
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A rocker is someone who performs rock music.",
+        "zh": "摇滚歌手",
+        "ex": [
+          {
+            "en": "...American rockers Guns 'N' Roses.",
+            "zh": "...美国摇滚乐队“枪炮与玫瑰”。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 摇篮；摇摆物（rocker 的复数形式）"
+    ]
+  },
+  "boy": {
+    "w": "boy",
+    "p": "bɔɪ",
+    "uk": "bɔɪ",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A boy is a child who will grow up to be a man.",
+        "zh": "男孩",
+        "ex": [
+          {
+            "en": "He was still just a boy.",
+            "zh": "他还只是个男孩。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "You can refer to a young man as a boy, especially when talking about relationships between boys and girls.",
+        "zh": "小伙子",
+        "ex": [
+          {
+            "en": "...the age when girls get interested in boys.",
+            "zh": "…女孩儿开始对小伙子感兴趣的年纪。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Someone's boy is their son.",
+        "zh": "儿子",
+        "ex": [
+          {
+            "en": "Eric was my cousin Edward's boy.",
+            "zh": "埃里克是我堂兄爱德华的儿子。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "You can refer to a man as a boy, especially when you are talking about him in an affectionate way.",
+        "zh": "小伙儿",
+        "ex": [
+          {
+            "en": "...the local boy who made president.",
+            "zh": "…那个当上总统的本地小伙儿。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 男孩；儿子；男青年，小伙子；男性朋友们，一群男伙伴（the boys）；一群从事同一职业的男子（boys）；（从事某一职业的）男子；小家伙（用于称呼雄性的狗或马）；伙计（尤用于亲切谈论某人时）；（尤指在战场上作战的）士兵，战友；指称某地等的人；运动队队员（the boys）；小子（对黑人男性的冒犯语）",
+      "int. （尤用于表示羡慕或兴奋）好家伙，好样的",
+      "【名】 （Boy）（美、印、法、荷）布瓦（人名）"
+    ]
+  },
+  "aussie": {
+    "w": "aussie",
+    "p": "ˈɔːzi",
+    "uk": "ˈɒzi",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Aussie means Australian. 澳大利亚(人)",
+        "zh": "的",
+        "ex": [
+          {
+            "en": "...Aussie comedy actor Paul Hogan.",
+            "zh": "...澳大利亚喜剧演员保罗·霍根。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An Aussie is a person from Australia.",
+        "zh": "澳大利亚人",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. （Aussie）（非正式）澳大利亚人",
+      "adj. （Aussie）澳大利亚（人）的",
+      "n. （Aussie）（澳、美、印、加）欧西埃（人名）"
+    ]
+  },
+  "lifetime": {
+    "w": "lifetime",
+    "p": "ˈlaɪftaɪm",
+    "uk": "ˈlaɪftaɪm",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A lifetime is the length of time that someone is alive.",
+        "zh": "一生",
+        "ex": [
+          {
+            "en": "During my lifetime I haven't got around to much travelling.",
+            "zh": "我一生中没有旅行过多少。"
+          },
+          {
+            "en": "...a trust fund to be administered throughout his wife's lifetime.",
+            "zh": "…在他妻子一生中都要管理的一份信托基金。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 一生，终生；寿命，有效期，使用期；很长一段时间",
+      "adj. 一生的，终身的"
+    ]
+  },
+  "seeing": {
+    "w": "seeing",
+    "p": "ˈsiːɪŋ",
+    "uk": "ˈsiːɪŋ",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "the sense or faculty of sight; vision",
+        "zh": "视力错觉",
+        "ex": []
+      },
+      {
+        "pos": "CONJ",
+        "tip": "连词",
+        "en": "in light of the fact (that); inasmuch as; since",
+        "zh": "由于",
+        "ex": []
+      }
+    ],
+    "d": [
+      "conj. 因为，鉴于（常作 seeing that 或 seeing as，后接从句）",
+      "n. 看见，观看；视觉；视力；（天文学）视宁度，宁静度",
+      "adj. 有视觉的，非盲的",
+      "v. 看见（see 的现在分词/动名词）"
+    ]
+  },
+  "shy": {
+    "w": "shy",
+    "p": "ʃaɪ",
+    "uk": "ʃaɪ",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A shy person is nervous and uncomfortable in the company of other people. 害羞的;",
+        "zh": "腼腆的",
+        "ex": [
+          {
+            "en": "She was a shy, quiet girl.",
+            "zh": "她是个腼腆安静的女孩。"
+          },
+          {
+            "en": "She was a shy and retiring person off-stage.",
+            "zh": "台下她是个害羞、沉默寡言的人。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "害羞地;",
+        "zh": "腼腆地",
+        "ex": [
+          {
+            "en": "The children smiled shyly.",
+            "zh": "孩子们腼腆地笑了。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you are shy about or shy of doing something, you are unwilling to do it because you are afraid of what might happen. (因担心后果)",
+        "zh": "不情愿的",
+        "ex": [
+          {
+            "en": "They feel shy about showing their feelings.",
+            "zh": "他们不愿表达自己的感情。"
+          }
+        ]
+      },
+      {
+        "pos": "V",
+        "tip": "动词",
+        "en": "to move suddenly, as from fear (因害怕而)",
+        "zh": "突然移动",
+        "ex": [
+          {
+            "en": "the horse shied at the snake in the road",
+            "zh": ""
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 害羞的，腼腆的；显得腼腆的，看着羞怯的；（动物）易受惊的，胆小的；犹豫的，有所顾忌的；躲避（或不喜欢）……的；不足的，缺乏的；在……之前（shy of）；（植物）开花不多的，结果很少的",
+      "v. （尤指马）惊退，惊逸；（由于紧张或缺乏信心而）回避，避开（shy from）； 投掷，扔；突然投出",
+      "n. （尤指马的）惊退，惊逸；投掷，扔； 以球打落椰子的游戏",
+      "【名】 （Shy）（英）夏伊（人名）"
+    ]
+  },
+  "opening": {
+    "w": "opening",
+    "p": "ˈoʊpənɪŋ",
+    "uk": "ˈəʊpənɪŋ",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 洞，缺口；开始，开端；开幕式，落成典礼；国际象棋的开局；首次发生，首演；开案陈述；机会，机遇；空缺的职位；开放，开业；开，打开；（林中）空地；开襟，开口",
+      "adj. 开始的，开端的",
+      "v. 打开，开启；开放，展开；开业，开门（open 的现在分词形式）"
+    ]
+  },
+  "asymmetric": {
+    "w": "asymmetric",
+    "p": "ˌeɪsɪˈmetrɪk",
+    "uk": "ˌeɪsɪˈmetrɪk",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Asymmetric means the same as .",
+        "zh": "不对称的",
+        "ex": []
+      }
+    ],
+    "d": [
+      "adj. 不对称的；不对等的"
+    ]
+  },
+  "shipping": {
+    "w": "shipping",
+    "p": "ˈʃɪpɪŋ",
+    "uk": "ˈʃɪpɪŋ",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Shipping is the transportation of cargo or goods as a business, especially on ships.",
+        "zh": "航运业",
+        "ex": [
+          {
+            "en": "...the international shipping industry.",
+            "zh": "…国际航运业。"
+          },
+          {
+            "en": "...a coupon for free shipping of your catalogue order.",
+            "zh": "…一张可免费运送你在目录中定购的商品的优待券。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "You can refer to the amount of money that you pay to a company to transport cargo or goods as shipping.",
+        "zh": "运费",
+        "ex": [
+          {
+            "en": "It is $39.95 plus $3 shipping.",
+            "zh": "总共是$39.95加$3的运费。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （总称）船舶；航运，运输；运费",
+      "v. （用船、飞机、卡车）运送，运输；遣送（某人）；推出（计算机商品），（使）上市（ship 的现在分词）",
+      "【名】 （Shipping）（英）希平（人名）"
+    ]
+  },
+  "threaten": {
+    "w": "threaten",
+    "p": "ˈθret(ə)n",
+    "uk": "ˈθret(ə)n",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If a person threatens to do something bad to you, or if they threaten you, they say or imply that they will hurt you in some way, especially if you do not do what they want.",
+        "zh": "威胁",
+        "ex": [
+          {
+            "en": "He said army officers had threatened to destroy the town.",
+            "zh": "他说军官们已威胁要摧毁这座小镇。"
+          },
+          {
+            "en": "He tied her up and threatened her with a six-inch knife.",
+            "zh": "他把她绑起来，拿着一把6英寸长的刀威胁她。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If something or someone threatens a person or thing, they are likely to harm that person or thing.",
+        "zh": "威胁到",
+        "ex": [
+          {
+            "en": "The newcomers directly threaten the livelihood of the established workers.",
+            "zh": "新来的人直接威胁到原有工人的生计。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If something bad threatens to happen, it seems likely to happen. (坏事)",
+        "zh": "可能发生",
+        "ex": [
+          {
+            "en": "It's threatening to rain.",
+            "zh": "天可能要下雨。"
+          },
+          {
+            "en": "The fighting is threatening to turn into full-scale war.",
+            "zh": "这次冲突可能要演变成全面战争。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 威胁，恐吓；危及，对……构成威胁；预示凶兆，有……危险"
+    ]
+  },
+  "al-muslimi": {
+    "w": "al-muslimi",
+    "miss": true
+  },
+  "farea": {
+    "w": "farea",
+    "miss": true
+  },
+  "houthis": {
+    "w": "houthis",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 胡塞，胡塞武装（也门的一个反叛武装组织，Houthi 的复数；亦指该组织成员）"
+    ]
+  },
+  "full-scale": {
+    "w": "full-scale",
+    "p": "ˌfʊl ˈskeɪl",
+    "uk": "ˌfʊl ˈskeɪl",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Full-scale means as complete, intense, or great in extent as possible.",
+        "zh": "全面的",
+        "ex": [
+          {
+            "en": "...the possibility of a full-scale nuclear war.",
+            "zh": "…一场全面核战争的可能性。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A full-scale drawing or model is the same size as the thing that it represents. 原尺寸的 (图画、模型)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "...working, full-scale prototypes.",
+            "zh": "…原尺寸的工作原型。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. （通常作定语）全面的，完全的，彻底的；原尺寸的，照原尺寸的（图画、模型等）；满刻度的，满量程的（仪表、测量仪器等）"
+    ]
+  },
+  "neighbors": {
+    "w": "neighbors",
+    "p": "ˈnebəz",
+    "uk": "ˈneɪbəz",
+    "s": 3,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 街坊邻里，邻居；邻国；邻元素（neighbor 的复数）"
+    ]
+  },
+  "sabotage’": {
+    "w": "sabotage’",
+    "miss": true
+  },
+  "aditi": {
+    "w": "aditi",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "阿底提（印度最古老的女神之一）"
+    ]
+  },
+  "mentality": {
+    "w": "mentality",
+    "p": "menˈtæləti",
+    "uk": "menˈtæləti",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Your mentality is your attitudes and your way of thinking.",
+        "zh": "心态",
+        "ex": [
+          {
+            "en": "...a criminal mentality.",
+            "zh": "…一种犯罪心态。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 心态，思维方式；智力，智能"
+    ]
+  },
+  "hustle": {
+    "w": "hustle",
+    "p": "ˈhʌsl",
+    "uk": "ˈhʌsl",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you hustle someone, you try to make them go somewhere or do something quickly, for example by pulling or pushing them along. 猛拉;",
+        "zh": "猛推",
+        "ex": [
+          {
+            "en": "The guards hustled Harry out of the car.",
+            "zh": "卫兵们把哈里从车子里拉了出来。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you hustle, you go somewhere or do something as quickly as you can. 快速行进;",
+        "zh": "赶快做",
+        "ex": [
+          {
+            "en": "You'll have to hustle if you're to get home for supper.",
+            "zh": "你想回家吃晚饭的话，得赶紧走了。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If someone hustles, they try hard to earn money or to gain an advantage from a situation.",
+        "zh": "奋力争取",
+        "ex": [
+          {
+            "en": "I like it here. It forces you to hustle and you can earn money.",
+            "zh": "我喜欢在这里生活。这个想法迫使你拼命干活，这样可以挣到钱。"
+          },
+          {
+            "en": "Hustling for social contacts isn't something that just happens. You have to make it happen.",
+            "zh": "社会关系不是说建立就建立起来的，你得想尽一切办法去争取。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone hustles you, or if they hustle something, they try hard to get something, often by using dishonest or illegal means. 诈取 (通常用不正当或非法的手段)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Two teenage boys asked us for money, saying they were forming a baseball team. Anna said they were hustling us.",
+            "zh": "两个小男孩向我们要钱，说他们要成立棒球队。安娜说他们在骗钱。"
+          },
+          {
+            "en": "He hustled several daytime jobs and finished his education at night.",
+            "zh": "他骗得了几份白班工作，利用晚上完成了学业。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 推搡，硬挤；拼命干活；急速前进，奔忙；催促（某人）；（常指非法地）兜售，取得；拉客，卖淫",
+      "n. 忙碌，熙熙攘攘；欺诈行为；卖力，努力"
+    ]
+  },
+  "productive": {
+    "w": "productive",
+    "p": "prəˈdʌktɪv",
+    "uk": "prəˈdʌktɪv",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Someone or something that is productive produces or does a lot for the amount of resources used.",
+        "zh": "生产力高的",
+        "ex": [
+          {
+            "en": "Training makes workers highly productive.",
+            "zh": "培训使工人们生产力很高。"
+          },
+          {
+            "en": "More productive farmers have been able to provide cheaper food.",
+            "zh": "生产力更高的农民们已能提供更便宜的食品。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you say that a relationship between people is productive, you mean that a lot of good or useful things happen as a result of it.",
+        "zh": "富有成效的",
+        "ex": [
+          {
+            "en": "He was hopeful that the next round of talks would also be productive.",
+            "zh": "他对下一轮会谈也会富有成效充满了希望。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 多产的，丰饶的；有效益的，富有成效的；生产（成品、庄稼或财富）的，生产性的；产生……的，引起……的（productive of）；有构词能力的；（咳嗽）生痰的，分泌黏液的"
+    ]
+  },
+  "resilience": {
+    "w": "resilience",
+    "p": "rɪˈzɪliəns",
+    "uk": "rɪˈzɪliəns",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 恢复力，复原力；（橡胶等的）弹性"
+    ]
+  },
+  "nerurkar": {
+    "w": "nerurkar",
+    "miss": true
+  },
+  "constantly": {
+    "w": "constantly",
+    "p": "ˈkɑːnstəntli",
+    "uk": "ˈkɒnstəntli",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adv. 总是，经常地，不断地"
+    ]
+  },
+  "byproduct": {
+    "w": "byproduct",
+    "p": "ˈbaɪˌprɑːdʌkt",
+    "uk": "ˈbaɪˌprɒdʌkt",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A byproduct is something that is produced during the manufacture or processing of another product.",
+        "zh": "副产品",
+        "ex": [
+          {
+            "en": "The raw material for the tyre is a byproduct of oil refining.",
+            "zh": "这种轮胎的原料是汽油提炼的副产品。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 副产品，副产物；附带结果"
+    ]
+  },
+  "rise-and-grind": {
+    "w": "rise-and-grind",
+    "miss": true
+  },
+  "listened": {
+    "w": "listened",
+    "p": "ˈlɪsnd",
+    "uk": "ˈlɪsnd",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you listen to someone who is talking or to a sound, you give your attention to them or it.",
+        "zh": "听",
+        "ex": [
+          {
+            "en": "He spent his time listening to the radio.",
+            "zh": "他把时间花在了听收音机上。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "听者",
+        "zh": "",
+        "ex": [
+          {
+            "en": "One or two listeners had fallen asleep while the president was speaking.",
+            "zh": "总统讲话时，有一两个听众睡着了。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you listen for a sound, you keep alert and are ready to hear it if it occurs.",
+        "zh": "留心听",
+        "ex": [
+          {
+            "en": "We listen for footsteps approaching.",
+            "zh": "我们侧耳倾听脚步声靠近。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you listen to someone, you do what they advise you to do, or you believe them.",
+        "zh": "听从",
+        "ex": [
+          {
+            "en": "Anne, you need to listen to me this time.",
+            "zh": "安妮，这次你要听我的。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 听，倾听；听从，听信（listen 的过去式和过去分词，常与 to 连用）"
+    ]
+  },
+  "shots": {
+    "w": "shots",
+    "p": "ʃɑːts",
+    "uk": "ʃɒts",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "",
+        "tip": "",
+        "en": "Shot is the past tense and past participle of . (shoot)",
+        "zh": "的过去式和过去分词",
+        "ex": []
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A shot is an act of firing a gun.",
+        "zh": "开枪",
+        "ex": [
+          {
+            "en": "He had murdered Perceval at point blank range with a single shot.",
+            "zh": "他在近距离只用一枪就射杀了珀西瓦尔。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Someone who is a good shot can shoot well. Someone who is a bad shot cannot shoot well.",
+        "zh": "射击手",
+        "ex": [
+          {
+            "en": "He was not a particularly good shot because of his eyesight.",
+            "zh": "他由于视力缘故并不是一个特别好的射手。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "In sports such as football, golf, or tennis, a shot is an act of kicking, hitting, or throwing the ball, especially in an attempt to score a point. 射门; 击球;",
+        "zh": "投篮",
+        "ex": [
+          {
+            "en": "He had only one shot at goal.",
+            "zh": "他只有一次射门在门框内。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 射击，开枪（或炮）；射手，枪手（shot 的复数）"
+    ]
+  },
+  "son’s": {
+    "w": "son’s",
+    "miss": true
+  },
+  "sisters": {
+    "w": "sisters",
+    "p": "ˈsɪstər",
+    "uk": "ˈsɪstəz",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Your sister is a girl or woman who has the same parents as you. 姐;",
+        "zh": "妹",
+        "ex": [
+          {
+            "en": "His sister Sarah helped him.",
+            "zh": "他姐姐萨拉帮助了他。"
+          },
+          {
+            "en": "...Vanessa Bell, the sister of Virginia Woolf.",
+            "zh": "…弗吉尼亚·伍尔夫的姐姐瓦内莎·贝尔。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT/N-TITLE/N-VOC",
+        "tip": "",
+        "en": "Sister is a title given to a woman who belongs to a religious community.",
+        "zh": "修女",
+        "ex": [
+          {
+            "en": "Sister Francesca entered the chapel.",
+            "zh": "弗朗西丝卡修女走进小教堂。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "You can describe a woman as your sister if you feel a connection with her, for example, because she belongs to the same race, religion, country, or profession. 姐妹 (对同种族、宗教、国家，或职业女性的亲切说法);",
+        "zh": "女同胞",
+        "ex": [
+          {
+            "en": "Modern woman has been freed from many of the duties that befell her sisters in times past.",
+            "zh": "现代女性已从旧时代姐妹们肩负的许多责任中解放出来了。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "You can use sister to describe something that is of the same type or is connected in some way to another thing you have mentioned. For example, if a company has a sister company, they are connected. 同类型的;",
+        "zh": "姐妹般的",
+        "ex": [
+          {
+            "en": "...the International Monetary Fund and its sister organization, the World Bank.",
+            "zh": "…国际货币基金组织和它的姐妹机构，世界银行。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 姐妹们（sister 的复数形式）；女同胞，同群体女性；（宗教）修女们",
+      "v. 以姐妹称呼；姐妹般地对待（sister 的第三人称单数形式）"
+    ]
+  },
+  "graduated": {
+    "w": "graduated",
+    "p": "ˈɡrædʒueɪtɪd",
+    "uk": "ˈɡrædʒueɪtɪd; ˈɡrædʒueɪtəd",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Graduated means increasing by regular amounts or grades. 累进的;",
+        "zh": "分等级的",
+        "ex": [
+          {
+            "en": "The U.S. military wants to avoid the graduated escalation that marked the Vietnam War.",
+            "zh": "美国军方希望避免类似越南战争那种逐步升级的态势。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Graduated jars are marked with lines and numbers which show particular measurements.",
+        "zh": "有刻度的",
+        "ex": [
+          {
+            "en": "...a graduated tube marked in millimetres.",
+            "zh": "...一支以公厘标示刻度的试管。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 分等级的，分阶段的；递增的，递进的；（容器或设备）标有刻度的；毕业生的",
+      "v. 获得学位（尤指学士），大学毕业；毕业（尤指中学）（graduate 的过去式和过去分词形式）"
+    ]
+  },
+  "younger": {
+    "w": "younger",
+    "p": "ˈjʌŋɡər",
+    "uk": "ˈjʌŋɡə(r)",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj. 更年轻的，年纪更小的；更未成熟的，更没经验的；更显年轻的，更有朝气的；小……（用于称呼与父母同名的年纪较小者）；平民地主产业的继承人的",
+      "n. （Younger）扬格（人名）"
+    ]
+  },
+  "attest": {
+    "w": "attest",
+    "p": "əˈtest",
+    "uk": "əˈtest",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "To attest something or attest to something means to say, show, or prove that it is true.",
+        "zh": "证明",
+        "ex": [
+          {
+            "en": "Police records attest to his long history of violence.",
+            "zh": "警方记录证明他有长期的暴力史。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 证明，表明；（尤指在法庭上）证实；宣誓服兵役"
+    ]
+  },
+  "scared": {
+    "w": "scared",
+    "p": "skerd",
+    "uk": "skeəd",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you are scared of someone or something, you are frightened of them.",
+        "zh": "害怕的",
+        "ex": [
+          {
+            "en": "I'm certainly not scared of him.",
+            "zh": "我当然不怕他。"
+          },
+          {
+            "en": "I was too scared to move.",
+            "zh": "我吓得动弹不得。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you are scared that something unpleasant might happen, you are nervous and worried because you think that it might happen. 担心的;",
+        "zh": "害怕的",
+        "ex": [
+          {
+            "en": "I was scared that I might be sick.",
+            "zh": "我担心我可能病了。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 惊恐的，恐惧的；担心的，焦虑的",
+      "v. 使惊恐，吓唬；受惊吓，害怕（scare 的过去式和过去分词）"
+    ]
+  },
+  "societies": {
+    "w": "societies",
+    "p": "səˈsaɪətiz",
+    "uk": "",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Society is people in general, thought of as a large organized group. 社会 (指社会中所有的人)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "This reflects attitudes and values prevailing in society.",
+            "zh": "这反映出社会上普遍流行的态度和价值观。"
+          }
+        ]
+      },
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "A society is the people who live in a country or region, their organizations, and their way of life. 社会; (生活于某个地区、有自己生活方式的)",
+        "zh": "群体",
+        "ex": [
+          {
+            "en": "We live in a capitalist society.",
+            "zh": "我们生活在资本主义社会。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A society is an organization for people who have the same interest or aim. 社团;",
+        "zh": "协会",
+        "ex": [
+          {
+            "en": "...the Atlanta Horticultural Society.",
+            "zh": "…亚特兰大园艺协会。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Society is the rich, fashionable people in a particular place who meet on social occasions.",
+        "zh": "上流社会",
+        "ex": [
+          {
+            "en": "The couple quickly became a fixture in society.",
+            "zh": "这对夫妇很快就成为上流社会的常客。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 社会（society 的复数）；会社，社团，协会等（society 的复数）；群集"
+    ]
+  },
+  "swedish": {
+    "w": "swedish",
+    "p": "ˈswiːdɪʃ",
+    "uk": "ˈswiːdɪʃ",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Swedish means belonging or relating to Sweden, or to its people, language, or culture. 瑞典的; 瑞典人的; 瑞典语的;",
+        "zh": "瑞典文化的",
+        "ex": []
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Swedish is the language spoken in Sweden.",
+        "zh": "瑞典语",
+        "ex": []
+      }
+    ],
+    "d": [
+      "adj. 瑞典的；瑞典人的；瑞典语的；瑞典文化的",
+      "n. 瑞典语；瑞典人（总称）"
+    ]
+  },
+  "campaigner": {
+    "w": "campaigner",
+    "p": "kæmˈpeɪnər",
+    "uk": "kæmˈpeɪnə(r)",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A campaigner is a person who campaigns for social or political change.",
+        "zh": "从事活动者",
+        "ex": [
+          {
+            "en": "...anti-war campaigners.",
+            "zh": "…反战活动家们。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 活动家，社会或政治运动的参与者；竞选者（尤指候选人或竞选工作人员）；（旧）从军者，出征者，老兵"
+    ]
+  },
+  "up’": {
+    "w": "up’",
+    "miss": true
+  },
+  "korea": {
+    "w": "korea",
+    "p": "kəˈriə",
+    "uk": "kəˈriə",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 韩国；朝鲜（指朝鲜半岛或历史上的朝鲜）"
+    ]
+  },
+  "industrializing": {
+    "w": "industrializing",
+    "p": "ɪnˈdʌstriəlaɪzɪŋ",
+    "uk": "ɪnˈdʌstriəlaɪzɪŋ",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "When a country industrializes or is industrialized, it develops a lot of industries. 使工业化;",
+        "zh": "实现工业化",
+        "ex": [
+          {
+            "en": "Energy consumption rises as countries industrialize.",
+            "zh": "能源消耗随着各国工业化而增加。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "工业化",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Industrialization began early in Spain.",
+            "zh": "工业化很早就在西班牙开始了。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v．使工业化：使一个国家、地区或经济体从以农业为主转变为以工业为主。"
+    ]
+  },
+  "jurist": {
+    "w": "jurist",
+    "p": "ˈdʒʊrɪst; ˈdʒuːrɪst",
+    "uk": "ˈdʒʊərɪst; ˈdʒʊərəst",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A jurist is a person who is an expert on law.",
+        "zh": "法律专家",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 法学家，法律专家，法律著作家；法官；（广义）法律实务人员，律师"
+    ]
+  },
+  "longtime": {
+    "w": "longtime",
+    "p": "ˈlɔːŋtaɪm",
+    "uk": "ˈlɒŋtaɪm",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj. 长时间的，为时甚久的"
+    ]
+  },
+  "dec": {
+    "w": "dec",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "abbr. 数位计算设备公司（Digital Equipment Corporation）",
+      "abbr. 数字设备公司（Data Equipment Company）",
+      "abbr. 直接能量转换（Direct Energy Conversion）",
+      "abbr. 日参与次数（Daily Engagement Count）"
+    ]
+  },
+  "ceremony": {
+    "w": "ceremony",
+    "p": "ˈserəmoʊni",
+    "uk": "ˈserəməni; ˈserɪməni",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A ceremony is a formal event such as a wedding. 仪式;",
+        "zh": "典礼",
+        "ex": [
+          {
+            "en": "...his grandmother's funeral, a private ceremony attended only by the family.",
+            "zh": "…他祖母的葬礼，一场只有家人参加的私人仪式。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Ceremony consists of the special things that are said and done on very formal occasions. (全套)",
+        "zh": "仪式",
+        "ex": [
+          {
+            "en": "The republic was proclaimed with great ceremony.",
+            "zh": "以隆重的仪式宣告共和国成立。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 仪式，典礼；礼节，礼仪，客套"
+    ]
+  },
+  "perspective": {
+    "w": "perspective",
+    "p": "pərˈspektɪv",
+    "uk": "pəˈspektɪv",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A particular perspective is a particular way of thinking about something, especially one that is influenced by your beliefs or experiences. 思维方式;",
+        "zh": "看法",
+        "ex": [
+          {
+            "en": "He says the death of his father 18 months ago has given him a new perspective on life.",
+            "zh": "他说１８个月前他父亲的去世使他对人生产生了新的看法。"
+          },
+          {
+            "en": "...two different perspectives on the nature of adolescent development.",
+            "zh": "…关于青春期发育特点的两种不同观点。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you get something in perspective or into perspective, you judge its real importance by considering it in relation to everything else. If you get something out of perspective, you fail to judge its real importance in relation to everything else. (看待事物) 正确/",
+        "zh": "不正确地",
+        "ex": [
+          {
+            "en": "Remember to keep things in perspective.",
+            "zh": "记住要正确地看待事物。"
+          },
+          {
+            "en": "I let things get out of perspective.",
+            "zh": "我没能正确地看待事物。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （观察问题的）视角，观点；透视（画）法；（几何）透视关系，投影比例；洞察力，判断力；景观，远景；角度；（声音）立体效果",
+      "adj. 透视的"
+    ]
+  },
+  "personality": {
+    "w": "personality",
+    "p": "ˌpɜːrsəˈnæləti",
+    "uk": "ˌpɜːsəˈnæləti",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Your personality is your whole character and nature. 性格;",
+        "zh": "品性",
+        "ex": [
+          {
+            "en": "She has such a kind, friendly personality.",
+            "zh": "她有着如此友善的性格。"
+          },
+          {
+            "en": "The contest was as much about personalities as it was about politics.",
+            "zh": "这次竞赛既比政治策略，又比品质性格。"
+          }
+        ]
+      },
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "If someone has personality or is a personality, they have a strong and lively character. (坚强、活泼的)",
+        "zh": "个性",
+        "ex": [
+          {
+            "en": "...a woman of great personality.",
+            "zh": "…一个很有个性的女人。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "You can refer to a famous person, especially in entertainment, broadcasting, or sports, as a personality. (尤指娱乐、广播、体育界)",
+        "zh": "名人",
+        "ex": [
+          {
+            "en": "...the radio and television personality, Johnny Carson.",
+            "zh": "…广播电视名人约翰尼·卡森。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 个性，性格；魅力，品格（如活力、友好、幽默等）；（地方或事物的）特色；有突出个性的人；名人"
+    ]
+  },
+  "traits": {
+    "w": "traits",
+    "p": "treɪts",
+    "uk": "treɪts",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A trait is a particular characteristic, quality, or tendency that someone or something has.",
+        "zh": "特征",
+        "ex": [
+          {
+            "en": "The study found that some alcoholics had clear personality traits showing up early in childhood.",
+            "zh": "这项研究发现一些酗酒者早在孩童时就表现出明显的个性特征。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 特性，特质，性格（trait 的复数）；（生物学）性状，遗传特征"
+    ]
+  },
+  "examining": {
+    "w": "examining",
+    "p": "ɪɡˈzæmɪnɪŋ",
+    "uk": "ɪɡˈzæmɪnɪŋ",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you examine something, you look at it carefully.",
+        "zh": "仔细检查",
+        "ex": [
+          {
+            "en": "He examined her passport and stamped it.",
+            "zh": "他仔细检查了她的护照，然后在上面盖了章。"
+          }
+        ]
+      },
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "仔细检查",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The navy is to carry out an examination of the wreck tomorrow.",
+            "zh": "海军明天将会对失事船只作仔细检查。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If a doctor examines you, he or she looks at your body, feels it, or does simple tests in order to check how healthy you are.",
+        "zh": "诊察",
+        "ex": [
+          {
+            "en": "Another doctor examined her and could still find nothing wrong.",
+            "zh": "另一个医生对她进行了检查，仍然找不出任何毛病。"
+          }
+        ]
+      },
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "诊察",
+        "zh": "",
+        "ex": [
+          {
+            "en": "He was later discharged after an examination at the hospital.",
+            "zh": "后来他在医院做过检查后就出院了。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. （examine 的现在分词）：（仔细地）检查，审查；检查（身体）；测验（某人）；（尤指在法庭上）审问"
+    ]
+  },
+  "paperwork": {
+    "w": "paperwork",
+    "p": "ˈpeɪpərwɜːrk",
+    "uk": "ˈpeɪpəwɜːk",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Paperwork is the routine part of a job that involves writing or dealing with letters, reports, and records.",
+        "zh": "文书工作",
+        "ex": [
+          {
+            "en": "At every stage in the production there will be paperwork—forms to fill in, permissions to obtain, letters to write.",
+            "zh": "在生产的每一阶段都将有文书工作—要填的表格，要获得的许可，要写的信。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 文书工作，日常文书事务；书面材料，所需文件"
+    ]
+  },
+  "slavery’s": {
+    "w": "slavery’s",
+    "miss": true
+  },
+  "enslaved": {
+    "w": "enslaved",
+    "p": "ɪnˈsleɪvd",
+    "uk": "ɪnˈsleɪvd",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To enslave someone means to make them into a slave. 奴役; 使(某人)",
+        "zh": "成为奴隶",
+        "ex": [
+          {
+            "en": "They'd been enslaved and had to do what they were told.",
+            "zh": "他们已经沦为奴隶，不得不唯命是从。"
+          },
+          {
+            "en": "I'd die myself before I'd let anyone enslave your folk ever again.",
+            "zh": "我死也不会让任何人再奴役你们。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To enslave a person or society means to trap them in a situation from which they cannot escape. 束缚;",
+        "zh": "约束",
+        "ex": [
+          {
+            "en": "...the various cultures, cults and religions that have enslaved human beings for untold years.",
+            "zh": "...多少年来束缚人类的各种文化、礼仪和宗教。"
+          },
+          {
+            "en": "It would be a tragedy if both sexes were enslaved to the god of work.",
+            "zh": "如果男女两性都被工作所束缚，那将会是一场悲剧。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 奴役，使成为奴隶（enslave 的过去式和过去分词）",
+      "adj. 被奴役的，沦为奴隶的；受（某事）束缚的，受制于（某事）的"
+    ]
+  },
+  "prayed": {
+    "w": "prayed",
+    "p": "preɪd",
+    "uk": "preɪd",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "When people pray, they speak to God in order to give thanks or to ask for his help.",
+        "zh": "祈祷",
+        "ex": [
+          {
+            "en": "He spent his time in prison praying and studying.",
+            "zh": "他把在狱中的时间花在了祈祷和学习上。"
+          },
+          {
+            "en": "Now all we have to do is help ourselves and pray to God.",
+            "zh": "现在我们要做的是自救和向上帝祈祷。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When someone is hoping very much that something will happen, you can say that they are praying that it will happen.",
+        "zh": "祈望",
+        "ex": [
+          {
+            "en": "I'm just praying that somebody in Congress will do something before it's too late.",
+            "zh": "我只祈望国会中有人在还来得及的时候做点什么。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. pray 的过去式和过去分词；祈祷，祷告；祈望；恳求，请求"
+    ]
+  },
+  "standard": {
+    "w": "standard",
+    "p": "ˈstændərd",
+    "uk": "ˈstændəd",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A standard is a level of quality or achievement, especially a level that is thought to be acceptable. (尤指可被接受的)",
+        "zh": "水平",
+        "ex": [
+          {
+            "en": "The standard of professional cricket has never been lower.",
+            "zh": "职业板球的水平从来没这么低过。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A standard is something that you use in order to judge the quality of something else.",
+        "zh": "标准",
+        "ex": [
+          {
+            "en": "...systems that were by later standards absurdly primitive.",
+            "zh": "…按照后来的标准衡量显得极其原始的系统。"
+          }
+        ]
+      },
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "Standards are moral principles which affect people's attitudes and behaviour.",
+        "zh": "道德水准",
+        "ex": [
+          {
+            "en": "My father has always had high moral standards.",
+            "zh": "我父亲一直有着很高的道德水准。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "You use standard to describe things which are usual and normal.",
+        "zh": "常规的",
+        "ex": [
+          {
+            "en": "It was standard practice for untrained clerks to advise in serious cases such as murder.",
+            "zh": "让未经训练的职员们在诸如谋杀等重案中提出建议是常规的做法。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （品质的）标准，水平，规范；正常的水平，应达到的标准；行为标准，道德水准（standards）；（小学）（考试达到的）级别；法定度量衡标准；旗杆；流行曲调（或歌曲）；茎干挺直的树（或灌木）；（植）（蝶形花的）旗瓣；（植）（鸢尾属植物的）直立花瓣；直立水管（或煤气管）",
+      "adj. 普通的，标准的；（大小、尺寸、式样等）常规的，一般性的；权威的，广泛认可的；（语言）合乎规范的，符合标准的；茎干挺直的树（或灌木）；（整成树形并嫁接于挺直茎干上的）灌木"
+    ]
+  },
+  "stillbirths": {
+    "w": "stillbirths",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "A stillbirth is the birth of a dead baby. 死产;",
+        "zh": "死胎",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n．死胎：指在怀孕后期或分娩过程中胎儿死亡的现象。"
+    ]
+  },
+  "could’ve": {
+    "w": "could’ve",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "",
+        "tip": "",
+        "en": "Could've is the usual spoken form of \"could have,\" when \"have\" is an auxiliary verb. (could have)",
+        "zh": "的常用口语形式",
+        "ex": []
+      }
+    ],
+    "d": [
+      "abbr. could have 的缩略形式（have 作助动词时）"
+    ]
   }
 }
