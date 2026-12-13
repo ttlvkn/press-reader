@@ -240612,5 +240612,1420 @@
     "d": [
       "abbr. could have 的缩略形式（have 作助动词时）"
     ]
+  },
+  "belgrade": {
+    "w": "belgrade",
+    "p": "ˈbelɡreɪd",
+    "uk": "belˈɡreɪd",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 贝尔格莱德（塞尔维亚共和国首都）"
+    ]
+  },
+  "explosives": {
+    "w": "explosives",
+    "p": "ɪkˈsploʊsɪvz",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "An explosive is a substance or device that can cause an explosion. 炸药;",
+        "zh": "爆炸物",
+        "ex": [
+          {
+            "en": "...one-hundred-and-fifty pounds of Semtex explosive.",
+            "zh": "…150磅的塞姆汀塑料炸药。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Something that is explosive is capable of causing an explosion.",
+        "zh": "能引起爆炸的",
+        "ex": [
+          {
+            "en": "The explosive device was timed to go off at the rush hour.",
+            "zh": "该爆炸装置定在交通高峰时间爆炸。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "An explosive growth is a sudden, rapid increase in the size or quantity of something.",
+        "zh": "暴涨的",
+        "ex": [
+          {
+            "en": "The explosive growth in casinos is one of the most conspicuous signs of Westernization.",
+            "zh": "赌场数量的暴涨是最明显的西化标志之一。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "An explosive situation is likely to have difficult, serious, or dangerous effects. 爆炸性的 (局势)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "He appeared to be treating the potentially explosive situation with some sensitivity.",
+            "zh": "他似乎正在有些敏感地处理潜在的爆炸性局面。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 爆炸物，炸药；爆炸品（explosive 的复数）"
+    ]
+  },
+  "paypal": {
+    "w": "paypal",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 贝宝（PayPal，美国金融科技公司及其运营的在线支付平台，也是全球最大的在线支付平台）"
+    ]
+  },
+  "faked": {
+    "w": "faked",
+    "p": "feɪkt",
+    "uk": "feɪkt",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A fake fur or a fake painting, for example, is a fur or painting that has been made to look valuable or genuine, usually in order to deceive people.",
+        "zh": "伪造的",
+        "ex": [
+          {
+            "en": "The bank manager is said to have issued fake certificates.",
+            "zh": "据说这个银行经理曾出具过伪造的假凭证。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A fake is something that is fake.",
+        "zh": "膺品",
+        "ex": [
+          {
+            "en": "The gallery is filled with famous works of art, and every one of them is a fake.",
+            "zh": "画廊里满是极好的艺术名品，每一件都是膺品。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone fakes something, they try to make it look valuable or genuine, although in fact it is not.",
+        "zh": "伪造",
+        "ex": [
+          {
+            "en": "It's safer to fake a tan with make-up rather than subject your complexion to the harsh rays of the sun.",
+            "zh": "用化妆来伪造棕褐色的皮肤比让皮肤暴露于强烈的太阳光线更安全。"
+          },
+          {
+            "en": "...faked evidence.",
+            "zh": "…伪造的证据。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you fake a feeling, emotion, or reaction, you pretend that you are experiencing it when you are not.",
+        "zh": "假装",
+        "ex": [
+          {
+            "en": "He tried to fake sincerity as he smiled at them.",
+            "zh": "当他朝他们笑的时候，他设法假装真诚。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 伪造，捏造；假装，佯装（fake 的过去式和过去分词）"
+    ]
+  },
+  "resemble": {
+    "w": "resemble",
+    "p": "rɪˈzembl",
+    "uk": "rɪˈzembl",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If one thing or person resembles another, they are similar to each other.",
+        "zh": "像",
+        "ex": [
+          {
+            "en": "Some of the commercially produced venison resembles beef in flavour.",
+            "zh": "一些商业化生产的鹿肉味道像牛肉。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 像，与……相似"
+    ]
+  },
+  "roblox": {
+    "w": "roblox",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 《罗布乐思》（一个大型多人在线游戏创建平台）"
+    ]
+  },
+  "scam": {
+    "w": "scam",
+    "p": "skæm",
+    "uk": "skæm",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone scams a person or organization, they deceive them in order to get something valuable from them, especially money. 欺诈;",
+        "zh": "骗",
+        "ex": [
+          {
+            "en": "When I told them they were being scammed, they couldn't believe it.",
+            "zh": "当我告诉他们被人骗了时，他们简直无法相信。"
+          },
+          {
+            "en": "Ryan's campaign fund allegedly scammed the state out of a million dollars.",
+            "zh": "据称，瑞安的竞选基金管理机构骗了国家100万美元。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A scam is an illegal trick, usually with the purpose of getting money from people or avoiding paying tax. (通常以诈财或逃税为目的的)",
+        "zh": "骗局",
+        "ex": [
+          {
+            "en": "They believed they were participating in an insurance scam, not a murder.",
+            "zh": "他们认为他们只是在参与保险骗局，而不是谋杀。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 欺诈，骗局",
+      "v. 欺诈，诓骗（钱财）"
+    ]
+  },
+  "google": {
+    "w": "google",
+    "p": "ˈɡuːɡl",
+    "uk": "ˈɡuːɡl",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-PROPER",
+        "tip": "专有名词",
+        "en": "Google is a popular Internet search engine. It scans the Web to find Web pages that are relevant to the words you have typed in the search box. 谷歌;",
+        "zh": "很受欢迎的网络搜索引擎",
+        "ex": [
+          {
+            "en": "A search on Google for \"free ring tones\" yields more than a million sites.",
+            "zh": "在谷歌上搜索“免费铃声”会得到超过一百万个网址。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 用谷歌搜索引擎搜索（某人、某事物或信息）",
+      "n. 谷歌（美国科技公司及同名网络搜索引擎）"
+    ]
+  },
+  "adelaide": {
+    "w": "adelaide",
+    "p": "ˈædəleɪd",
+    "uk": "ˈædəleɪd",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 阿德莱德（女子名，澳大利亚港市）"
+    ]
+  },
+  "queensland": {
+    "w": "queensland",
+    "p": "ˈkwinzlənd",
+    "uk": "ˈkwiːnzlənd",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 昆士兰（澳大利亚州）"
+    ]
+  },
+  "worst-hit": {
+    "w": "worst-hit",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "最受打击的",
+      "受灾最严重的"
+    ]
+  },
+  "disruptions": {
+    "w": "disruptions",
+    "p": "dɪsˈrʌpʃnz",
+    "uk": "",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "When there is disruption of an event, system, or process, it is prevented from continuing or operating in a normal way. 妨碍;",
+        "zh": "扰乱",
+        "ex": [
+          {
+            "en": "The plan was designed to ensure disruption to business was kept to a minimum.",
+            "zh": "该计划旨在确保对业务的妨碍保持在最低限度。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 中断，扰乱，妨碍；破坏，毁坏；混乱，动荡；分裂，瓦解（disruption 的复数）"
+    ]
+  },
+  "melbourne": {
+    "w": "melbourne",
+    "p": "ˈmelbərn",
+    "uk": "ˈmelbən",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 墨尔本（澳大利亚一座城市）"
+    ]
+  },
+  "south-east": {
+    "w": "south-east",
+    "p": "",
+    "uk": "",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "The southeast is the direction which is halfway between south and east.",
+        "zh": "东南",
+        "ex": [
+          {
+            "en": "It shook buildings as far away as Galveston, 90 miles to the southeast.",
+            "zh": "它震动了东南方向90英里远的加尔维斯顿的建筑物。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "The southeast of a place, country, or region is the part which is in the southeast.",
+        "zh": "东南部",
+        "ex": [
+          {
+            "en": "Record levels of rainfall fell over the southeast of the country.",
+            "zh": "该国东南部降下了最高纪录的雨量。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "If you go southeast, you travel toward the southeast.",
+        "zh": "朝东南方向",
+        "ex": [
+          {
+            "en": "I know we have to go southeast, more or less.",
+            "zh": "我知道我们大概得往东南方向走。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "Something that is southeast of a place is positioned to the south-east of it.",
+        "zh": "在东南方",
+        "ex": [
+          {
+            "en": "...a vessel that is believed to have sunk 500 miles southeast of Nova Scotia.",
+            "zh": "…据说在诺瓦斯科西亚东南方500英里处沉没的一艘船。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 东南；东南部",
+      "adv. 向东南，在东南方",
+      "adj. 位于东南部的；朝向东南的；（指风）从东南方向吹来的"
+    ]
+  },
+  "acute": {
+    "w": "acute",
+    "p": "əˈkjuːt",
+    "uk": "əˈkjuːt",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "You can use acute to indicate that an undesirable situation or feeling is very severe or intense.",
+        "zh": "严峻的",
+        "ex": [
+          {
+            "en": "The war has aggravated an acute economic crisis.",
+            "zh": "这场战争加剧了一场严峻的经济危机。"
+          },
+          {
+            "en": "The report has caused acute embarrassment to the government.",
+            "zh": "这份报告使政府极其尴尬。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "An acute illness is one that becomes severe very quickly but does not last very long. Compare .",
+        "zh": "急性的",
+        "ex": [
+          {
+            "en": "...a patient with acute rheumatoid arthritis.",
+            "zh": "…一位患急性风湿性关节炎的病人。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If a person's or animal's sight, hearing, or sense of smell is acute, it is sensitive and powerful.",
+        "zh": "敏锐的",
+        "ex": [
+          {
+            "en": "When she lost her sight, her other senses grew more acute.",
+            "zh": "失明以后，她的其他感官变得更加敏锐了。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "An acute angle is less than 90°. Compare  angle. 锐 (角)",
+        "zh": "",
+        "ex": []
+      }
+    ],
+    "d": [
+      "adj. 严重的，危险的；急性的，剧烈的；灵敏的；敏锐的，有洞察力的；锐角的；带尖音符的；（声音）高的，尖的"
+    ]
+  },
+  "bandit": {
+    "w": "bandit",
+    "p": "ˈbændɪt",
+    "uk": "ˈbændɪt",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Robbers are sometimes called bandits, especially if they are found in areas where the law has broken down.",
+        "zh": "土匪",
+        "ex": [
+          {
+            "en": "This is real bandit country.",
+            "zh": "这是真正的强盗之地。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 强盗，土匪；恶棍；敲诈者"
+    ]
+  },
+  "north": {
+    "w": "north",
+    "p": "nɔːrθ",
+    "uk": "nɔːθ",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "The north is the direction which is on your left when you are looking toward the direction where the sun rises.",
+        "zh": "北方",
+        "ex": [
+          {
+            "en": "In the north the ground becomes very cold as the winter snow and ice covers the ground.",
+            "zh": "在北方地面变得很冷，因为冬天的冰雪覆盖着地面。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "The north of a place, country, or region is the part which is in the north.",
+        "zh": "北部",
+        "ex": [
+          {
+            "en": "The plan mostly benefits people in the North and Midwest.",
+            "zh": "该计划使北部和中西部的人们最为受益。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "If you go north, you travel toward the north.",
+        "zh": "向北方",
+        "ex": [
+          {
+            "en": "Anita drove north up Pacific Highway.",
+            "zh": "安尼塔开车沿着太平洋公路向北行驶。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "Something that is north of a place is positioned to the north of it.",
+        "zh": "在…以北",
+        "ex": [
+          {
+            "en": "...a little village a few miles north of Portland.",
+            "zh": "…在波特兰以北几英里处的一个小村子。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 北，北方；北部（地区）；北方发达国家（the North）；（桥牌）北家（North）",
+      "adj. 北方的，朝北的；（风）北方吹来的",
+      "adv. 向北，朝北；大于"
+    ]
+  },
+  "moved": {
+    "w": "moved",
+    "p": "muːvd",
+    "uk": "muːvd",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "When you move something or when it moves, its position changes and it does not remain still.",
+        "zh": "移动",
+        "ex": [
+          {
+            "en": "She moved the sheaf of papers into position.",
+            "zh": "她把那捆纸移到了位置上。"
+          },
+          {
+            "en": "A traffic policeman asked him to move his car.",
+            "zh": "一位交警让他挪动一下他的车。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "When you move, you change your position or go to a different place. 移动 (位置)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "She waited for him to get up, but he didn't move.",
+            "zh": "她等着他起来，可他没有动。"
+          },
+          {
+            "en": "He moved around the room, putting his possessions together.",
+            "zh": "他在屋里走来走去，把他的东西都放在一起。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Move is also a noun.",
+        "zh": "位移",
+        "ex": [
+          {
+            "en": "The doctor made a move toward the door.",
+            "zh": "医生朝门口挪了一下。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you move, you act or you begin to do something.",
+        "zh": "采取行动",
+        "ex": [
+          {
+            "en": "Industrialists must move fast to take advantage of new opportunities in Eastern Europe.",
+            "zh": "实业家们必须快速采取行动，抓住东欧的新机遇。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 感动的",
+      "v. （使）改变位置，（使）移动；搬家，搬迁；（使）变换，调动（move 的过去式和过去分词）"
+    ]
+  },
+  "flocks": {
+    "w": "flocks",
+    "p": "flɑːks",
+    "uk": "flɒks",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT-COLL",
+        "tip": "集体可数名词",
+        "en": "A flock of birds, sheep, or goats is a group of them. 一群 (鸟或羊等)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "They kept a small flock of sheep.",
+            "zh": "他们养了一小群绵羊。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT-COLL",
+        "tip": "集体可数名词",
+        "en": "You can refer to a group of people or things as a flock of them to emphasize that there are a lot of them. 一群; 一批 (人或物)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "These cases all attracted flocks of famous writers.",
+            "zh": "这些案例均吸引了大批知名作家。"
+          }
+        ]
+      },
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "a body of Christians regarded as the pastoral charge of a priest, a bishop, the pope, etc",
+        "zh": "基督徒的一个机构，视为一个牧师、一个主教，教皇等的牧区",
+        "ex": []
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If people flock to a particular place or event, a very large number of them go there, usually because it is pleasant or interesting.",
+        "zh": "云集于",
+        "ex": [
+          {
+            "en": "The public has flocked to the show.",
+            "zh": "公众蜂拥而去看那场演出。"
+          },
+          {
+            "en": "The criticisms will not stop people flocking to see the film.",
+            "zh": "这些批评阻止不了涌向看这部影片的人潮。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 鸟群，羊群（flock 的复数）；成群的人或事物；（教会）会众，信徒；（纺织）短纤维，绒屑",
+      "v. 成群涌向，聚集（flock 的第三人称单数）"
+    ]
+  },
+  "reflected": {
+    "w": "reflected",
+    "p": "rɪˈflektɪd",
+    "uk": "rɪˈflektɪd",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If something reflects an attitude or situation, it shows that the attitude or situation exists or it shows what it is like. 反映; 表现;",
+        "zh": "显示",
+        "ex": [
+          {
+            "en": "A newspaper report seems to reflect the view of most members of Congress.",
+            "zh": "报纸的一篇报导似乎反映了国会多数议员的观点。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "When light, heat, or other rays reflect off a surface or when a surface reflects them, they are sent back from the surface and do not pass through it.",
+        "zh": "反射",
+        "ex": [
+          {
+            "en": "The sun reflected off the snow-covered mountains.",
+            "zh": "阳光从被雪覆盖的山峦反射回来。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When something is reflected in a mirror or in water, you can see its image in the mirror or in the water.",
+        "zh": "映出",
+        "ex": [
+          {
+            "en": "His image was reflected many times in the mirror.",
+            "zh": "他的影像在那面镜子里映出了很多个。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "When you reflect on something, you think deeply about it.",
+        "zh": "深思",
+        "ex": [
+          {
+            "en": "We should all give ourselves time to reflect.",
+            "zh": "我们都应该给自己时间来深思。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 反射（光、热或声音）；反映，照出（影像）；显示，表明，体现；深思，反省（reflect 的过去式和过去分词）",
+      "adj. 反射的，被折回的"
+    ]
+  },
+  "opportunities": {
+    "w": "opportunities",
+    "p": "ˌɑːpərˈtuːnətiz",
+    "uk": "ˌɒpəˈtjuːnətiz",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "An opportunity is a situation in which it is possible for you to do something that you want to do.",
+        "zh": "机会",
+        "ex": [
+          {
+            "en": "I had an opportunity to go to New York and study.",
+            "zh": "我曾有过一个去纽约学习的机会。"
+          },
+          {
+            "en": "...equal opportunities in employment.",
+            "zh": "…平等的就业机会。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 机会，机遇（opportunity 的复数）"
+    ]
+  },
+  "honorees": {
+    "w": "honorees",
+    "p": "ˌɑːnəˈriː",
+    "uk": "ˌɒnəˈriː",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 受奖者，领奖人；主宾"
+    ]
+  },
+  "achievements": {
+    "w": "achievements",
+    "p": "",
+    "uk": "",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An achievement is something that someone has succeeded in doing, especially after a lot of effort.",
+        "zh": "成就",
+        "ex": [
+          {
+            "en": "It was a great achievement that a month later a global agreement was reached.",
+            "zh": "一个月后一个全球协议达成了，这是一个巨大的成就。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Achievement is the process of achieving something.",
+        "zh": "实现",
+        "ex": [
+          {
+            "en": "It is only the achievement of these goals that will finally bring lasting peace.",
+            "zh": "只有这些目标的实现才会最终带来持久的和平。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 成就，业绩，成绩，成果（achievement 的复数）"
+    ]
+  },
+  "averts": {
+    "w": "averts",
+    "p": "əˈvɜːrts",
+    "uk": "əˈvɜːts",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you avert something unpleasant, you prevent it from happening.",
+        "zh": "防止",
+        "ex": [
+          {
+            "en": "Talks with the teachers' union over the weekend have averted a strike.",
+            "zh": "周末与教师工会的会谈避免了一次罢工。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you avert your eyes or gaze from someone or something, you look away from them. 转移 (视线)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "He avoids any eye contact, quickly averting his gaze when anyone approaches.",
+            "zh": "他避免任何目光接触，任何人接近他时，他都会迅速转移视线。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v．",
+      "1. 避免，防止：阻止某事发生或使某事不再继续。",
+      "2. 转移（目光、注意力等）：使某人的目光或注意力从某物上移开。"
+    ]
+  },
+  "shutdown": {
+    "w": "shutdown",
+    "p": "ˈʃʌtdaʊn",
+    "uk": "ˈʃʌtdaʊn",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A shutdown is the closing of a factory, shop, or other business, either for a short time or forever.",
+        "zh": "歇业",
+        "ex": [
+          {
+            "en": "The shutdown is the latest in a series of painful budget measures.",
+            "zh": "歇业是一连串痛苦的预算措施中刚刚实施的一项。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 关闭；停工；关门；关机；停机；关闭系统；停播；（政治）政府停摆，政府关门"
+    ]
+  },
+  "sets": {
+    "w": "sets",
+    "p": "sets",
+    "uk": "sets",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A set of things is a number of things that belong together or that are thought of as a group. 套;",
+        "zh": "系列",
+        "ex": [
+          {
+            "en": "There must be one set of laws for the whole of the country.",
+            "zh": "必须有一套适用于全国的法律。"
+          },
+          {
+            "en": "The mattress and base are normally bought as a set.",
+            "zh": "床垫和床基通常成套购买。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "In tennis, a set is one of the groups of six or more games that form part of a match. (网球赛的)",
+        "zh": "一盘",
+        "ex": [
+          {
+            "en": "Graf was leading 5-1 in the first set.",
+            "zh": "格拉夫在首盘比赛中以5-1领先。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "In mathematics, a set is a group of mathematical quantities that have some characteristic in common.",
+        "zh": "集合",
+        "ex": [
+          {
+            "en": "...the field of set theory.",
+            "zh": "…集合论领域。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The set for a play, movie, or television show is the furniture and scenery that is on the stage when the play is being performed or in the studio where filming takes place. (话剧的) 布景; (电影的) 摄影棚;",
+        "zh": "拍片现场",
+        "ex": [
+          {
+            "en": "From the first moment he got on the set, he wanted to be a director too.",
+            "zh": "从踏进摄影棚的第一刻起，他就也想成为一名导演。"
+          },
+          {
+            "en": "He achieved fame for his stage sets for the Folies Bergeres.",
+            "zh": "他因为为《疯狂的藤椅》设计舞台布景而一举成名。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. set 的复数形式：一套，一组；（数学）集合；（网球）一盘；（戏剧、影视）布景。",
+      "v. set 的第三人称单数形式：放置；设置；调整；确定（规则、标准等）；使处于某种状态。"
+    ]
+  },
+  "cyberattacks": {
+    "w": "cyberattacks",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 网络攻击（cyberattack 的复数）",
+      "v. 发动网络攻击（cyberattack 的第三人称单数）"
+    ]
+  },
+  "marketplaces": {
+    "w": "marketplaces",
+    "p": "",
+    "uk": "",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The marketplace refers to the activity of buying and selling products.",
+        "zh": "市场交易",
+        "ex": [
+          {
+            "en": "It's our hope that we will play an increasingly greater role in the marketplace and, therefore, supply more jobs.",
+            "zh": "希望我们能在市场交易中扮演越来越重要的角色，从而提供更多的工作。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A marketplace is a small area in a town or city where goods are bought and sold, often outdoors.",
+        "zh": "集市",
+        "ex": [
+          {
+            "en": "The marketplace was jammed with a noisy crowd of buyers and sellers.",
+            "zh": "集市上挤满了吵吵嚷嚷的买东西和卖东西的人。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 市场；集贸市场（marketplace 的复数）"
+    ]
+  },
+  "unemployment": {
+    "w": "unemployment",
+    "p": "ˌʌnɪmˈplɔɪmənt",
+    "uk": "ˌʌnɪmˈplɔɪmənt",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Unemployment is the fact that people who want jobs cannot get them.",
+        "zh": "失业",
+        "ex": [
+          {
+            "en": "The state's unemployment rate rose slightly to 7.1 percent last month.",
+            "zh": "该国的失业率上个月略微上升到7.1%。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Unemployment is the same as .",
+        "zh": "失业救济金",
+        "ex": [
+          {
+            "en": "He worked most of the year. Now he's getting unemployment.",
+            "zh": "他一年的大部分时间都在工作。现在他将得到失业救济金。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 失业人数，失业率；失业，失业状态；失业救济金"
+    ]
+  },
+  "portals": {
+    "w": "portals",
+    "p": "ˈpɔːrtlz",
+    "uk": "ˈpɔːt(ə)lz",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "On the Internet, a portal is a website that consists of links to other sites. (互联网上的)",
+        "zh": "门户网站",
+        "ex": [
+          {
+            "en": "The site acts as a portal for thousands of online dealers.",
+            "zh": "该站点为数千名网络交易者的门户网站。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 门户网站；（建筑）入口，大门（portal 的复数，常含比喻义）；（科幻、奇幻、游戏）传送门；（医学）门静脉（通常以 portal vein 表达）"
+    ]
+  },
+  "imf": {
+    "w": "imf",
+    "p": "ˌaɪ em ˈef",
+    "uk": "ˌaɪ em ˈef",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-PROPER",
+        "tip": "专有名词",
+        "en": "The IMF is an international agency that tries to promote trade and improve economic conditions in poorer countries, sometimes by lending them money. IMF is an abbreviation for \"International Monetary Fund.\"",
+        "zh": "国际货币基金组织",
+        "ex": []
+      }
+    ],
+    "d": [
+      "abbr. 国际货币基金组织（International Monetary Fund）"
+    ]
+  },
+  "onslaught": {
+    "w": "onslaught",
+    "p": "ˈɑːnslɔːt",
+    "uk": "ˈɒnslɔːt",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An onslaught on someone or something is a very violent, forceful attack against them.",
+        "zh": "猛攻",
+        "ex": [
+          {
+            "en": "The press launched another vicious onslaught on the president.",
+            "zh": "新闻界对这位总统进行了新一轮的恶毒抨击。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If you refer to an onslaught of something, you mean that there is a large amount of it, often so that it is very difficult to deal with. (常指难以应付的)",
+        "zh": "大量",
+        "ex": [
+          {
+            "en": "...the constant onslaught of ads on TV.",
+            "zh": "…电视上连续不断的大量广告。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 攻击，猛攻；（常指难以应付的）大批，大量；猛烈抨击"
+    ]
+  },
+  "opponent": {
+    "w": "opponent",
+    "p": "əˈpoʊnənt",
+    "uk": "əˈpəʊnənt",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A politician's opponents are other politicians who belong to a different party or who have different aims or policies. (政)",
+        "zh": "敌",
+        "ex": [
+          {
+            "en": "...Mr. Kennedy's opponent in the leadership contest.",
+            "zh": "…肯尼迪先生在领导权竞争中的对手。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "In a sports contest, your opponent is the person who is playing against you. (体育比赛中的)",
+        "zh": "对手",
+        "ex": [
+          {
+            "en": "Norris twice knocked down his opponent in the early rounds of the fight.",
+            "zh": "诺里斯在拳击赛的头几个回合中，曾两度击倒他的对手。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The opponents of an idea or policy do not agree with it and do not want it to be carried out.",
+        "zh": "反对者",
+        "ex": [
+          {
+            "en": "...opponents of the spread of nuclear weapons.",
+            "zh": "…核武器扩散的反对者们。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 对手，竞争者；反对者，阻止者",
+      "adj. 对立的，敌对的"
+    ]
+  },
+  "mitigate": {
+    "w": "mitigate",
+    "p": "ˈmɪtɪɡeɪt",
+    "uk": "ˈmɪtɪɡeɪt",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To mitigate something means to make it less unpleasant, serious, or painful.",
+        "zh": "缓解",
+        "ex": [
+          {
+            "en": "...ways of mitigating the effects of an explosion.",
+            "zh": "…减轻爆炸后果的方法。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 减轻，缓和"
+    ]
+  },
+  "significantly": {
+    "w": "significantly",
+    "p": "sɪɡˈnɪfɪkəntli",
+    "uk": "sɪɡˈnɪfɪkəntli",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adv. 显著地，相当数量地；值得注意的是（用于表示某事非常重要）；意味深长地，别有含意地"
+    ]
+  },
+  "militarily": {
+    "w": "militarily",
+    "p": "ˌmɪləˈterəli",
+    "uk": "ˈmɪlətrəli",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adv. 在军事上，从军事角度；以武力，以军事行动"
+    ]
+  },
+  "kong": {
+    "w": "kong",
+    "p": "kɑːŋ",
+    "uk": "kɒŋ",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. （麻将）杠；（Kong）孔（姓氏，也作 Kung、Hung、Khổng、Gong 等）；（Kong）金刚（King Kong 的简称）；含锡砾石下的无矿基岩；空；贡"
+    ]
+  },
+  "consciousness": {
+    "w": "consciousness",
+    "p": "ˈkɑːnʃəsnəs; ˈkɑːnʃəsnɪs",
+    "uk": "ˈkɒnʃəsnəs; ˈkɒnʃəsnɪs",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Your consciousness is your mind and your thoughts.",
+        "zh": "思想头脑",
+        "ex": [
+          {
+            "en": "That idea has been creeping into our consciousness for some time.",
+            "zh": "那个念头在我们脑子里渐渐产生已有一段时间了。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "The consciousness of a group of people is their set of ideas, attitudes, and beliefs. (群体的)",
+        "zh": "观念体系",
+        "ex": [
+          {
+            "en": "The Green Party is attempting to shift the American consciousness.",
+            "zh": "绿党在试图改变美国人的观念体系。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "You use consciousness to refer to an interest in and knowledge of a particular subject or idea. (对某话题或思想的)",
+        "zh": "意识",
+        "ex": [
+          {
+            "en": "Her political consciousness sprang from her upbringing when her father's illness left the family short of money.",
+            "zh": "她的政治觉悟源于她的成长背景，当时她父亲的病让家里缺钱。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Consciousness is the state of being awake rather than being asleep or unconscious. If someone loses consciousness, they become unconscious, and if they regain consciousness, they become conscious after being unconscious.",
+        "zh": "知觉",
+        "ex": [
+          {
+            "en": "She banged her head and lost consciousness.",
+            "zh": "她撞了头，失去了知觉。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 知觉，清醒；思想，意识；（群体的）观念体系；感知，察觉"
+    ]
+  },
+  "purge": {
+    "w": "purge",
+    "p": "pɜːrdʒ",
+    "uk": "pɜːdʒ",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To purge an organization of its unacceptable members means to remove them from it. You can also talk about purging people from an organization. (从组织中) 清除 (异己成员)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The leadership voted to purge the party of \"hostile and antiparty elements.\"",
+            "zh": "领导层投票来清除党内“有敌意的反党分子”。"
+          },
+          {
+            "en": "He recently purged the armed forces, sending hundreds of officers into retirement.",
+            "zh": "他最近肃清了武装部队，打发数百名军官退了役。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Purge is also a noun.",
+        "zh": "清除",
+        "ex": [
+          {
+            "en": "The army have called for a more thorough purge of people associated with the late president.",
+            "zh": "军队已要求对已故总统的关联人物来一次更彻底地清除。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you purge something of undesirable things, you get rid of them. 清除 (不合意的事物)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "He closed his eyes and lay still, trying to purge his mind of anxiety.",
+            "zh": "他闭上眼睛躺着不动，试图清除心里的焦虑。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 清洗（组织中的异己分子）；清除，排除（不愉快的情况或感觉）；删除（不需要的东西） ；催泻，通便；弥补，消除（蔑视法庭罪）；（尤指由于患有贪食症）使吐出吃下的食物，催吐",
+      "n. （对异己的）清洗，排除；泻药"
+    ]
+  },
+  "hong": {
+    "w": "hong",
+    "p": "hɑːŋ; hɔːŋ",
+    "uk": "hɒŋ",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "(in China) a factory, warehouse, etc (中国的)",
+        "zh": "行",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. （中国、日本的）行，商行；（Hong）人名，中文姓氏“洪”（普通话·威妥玛）等的罗马化，亦对应泰语人名“鸿”、柬埔寨语人名“洪”"
+    ]
+  },
+  "tiananmen": {
+    "w": "tiananmen",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 天安门"
+    ]
+  },
+  "orwellian": {
+    "w": "orwellian",
+    "p": "ɔːrˈweliən",
+    "uk": "ɔːˈweliən",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 奥威尔式；奥威尔现象",
+      "adj. George Orwell 的笔调或用字的；受严格统治而失去人性的社会的"
+    ]
+  },
+  "whole-of-society": {
+    "w": "whole-of-society",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "全社会：指一个国家或地区的所有人，包括政府、企业、组织和个人等。"
+    ]
+  },
+  "mapped": {
+    "w": "mapped",
+    "p": "mæpt",
+    "uk": "mæpt",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A map is a drawing of a particular area such as a city, a country, or a continent, showing its main features as they would appear if you looked at them from above.",
+        "zh": "地图",
+        "ex": [
+          {
+            "en": "He unfolded the map and set it on the floor.",
+            "zh": "他展开地图，把它放在了地板上。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To map an area means to make a map of it.",
+        "zh": "绘制…的地图",
+        "ex": [
+          {
+            "en": "...a spacecraft which is using radar to map the surface of Venus.",
+            "zh": "…一艘利用雷达绘制金星表面地图的航天器。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. map 的过去式和过去分词形式；绘制……的地图；map out 的过去式和过去分词形式，计划，筹划；（计算机、数学）映射"
+    ]
+  },
+  "spew": {
+    "w": "spew",
+    "p": "spjuː",
+    "uk": "spjuː",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "When something spews out a substance or when a substance spews from something, the substance flows out quickly in large quantities.",
+        "zh": "喷出",
+        "ex": [
+          {
+            "en": "The volcano spewed out more scorching volcanic ashes, gases, and rocks.",
+            "zh": "该火山喷出了更多灼热的火山灰、各种气体和岩石。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "vt. 喷出，涌出，排放；呕吐",
+      "vi. 喷涌，涌出；呕吐"
+    ]
   }
 }
