@@ -242027,5 +242027,1100 @@
       "vt. 喷出，涌出，排放；呕吐",
       "vi. 喷涌，涌出；呕吐"
     ]
+  },
+  "miami": {
+    "w": "miami",
+    "p": "maɪˈæmi",
+    "uk": "maɪˈæmi",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 迈阿密（美国佛罗里达州东南部港市）；迈阿密人（北美阿尔冈昆语系原住民族，原居于印第安纳州北部和密歇根州南部一带）；（美、巴）米亚米（人名）"
+    ]
+  },
+  "delegation": {
+    "w": "delegation",
+    "p": "ˌdelɪˈɡeɪʃn",
+    "uk": "ˌdelɪˈɡeɪʃn",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A delegation is a group of people who have been sent somewhere to have talks with other people on behalf of a larger group of people.",
+        "zh": "代表团",
+        "ex": [
+          {
+            "en": "...the Chinese delegation to the UN talks in New York.",
+            "zh": "…在纽约参加联合国谈判的中国代表团。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 代表团；授权，委派"
+    ]
+  },
+  "bt-owned": {
+    "w": "bt-owned",
+    "miss": true
+  },
+  "nexfibre": {
+    "w": "nexfibre",
+    "miss": true
+  },
+  "openreach": {
+    "w": "openreach",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n．Openreach是英国电信集团（BT Group）的一个子公司，负责维护和管理英国的电话线路和宽带网络基础设施。"
+    ]
+  },
+  "accessing": {
+    "w": "accessing",
+    "p": "ˈæksesɪŋ",
+    "uk": "",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If you have access to a building or other place, you are able or allowed to go into it. 进入手段;",
+        "zh": "进入权",
+        "ex": [
+          {
+            "en": "The facilities have been adapted to give access to wheelchair users.",
+            "zh": "这些设施已经过改装，使轮椅使用者们能够进入。"
+          },
+          {
+            "en": "For logistical and political reasons, scientists have only recently been able to gain access to the area.",
+            "zh": "因后勤与政治原因，科学家们直到最近才得以进入该地区。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If you have access to something such as information or equipment, you have the opportunity or right to see it or use it.",
+        "zh": "使用权",
+        "ex": [
+          {
+            "en": "...a Code of Practice that would give patients access to their medical records.",
+            "zh": "…一个给病人们使用自己病历权利的行业守则。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If you have access to a person, you have the opportunity or right to see them or meet them. 接触的机会;",
+        "zh": "接触的权利",
+        "ex": [
+          {
+            "en": "He was not allowed access to a lawyer.",
+            "zh": "他未被允许接触律师。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you access something, especially information held on a computer, you succeed in finding or obtaining it. 获取 (尤其电脑信息)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "You've illegally accessed and misused confidential security files.",
+            "zh": "你已经非法获取并盗用了机密文件。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （计算机）访问，存取（access 的动名词）",
+      "v. （计算机）访问，存取；进入，到达，接近（地点、场所、系统等）；获取，使用（信息、服务、资源、资金等）（access 的现在分词）"
+    ]
+  },
+  "tracker": {
+    "w": "tracker",
+    "p": "ˈtrækər",
+    "uk": "ˈtrækə(r)",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A tracker is a person or animal that finds other people or animals by following the marks left by their feet and other signs that show where they have been.",
+        "zh": "追踪者",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 追踪器，跟踪装置，追踪系统；追踪者（人或动物）；（计算机网络） Tracker 服务器，点对点文件共享网络中的索引服务器；（历史，航海）拉纤者，纤夫"
+    ]
+  },
+  "downdetector": {
+    "w": "downdetector",
+    "miss": true
+  },
+  "brilliance": {
+    "w": "brilliance",
+    "p": "ˈbrɪliəns",
+    "uk": "ˈbrɪliəns",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 才华，聪慧；光亮，光辉"
+    ]
+  },
+  "star’": {
+    "w": "star’",
+    "miss": true
+  },
+  "tell-tale": {
+    "w": "tell-tale",
+    "p": "tel teɪl",
+    "uk": "tel teɪl",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Something that is described as telltale gives away information, often about something bad that would otherwise not be noticed.",
+        "zh": "泄露内情的",
+        "ex": [
+          {
+            "en": "Only occasionally did the telltale redness around his eyes betray the fatigue he was suffering.",
+            "zh": "只有在他眼周发红的时候才偶尔显出他有多么疲劳。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. （多作定语）泄露内情的，暴露真相的，说明问题的",
+      "n. 告密者，打小报告的人，搬弄是非者；（技术）指示器或记录装置，登记机，驾驶动作分析仪"
+    ]
+  },
+  "elusive": {
+    "w": "elusive",
+    "p": "ɪˈluːsɪv",
+    "uk": "ɪˈluːsɪv",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Something or someone that is elusive is difficult to find, describe, remember, or achieve. 难 (找、形容、记、取得)",
+        "zh": "的",
+        "ex": [
+          {
+            "en": "In Denver late-night taxis are elusive and far from cheap.",
+            "zh": "在丹佛，深夜出租车很难找，而且绝不便宜。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 难以理解的，难以记住的；难以发现的，难以捕获的"
+    ]
+  },
+  "recently": {
+    "w": "recently",
+    "p": "ˈriːsntli",
+    "uk": "ˈriːsntli",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "If you have done something recently or if something happened recently, it happened only a short time ago.",
+        "zh": "最近",
+        "ex": [
+          {
+            "en": "The bank recently opened a branch in Miami.",
+            "zh": "这家银行最近在迈阿密开了一家分行。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adv. 最近，不久前"
+    ]
+  },
+  "spraint": {
+    "w": "spraint",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "a piece of otter's dung",
+        "zh": "水獭粪便",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 水獭的粪便"
+    ]
+  },
+  "allendale": {
+    "w": "allendale",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. （Allendale）人名；（英）艾伦代尔"
+    ]
+  },
+  "northumberland": {
+    "w": "northumberland",
+    "p": "nɔːˈθʌmbələnd",
+    "uk": "nɔːˈθʌmbələnd",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 诺森伯兰郡（英国英格兰郡名）"
+    ]
+  },
+  "whistle": {
+    "w": "whistle",
+    "p": "ˈwɪsl",
+    "uk": "ˈwɪsl; ˈwɪsəl",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "When you whistle or when you whistle a tune, you make a series of musical notes by forcing your breath out between your lips, or your teeth. 用口哨吹出;",
+        "zh": "吹口哨",
+        "ex": [
+          {
+            "en": "He whistled and sang snatches of songs.",
+            "zh": "他边用口哨吹边唱了几个歌曲的片段。"
+          },
+          {
+            "en": "He was whistling softly to himself.",
+            "zh": "他自娱自乐地轻声吹着口哨。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "When someone whistles, they make a sound by forcing their breath out between their lips or their teeth. People sometimes whistle when they are surprised, or to call a dog, to get someone's attention, or to show that they are impressed. 吹口哨 (表示吃惊、呼唤小狗、引人注意或表示欣赏)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "He whistled, surprised but not shocked.",
+            "zh": "他吹了声口哨，有些惊讶，但并不震惊。"
+          },
+          {
+            "en": "Jenkins whistled through his teeth, impressed at last.",
+            "zh": "詹金斯从齿间吹了一声口哨，总算被打动了。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Whistle is also a noun.",
+        "zh": "口哨",
+        "ex": [
+          {
+            "en": "Jackson gave a low whistle.",
+            "zh": "杰克逊低声地吹了一下口哨。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If something such as a train or a kettle whistles, it makes a loud, high sound. (火车等) 鸣汽笛; (水开时水壶)",
+        "zh": "发出尖啸声",
+        "ex": [
+          {
+            "en": "Somewhere a train whistled.",
+            "zh": "某个地方响起了火车的鸣笛声。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 哨子；口哨声；哨子声；（火车、船或工厂等地的）汽笛，警笛；汽笛声，警笛声；呼啸声；小竖笛；（鸟的）啭鸣声；一套衣服，一手同花色牌",
+      "v. 吹口哨，用口哨吹奏（曲调）；（向某人）吹口哨（以唤起注意或表示爱憎）；吹哨示意；鸣响；（鸟）啭鸣；迅速移动，呼啸而过；得不到，空指望"
+    ]
+  },
+  "stake": {
+    "w": "stake",
+    "p": "steɪk",
+    "uk": "steɪk",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If something is at stake, it is being risked and might be lost or damaged if you are not successful.",
+        "zh": "得失难料",
+        "ex": [
+          {
+            "en": "The tension was naturally high for a game with so much at stake.",
+            "zh": "一场成败如此难料的比赛紧张度自然很高。"
+          }
+        ]
+      },
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "The stakes involved in a contest or a risky action are the things that can be gained or lost. (竞赛、冒险行为中的)",
+        "zh": "赌注",
+        "ex": [
+          {
+            "en": "The game was usually played for high stakes between two large groups.",
+            "zh": "这种游戏通常是两大组人为赢得大的赌注而进行的。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you stake something such as your money or your reputation on the result of something, you risk your money or reputation on it. 以 (金钱、名誉等)",
+        "zh": "下赌注",
+        "ex": [
+          {
+            "en": "He has staked his political future on an election victory.",
+            "zh": "他已把他的政治前途赌在了一次选举获胜上。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If you have a stake in something such as a business, it matters to you, for example because you own part of it or because its success or failure will affect you. (商业等中的)",
+        "zh": "利害关系",
+        "ex": [
+          {
+            "en": "He was eager to return to a more entrepreneurial role in which he had a big financial stake in his own efforts.",
+            "zh": "他渴望回到更具企业家性质的角色，这样他的努力就跟自己有大的金融利害关系。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 股本，股份；桩，标桩，篱笆桩；赌注；赛马奖金（stakes）；比赛，竞赛（stakes）；利害关系；火刑柱；（制作篮子的）纵向基杆，经条；（铁匠用的）小铁砧；摩门主教管辖区",
+      "v. 拿…...冒险，以…...打赌；用桩支撑；资助，帮助",
+      "【名】 （Stake）（瑞典）斯塔克（人名）"
+    ]
+  },
+  "vice": {
+    "w": "vice",
+    "p": "vaɪs",
+    "uk": "vaɪs",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A vice is a habit that is regarded as a weakness in someone's character, but not usually as a serious fault.",
+        "zh": "不良习惯",
+        "ex": [
+          {
+            "en": "His only vice is to get drunk on champagne after concluding a successful piece of business.",
+            "zh": "他惟一的不良习惯就是在成功做成一笔生意之后喝香槟酒至大醉。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Vice refers to criminal activities, especially those connected with pornography or prostitution. (尤指与色情、卖淫等有关的)",
+        "zh": "犯罪活动",
+        "ex": [
+          {
+            "en": "He said those responsible for offences connected with vice, gaming and drugs should be deported on conviction.",
+            "zh": "他说那些跟卖淫、赌博、贩毒有关的罪犯应在判罪后被驱逐出境。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A vice is a tool with a pair of parts that hold an object tightly while you do work on it.",
+        "zh": "虎钳",
+        "ex": []
+      },
+      {
+        "pos": "V",
+        "tip": "动词",
+        "en": "to grip (something) with or as if with a vice 握住;",
+        "zh": "钳紧",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 堕落，邪恶；小毛病，坏习惯；（与性或毒品有关的）罪行，道德败坏行为；老虎钳（同 vise）；代理人，任副职者；（尤指马厩里马因厌倦而出现的）劣性，恶癖",
+      "v. 握住，钳紧",
+      "adj. 副的；代替的，代理的",
+      "prep. 代替"
+    ]
+  },
+  "roller-coaster": {
+    "w": "roller-coaster",
+    "p": "ˈroʊlər koʊstər",
+    "uk": "ˈrəʊlə kəʊstə(r)",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A roller coaster is a small railway at an amusement park that goes up and down steep slopes fast that people ride on for pleasure or excitement.",
+        "zh": "过山车",
+        "ex": [
+          {
+            "en": "It's great to go on the roller coaster five times and not be sick.",
+            "zh": "能坐5次过山车而不吐真够棒的。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If you say that someone or something is on a roller coaster, you mean that they go through many sudden or extreme changes in a short time. (指人或事急转突变)",
+        "zh": "过山车",
+        "ex": [
+          {
+            "en": "I've been on an emotional roller coaster since I've been here.",
+            "zh": "自从我到这里以来，情绪像坐上了过山车。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "过山车"
+    ]
+  },
+  "derail": {
+    "w": "derail",
+    "p": "diːˈreɪl",
+    "uk": "diːˈreɪl",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To derail something such as a plan or a series of negotiations means to prevent it from continuing as planned. 打乱 (原定计划)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The present wave of political killings is the work of people trying to derail peace talks.",
+            "zh": "现在的政治谋杀浪潮是那些试图破坏和平谈判进程的人所为。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If a train is derailed or if it derails, it comes off the track on which it is running.",
+        "zh": "脱轨",
+        "ex": [
+          {
+            "en": "At least six people were killed and about twenty injured when a train was derailed in an isolated mountain region.",
+            "zh": "火车在一片偏僻的山区脱轨，导致至少六人死亡，约二十人受伤。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. （使）脱轨，出轨；阻挠，破坏",
+      "n. 脱轨器"
+    ]
+  },
+  "irritants": {
+    "w": "irritants",
+    "p": "ˈɪrɪtənts",
+    "uk": "ˈɪrɪt(ə)nts",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If you describe something as an irritant, you mean that it keeps annoying you.",
+        "zh": "让人恼火的事",
+        "ex": [
+          {
+            "en": "He said the issue was not a major irritant.",
+            "zh": "他说这一问题不是让他恼火的主要原因。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An irritant is a substance that causes a part of your body to itch or become sore.",
+        "zh": "刺激物",
+        "ex": [
+          {
+            "en": "Many pesticides are irritants.",
+            "zh": "许多杀虫剂都有刺激性。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 刺激物；令人不快的事物（均为 irritant 的复数）"
+    ]
+  },
+  "relationship": {
+    "w": "relationship",
+    "p": "rɪˈleɪʃnʃɪp; rɪˈleɪʃənˌʃɪp",
+    "uk": "rɪˈleɪʃnʃɪp",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The relationship between two people or groups is the way in which they feel and behave toward each other.",
+        "zh": "关系",
+        "ex": [
+          {
+            "en": "...the friendly relationship between France and Britain.",
+            "zh": "…英法间的友好关系。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A relationship is a close friendship between two people, especially one involving romantic or sexual feelings. (尤指爱情或性的)",
+        "zh": "关系",
+        "ex": [
+          {
+            "en": "We had been together for two years, but both of us felt the relationship wasn't really going anywhere.",
+            "zh": "我们在一起已经两年了，但是我们俩都觉得这种关系实在不会有什么结果。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The relationship between two things is the way in which they are connected.",
+        "zh": "联系",
+        "ex": [
+          {
+            "en": "A number of small-scale studies have already indicated that there is a relationship between diet and cancer.",
+            "zh": "一些小规模的研究已经表明，饮食和癌症之间有一种联系。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （人、团体、国家等相互间的）关系；（人或事物之间的）关联，关系；恋人关系，性爱关系；血缘关系，姻亲关系"
+    ]
+  },
+  "potomac": {
+    "w": "potomac",
+    "p": "pəˈtoʊmək",
+    "uk": "pəˈtəʊmək",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 波托马克河（亦作“波拖马可河”，美国东部河流）"
+    ]
+  },
+  "eric": {
+    "w": "eric",
+    "p": "ˈerɪk",
+    "uk": "'erɪk",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "(in old Irish law) a fine paid by a murderer to the family of his victim (旧爱尔兰法律中)",
+        "zh": "谋杀凶犯向其受害人家属支付的罚金",
+        "ex": []
+      }
+    ],
+    "d": [
+      "埃里克（人名）"
+    ]
+  },
+  "christmas": {
+    "w": "christmas",
+    "p": "ˈkrɪsməs",
+    "uk": "ˈkrɪsməs",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Christmas is a Christian festival when the birth of Jesus Christ is celebrated. Christmas is celebrated on the 25th of December.",
+        "zh": "圣诞节",
+        "ex": [
+          {
+            "en": "The day after Christmas is generally a busy one for retailers.",
+            "zh": "圣诞节次日对零售商们来说通常都是繁忙的一天。"
+          }
+        ]
+      },
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Christmas is the period of several days around and including Christmas Day.",
+        "zh": "圣诞节期间",
+        "ex": [
+          {
+            "en": "During the Christmas holidays there's a tremendous amount of traffic between the Northeast and Florida.",
+            "zh": "在圣诞节期间，东北部和弗罗里达州之间的交通异常繁忙。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 圣诞节；圣诞节期间"
+    ]
+  },
+  "palin": {
+    "w": "palin",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 帕林（姓氏）"
+    ]
+  },
+  "idle": {
+    "w": "idle",
+    "p": "ˈaɪd(ə)l",
+    "uk": "ˈaɪd(ə)l",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If people who were working are idle, they have no jobs or work.",
+        "zh": "无事可做的",
+        "ex": [
+          {
+            "en": "4,000 workers have been idle for 12 of the first 27 weeks of this year.",
+            "zh": "4千名工人在今年最初的27个星期中有12个星期无事可干。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If machines or factories are idle, they are not working or being used. (机器或工厂)",
+        "zh": "闲置的",
+        "ex": [
+          {
+            "en": "Now the machine is lying idle.",
+            "zh": "现在这台机器正处于闲置状态。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you say that someone is idle, you disapprove of them because they are not doing anything and you think they should be.",
+        "zh": "无所事事的",
+        "ex": [
+          {
+            "en": "...idle bureaucrats who spent the day reading newspapers.",
+            "zh": "…整天看报纸，无所事事的官僚们。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "无所事事地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "We were not idly sitting around.",
+            "zh": "我们并非坐着没事干。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 无事可做的；懒惰的；闲置的；空闲的；琐碎无聊的，毫无意义的；虚张声势的，唬人的；（钱）现金保存的，存于无息账户的",
+      "v. 闲混，无所事事；使……停止工作，使闲散；（发动机、车辆）空转"
+    ]
+  },
+  "cleese": {
+    "w": "cleese",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. （Cleese）人名；（英）克利斯"
+    ]
+  },
+  "truce’": {
+    "w": "truce’",
+    "miss": true
+  },
+  "cheating": {
+    "w": "cheating",
+    "p": "ˈtʃiːtɪŋ",
+    "uk": "ˈtʃiːtɪŋ",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "When someone cheats, they do not obey a set of rules which they should be obeying, for example in a game or exam. 舞弊;",
+        "zh": "作弊",
+        "ex": [
+          {
+            "en": "Students may be tempted to cheat in order to get into top schools.",
+            "zh": "学生们可能禁不住会作弊，以便能进一流学校。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "舞弊;",
+        "zh": "作弊",
+        "ex": [
+          {
+            "en": "In an election in 1988, he was accused of cheating by his opponent.",
+            "zh": "在1988年的一次竞选中，他被对手指控舞弊。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone cheats you out of something, they get it from you by behaving dishonestly.",
+        "zh": "诈取",
+        "ex": [
+          {
+            "en": "The company engaged in a deliberate effort to cheat them out of their pensions.",
+            "zh": "该公司曾蓄意诈取他们的养老金。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Someone who is a cheat does not obey a set of rules which they should be obeying.",
+        "zh": "舞弊者",
+        "ex": [
+          {
+            "en": "Cheats will be disqualified.",
+            "zh": "舞弊者将被取消资格。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 作弊，舞弊；欺骗，行骗",
+      "adj. 欺骗的，不诚实的；不忠的，有外遇的",
+      "v. cheat 的现在分词"
+    ]
+  },
+  "confronting": {
+    "w": "confronting",
+    "p": "kənˈfrʌntɪŋ",
+    "uk": "kənˈfrʌntɪŋ",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you are confronted with a problem, task, or difficulty, you have to deal with it. 面临 (问题、任务、困难等)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "She was confronted with severe money problems.",
+            "zh": "她面临严重的资金问题。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you confront a difficult situation or issue, you accept the fact that it exists and try to deal with it. 正视 (困难局面或问题)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "We are learning how to confront death.",
+            "zh": "我们在学习如何正视死亡。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you are confronted by something that you find threatening or difficult to deal with, it is there in front of you. 面对 (有威胁或难处理的事物)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "I was confronted with an array of knobs, levers, and switches.",
+            "zh": "我面对着一排旋钮、控制杆和开关。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you confront someone, you stand or sit in front of them, especially when you are going to fight, argue, or compete with them. 与 (某人) 对峙 (尤指准备打斗、争论或竞争)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "She pushed her way through the mob and confronted him face to face.",
+            "zh": "她从那群暴民中挤出来，与他当面对峙。"
+          },
+          {
+            "en": "They don't hesitate to open fire when confronted by police.",
+            "zh": "他们一旦遭遇警察就毫不犹豫地开火。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 面对，正视，面临；对抗，对峙，对立；使面对，使对质（confront 的现在分词/动名词形式）"
+    ]
+  },
+  "ai-assisted": {
+    "w": "ai-assisted",
+    "miss": true
+  },
+  "korea’s": {
+    "w": "korea’s",
+    "miss": true
+  },
+  "consolidation": {
+    "w": "consolidation",
+    "p": "kənˌsɑːləˈdeɪʃ(ə)n",
+    "uk": "kənˌsɒlɪˈdeɪʃ(ə)n",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "the act of consolidating or state of being consolidated 巩固;",
+        "zh": "变坚固",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 巩固；合并"
+    ]
+  },
+  "sarah": {
+    "w": "sarah",
+    "p": "ˈserə",
+    "uk": "ˈseərə",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "the wife of Abraham and mother of Isaac (Genesis 17:15–22) 撒拉;",
+        "zh": "亚伯拉罕之妻，以撒之母",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 莎拉（女子名）；萨拉（《圣经》中的人物）"
+    ]
+  },
+  "gimmicks": {
+    "w": "gimmicks",
+    "p": "ˈɡɪmɪks",
+    "uk": "ˈɡɪmɪks",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A gimmick is an unusual and unnecessary feature or action whose purpose is to attract attention or publicity.",
+        "zh": "花招",
+        "ex": [
+          {
+            "en": "It is just a public relations gimmick.",
+            "zh": "这只是一种公关花招。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. gimmick 的复数：噱头，花招，把戏"
+    ]
+  },
+  "reiches": {
+    "w": "reiches",
+    "p": "raɪk",
+    "uk": "",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "the Holy Roman Empire (First Reich)",
+        "zh": "神圣罗马帝国",
+        "ex": []
+      },
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "the Hohenzollern empire from 1871 to 1919 (Second Reich) 霍亨索伦王室; 从1871年到1919",
+        "zh": "年",
+        "ex": []
+      },
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "the Weimar Republic from 1919 to 1933 魏玛共和国; 从1919年到1933",
+        "zh": "年",
+        "ex": []
+      },
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "the Nazi dictatorship from 1933 to 1945 (Third Reich) (从1933年到1945年的)",
+        "zh": "纳粹独裁统治",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 德国；德意志帝国"
+    ]
+  },
+  "meredith": {
+    "w": "meredith",
+    "p": "ˈmerɪdɪθ",
+    "uk": "ˈmerɪdɪθ",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 梅雷迪思（英语人名及姓氏）"
+    ]
+  },
+  "richardson": {
+    "w": "richardson",
+    "p": "ˈrɪtʃərdsən",
+    "uk": "ˈrɪtʃədsən",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 理查森（姓氏）"
+    ]
+  },
+  "documentaries": {
+    "w": "documentaries",
+    "p": "",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A documentary is a television or radio programme, or a film, which shows real events or provides information about a particular subject.",
+        "zh": "记录片",
+        "ex": [
+          {
+            "en": "...a TV documentary on homelessness.",
+            "zh": "…一部关于无家可归现象的电视记录片。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Documentary evidence consists of things that are written down. 书面的 (证据)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The government says it has documentary evidence that the two countries were planning military action.",
+            "zh": "该政府宣称，它拥有这两个国家正在策划军事行动的书面证据。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 纪录片，记录片（documentary 的复数）"
+    ]
+  },
+  "dramatisations": {
+    "w": "dramatisations",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "戏剧性描写",
+      "（小说等）改编为剧本"
+    ]
+  },
+  "unsolved": {
+    "w": "unsolved",
+    "p": "ˌʌnˈsɑːlvd",
+    "uk": "ˌʌnˈsɒlvd",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "An unsolved mystery or problem has never been solved.",
+        "zh": "未解决的",
+        "ex": [
+          {
+            "en": "...America's unsolved problems of poverty and racism.",
+            "zh": "…美国尚未解决的贫穷和种族问题。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 未解决的，未解答的（问题、谜团、案件等）"
+    ]
   }
 }
