@@ -245054,5 +245054,1168 @@
     "d": [
       "n. 数学家（mathematician 的复数形式）"
     ]
+  },
+  "chip": {
+    "w": "chip",
+    "p": "tʃɪp",
+    "uk": "tʃɪp",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Chips are long, thin pieces of potato fried in oil or fat and eaten hot, usually with a meal.",
+        "zh": "炸薯条",
+        "ex": []
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Chips or potato chips are very thin slices of fried potato that are eaten as a snack.",
+        "zh": "炸薯片",
+        "ex": []
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A silicon chip is a very small piece of silicon with electronic circuits on it which is part of a computer or other piece of machinery. 芯片 (计算机或其他机器中带有电子电路的细小硅片)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "...an electronic card containing a chip.",
+            "zh": "…一张带有芯片的电子卡。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A chip is a small piece of something or a small piece which has been broken off something. 小块东西;",
+        "zh": "碎屑",
+        "ex": [
+          {
+            "en": "It contains real chocolate chips.",
+            "zh": "它里面含有纯正的巧克力颗粒。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 炸薯条，炸薯片；芯片；碎块，碎屑；缺口，豁口；筹码；撮球，切球；木条",
+      "v. 打破，弄缺；（尤指用工具）削下，凿下；切成细条；撮球，挑球"
+    ]
+  },
+  "zelenskyy": {
+    "w": "zelenskyy",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "泽连斯基（现任乌克兰总统）"
+    ]
+  },
+  "rolling": {
+    "w": "rolling",
+    "p": "ˈroʊlɪŋ",
+    "uk": "ˈrəʊlɪŋ",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Rolling hills are small hills with gentle slopes that extend a long way into the distance. (山丘)",
+        "zh": "绵延起伏的",
+        "ex": [
+          {
+            "en": "...the rolling countryside of southwestern France.",
+            "zh": "…法国西南部绵延起伏的乡村。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 起伏的，绵延的；规则的，周而复始的；（走路）左右摇晃的，摇摆的；（水面）汹涌澎湃的；旋转的",
+      "n. 旋转，动摇，轰响"
+    ]
+  },
+  "pose": {
+    "w": "pose",
+    "p": "poʊz",
+    "uk": "pəʊz",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If something poses a problem or a danger, it is the cause of that problem or danger. 造成 (问题或危险)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "This could pose a threat to jobs in the coal industry.",
+            "zh": "这可能对煤炭行业的就业造成威胁。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you pose a question, you ask it. If you pose an issue that needs considering, you mention the issue. 提出 (问题)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "When I finally posed the question, \"Why?\" he merely shrugged.",
+            "zh": "当我最终提出“为什么？”这个问题时，他只是耸耸肩。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you pose as someone, you pretend to be that person in order to deceive people.",
+        "zh": "假扮",
+        "ex": [
+          {
+            "en": "The team posed as drug dealers to trap the ringleaders.",
+            "zh": "该专案组成员们假扮毒品贩子来诱捕犯罪头目。"
+          }
+        ]
+      },
+      {
+        "pos": "V",
+        "tip": "动词",
+        "en": "to puzzle or baffle 使迷惑;",
+        "zh": "使困惑",
+        "ex": []
+      }
+    ],
+    "d": [
+      "v. 造成，引起（威胁、危险、问题等）；提出（问题）；（为照相、画像等）摆好姿势；假扮，冒充（pose as）；（举止或穿戴）装腔作势，招摇过市；把……难住，使为难",
+      "n. （为拍照、画像等摆的）姿势；故作姿态，装腔作势"
+    ]
+  },
+  "breakdown": {
+    "w": "breakdown",
+    "p": "ˈbreɪkdaʊn",
+    "uk": "ˈbreɪkdaʊn",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The breakdown of something such as a relationship, plan, or discussion is its failure or ending. (关系、计划、讨论等的) 失败;",
+        "zh": "结束",
+        "ex": [
+          {
+            "en": "...the breakdown of talks between the U.S. and E.U. officials.",
+            "zh": "…美国与欧盟官员会谈的失败。"
+          },
+          {
+            "en": "...the irretrievable breakdown of a marriage.",
+            "zh": "…无法挽回的一场婚姻的破裂。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If you have a breakdown, you become very depressed, so that you are unable to cope with your life.",
+        "zh": "精神崩溃",
+        "ex": [
+          {
+            "en": "My personal life was terrible. My mother had died, and a couple of years later I had a breakdown.",
+            "zh": "我的个人生活糟透了。母亲去世了,几年后我精神崩溃了。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If a car or a piece of machinery has a breakdown, it stops working.",
+        "zh": "故障",
+        "ex": [
+          {
+            "en": "Her old car was unreliable, so the trip was plagued by breakdowns.",
+            "zh": "她的旧车性能不可靠,所以旅途被故障所困扰。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A breakdown of something is a list of its separate parts.",
+        "zh": "细目列表",
+        "ex": [
+          {
+            "en": "The organizers were given a breakdown of the costs.",
+            "zh": "组织者们被给了一份花销细目。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （汽车或机器的）故障，损坏；（关系的）破裂，（系统的）瘫痪；精神崩溃，（健康、体力等的）衰竭；细目，分类；分解；跺脚曳步舞"
+    ]
+  },
+  "serious": {
+    "w": "serious",
+    "p": "ˈsɪriəs",
+    "uk": "ˈsɪəriəs",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Serious problems or situations are very bad and cause people to be worried or afraid. 严重的;",
+        "zh": "危急的",
+        "ex": [
+          {
+            "en": "Crime is an increasingly serious problem in Russian society.",
+            "zh": "犯罪是俄罗斯社会一个日益严重的问题。"
+          },
+          {
+            "en": "The government still face very serious difficulties.",
+            "zh": "政府仍面临着非常严重的困难。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "严重地;",
+        "zh": "危急地",
+        "ex": [
+          {
+            "en": "If this ban was to come in it would seriously damage my business.",
+            "zh": "这项禁令如果实施，将会严重地损害我的生意。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Serious matters are important and deserve careful and thoughtful consideration.",
+        "zh": "重要的",
+        "ex": [
+          {
+            "en": "I regard this as a serious matter.",
+            "zh": "我认为这是一件重要的事情。"
+          },
+          {
+            "en": "Don't laugh boy. This is serious.",
+            "zh": "不要笑，伙计。这事很重要。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "When important matters are dealt with in a serious way, they are given careful and thoughtful consideration. 认真的;",
+        "zh": "严肃的",
+        "ex": [
+          {
+            "en": "My parents never really faced up to my drug use in any serious way.",
+            "zh": "我的父母从未真正认真面对我吸毒的问题。"
+          },
+          {
+            "en": "It was a question which deserved serious consideration.",
+            "zh": "这是一个值得认真考虑的问题。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 严重的，危急的；认真的，严肃的；重要的，须重视的；（音乐、文学等艺术）严肃的；（人）庄重的，严肃的；大量的，极多的；（恋爱中）态度认真的；极感兴趣的，热衷的；很好的，质优价高的"
+    ]
+  },
+  "specimens": {
+    "w": "specimens",
+    "p": "ˈspesəmən",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A specimen is a single plant or animal which is an example of a particular species or type and is examined by scientists. (动植物的)",
+        "zh": "标本",
+        "ex": [
+          {
+            "en": "200,000 specimens of fungus are kept at the Komarov Botanical Institute.",
+            "zh": "20万个真菌标本被保存在科马罗夫植物研究所。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A specimen of something is an example of it which gives an idea of what the whole of it is like.",
+        "zh": "样本",
+        "ex": [
+          {
+            "en": "Job applicants have to submit a specimen of handwriting.",
+            "zh": "求职者必须提交一份笔迹样本。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A specimen is a small quantity of someone's urine, blood, or other body fluid which is examined in a medical laboratory, in order to find out if they are ill or if they have been drinking alcohol or taking drugs. (供检验用的尿液、血液等的)",
+        "zh": "抽样",
+        "ex": [
+          {
+            "en": "He refused to provide a specimen.",
+            "zh": "他拒绝提供抽样。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 标本；样本，样品；医学检验样本；试样，试件（specimen 的复数）"
+    ]
+  },
+  "pioneering": {
+    "w": "pioneering",
+    "p": "ˌpaɪəˈnɪrɪŋ",
+    "uk": "ˌpaɪəˈnɪərɪŋ",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Pioneering work or a pioneering individual does something that has not been done before, for example, by developing or using new methods or techniques.",
+        "zh": "开创性的",
+        "ex": [
+          {
+            "en": "The school has won awards for its pioneering work with the community.",
+            "zh": "该校因与社区开创性合作而获奖。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 首创的，先驱的；有开创者特点的",
+      "v. 做先锋，倡导；开辟（道路）（pioneer 的现在分词）"
+    ]
+  },
+  "anning": {
+    "w": "anning",
+    "p": "ˈænɪŋ",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 安宁"
+    ]
+  },
+  "museums": {
+    "w": "museums",
+    "p": "mjʊˈzɪəm",
+    "uk": "",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A museum is a building where a large number of interesting and valuable objects, such as works of art or historical items, are kept, studied, and displayed to the public.",
+        "zh": "博物馆",
+        "ex": [
+          {
+            "en": "For months Malcolm had wanted to visit the New York art museums.",
+            "zh": "马尔科姆想参观纽约的艺术博物馆有好几个月了。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 博物馆（museum 的复数形式）"
+    ]
+  },
+  "mary": {
+    "w": "mary",
+    "p": "ˈmeri",
+    "uk": "ˈmeəri",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "the mother of Jesus, believed to have conceived and borne him while still a virgin; she was married to Joseph (Matthew 1:18–25). Major feast days: Feb 2, Mar 25, May 31, Aug 15, Sept 8",
+        "zh": "圣母玛利亚",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 玛丽（女子名）；（基督教）圣母玛利亚（耶稣的母亲）"
+    ]
+  },
+  "precious": {
+    "w": "precious",
+    "p": "ˈpreʃəs",
+    "uk": "ˈpreʃəs",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you say that something such as a resource is precious, you mean that it is valuable and should not be wasted or used badly. (资源等)",
+        "zh": "宝贵的",
+        "ex": [
+          {
+            "en": "After four months in foreign parts, every hour at home was precious.",
+            "zh": "在境外待了4个月之后，在家的每个小时都是宝贵的。"
+          },
+          {
+            "en": "A family break allows you to spend precious time together.",
+            "zh": "一次家庭休假使你有机会和家人共度宝贵时光。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Precious objects and materials are worth a lot of money because they are rare. (物品、材料等)",
+        "zh": "珍贵的",
+        "ex": [
+          {
+            "en": "...jewellery and precious objects belonging to her mother.",
+            "zh": "…属于她母亲的首饰和珍贵物品。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If something is precious to you, you regard it as important and do not want to lose it. (对某人来讲)",
+        "zh": "珍贵的",
+        "ex": [
+          {
+            "en": "Her family's support is particularly precious to Josie.",
+            "zh": "家人的支持对乔茜尤为珍贵。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 宝贵的，珍贵的；珍视的，重要的；珍稀的，珍奇的；（表示气愤）宝贝似的；（言行）矫揉造作的，过分讲究的；可爱的，讨人喜欢的",
+      "n. （用作称呼）宝贝，亲爱的",
+      "adv. 非常，极其",
+      "【名】 （Precious）（英）普雷舍斯，普雷舍丝（人名）"
+    ]
+  },
+  "stupider": {
+    "w": "stupider",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "愚蠢的",
+      "笨拙的",
+      "无聊的",
+      "乏味的（stupid 的比较级）"
+    ]
+  },
+  "uglier": {
+    "w": "uglier",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj. 更难看、更丑陋（ugly 的比较级）"
+    ]
+  },
+  "popcorn": {
+    "w": "popcorn",
+    "p": "ˈpɑːpkɔːrn",
+    "uk": "ˈpɒpkɔːn",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Popcorn is a snack that consists of grains of corn that have been heated until they have burst and become large and light.",
+        "zh": "爆米花",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 爆米花，爆玉米花；（植物学）爆裂玉米（Zea mays everta）"
+    ]
+  },
+  "eli": {
+    "w": "eli",
+    "p": "ˈiːlaɪ",
+    "uk": "ˈiːlaɪ",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "the highest priest at Shiloh and teacher of Samuel (I Samuel 1–3) 以利; 示罗的大祭司，以色列先知撒母耳的老师(《撒母耳记》上1～3)",
+        "zh": "",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 伊莱（男子名）；以利（《旧约》中示罗的大祭司、先知撒母耳的老师）"
+    ]
+  },
+  "diabetes": {
+    "w": "diabetes",
+    "p": "ˌdaɪəˈbiːtiːz",
+    "uk": "ˌdaɪəˈbiːtiːz",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Diabetes is a medical condition in which someone has too much sugar in their blood.",
+        "zh": "糖尿病",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 糖尿病，多尿症"
+    ]
+  },
+  "approval": {
+    "w": "approval",
+    "p": "əˈpruːv(ə)l",
+    "uk": "əˈpruːv(ə)l",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If you win someone's approval for something that you ask for or suggest, they agree to it.",
+        "zh": "赞同",
+        "ex": [
+          {
+            "en": "...efforts to win congressional approval for an aid package for Moscow.",
+            "zh": "…为赢得国会赞同对莫斯科的一揽子援助计划而做的努力。"
+          },
+          {
+            "en": "The chairman has also given his approval for an investigation into the case.",
+            "zh": "该主席也对此案的调查表示赞同。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If someone or something has your approval, you like and admire them.",
+        "zh": "赞赏",
+        "ex": [
+          {
+            "en": "His son had an obsessive drive to gain his father's approval.",
+            "zh": "他儿子渴望得到他的赞赏。"
+          }
+        ]
+      },
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Approval is a formal or official statement that something is acceptable.",
+        "zh": "批准",
+        "ex": [
+          {
+            "en": "The testing and approval of new drugs will be speeded up.",
+            "zh": "新药的检测与审批将会加速。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 称许，赞成；批准，许可"
+    ]
+  },
+  "oral": {
+    "w": "oral",
+    "p": "ˈɔːrəl",
+    "uk": "ˈɔːrəl",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Oral communication is spoken rather than written.",
+        "zh": "口头的",
+        "ex": [
+          {
+            "en": "...the written and oral traditions of ancient cultures.",
+            "zh": "…古代文化的文字记载和口述传统。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "口头地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "...their ability to present ideas orally and in writing.",
+            "zh": "…他们通过口头和笔头表达观点的能力。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An oral is an examination, especially in a foreign language, that is spoken rather than written.",
+        "zh": "口试",
+        "ex": [
+          {
+            "en": "I spoke privately to the candidate after the oral.",
+            "zh": "口试结束后，我私下和那个考生说了几句话。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "You use oral to indicate that something is done with a person's mouth or relates to a person's mouth. 用口的;",
+        "zh": "与口有关的",
+        "ex": [
+          {
+            "en": "...good oral hygiene.",
+            "zh": "…良好的口腔卫生。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 口头的，口述的；口的，口腔的；（药物）口服的；（语音）口腔发声的；（社会）没有文字的；（心理分析）口欲的，口唇的",
+      "n. （尤指外语）口试；（大学里的）口试",
+      "【名】 （Oral）（土）奥拉尔（人名）"
+    ]
+  },
+  "foundayo": {
+    "w": "foundayo",
+    "miss": true
+  },
+  "lilly's": {
+    "w": "lilly's",
+    "miss": true
+  },
+  "envy": {
+    "w": "envy",
+    "p": "ˈenvi",
+    "uk": "ˈenvi",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Envy is the feeling you have when you wish you could have the same thing or quality that someone else has.",
+        "zh": "羡慕",
+        "ex": [
+          {
+            "en": "Gradually he began to acknowledge his feelings of envy towards his mother.",
+            "zh": "渐渐地他开始承认自己对母亲的羡慕。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you envy someone, you wish that you had the same things or qualities that they have.",
+        "zh": "羡慕",
+        "ex": [
+          {
+            "en": "I don't envy the young ones who've become TV superstars and know no other world.",
+            "zh": "我不羡慕那些成为电视超级明星而对其他世界一无所知的年轻人。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "If a thing or quality is the envy of someone, they wish very much that they could have or achieve it.",
+        "zh": "羡慕之处",
+        "ex": [
+          {
+            "en": "Their economy is the envy of the developing world.",
+            "zh": "他们的经济令发展中国家羡慕。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 羡慕，忌妒；向往，渴望（别人的东西）",
+      "n. 妒忌，羡慕；令人羡慕的人（或事物）"
+    ]
+  },
+  "misplaced": {
+    "w": "misplaced",
+    "p": "ˌmɪsˈpleɪst",
+    "uk": "ˌmɪsˈpleɪst",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you describe a feeling or action as misplaced, you are critical of it because you think it is inappropriate, or directed towards the wrong thing or person. (感情或行动) 不适当的;",
+        "zh": "定位不当的",
+        "ex": [
+          {
+            "en": "A telling sign of misplaced priorities is the concentration on health, not environmental issues.",
+            "zh": "首要问题定位不当的一个显著标志就是专注于健康而非环境问题。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 放错位置的，错位的；（情感、行动等）用错对象的，寄托错的，不合时宜的；暂时丢失的",
+      "v. 乱放（而找不到），暂时丢失；错放（misplace 的过去式和过去分词）"
+    ]
+  },
+  "shifts": {
+    "w": "shifts",
+    "p": "ʃɪfts",
+    "uk": "ʃɪfts",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you shift something or if it shifts, it moves slightly.",
+        "zh": "稍微移动",
+        "ex": [
+          {
+            "en": "He stopped, shifting his cane to his left hand.",
+            "zh": "他停下来，把手杖移到左手。"
+          },
+          {
+            "en": "He shifted from foot to foot.",
+            "zh": "他从一只脚换到另一只脚。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If someone's opinion, a situation, or a policy shifts or is shifted, it changes slightly.",
+        "zh": "稍微改变",
+        "ex": [
+          {
+            "en": "Attitudes to mental illness have shifted in recent years.",
+            "zh": "对精神病的态度近年来已稍微有所改变。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Shift is also a noun.",
+        "zh": "稍微改变",
+        "ex": [
+          {
+            "en": "...a shift in government policy.",
+            "zh": "…政府政策的些许改变。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone shifts the responsibility or blame for something onto you, they unfairly make you responsible or make people blame you for it, instead of them. 推卸;",
+        "zh": "转嫁",
+        "ex": [
+          {
+            "en": "It was a vain attempt to shift the responsibility for the murder to somebody else.",
+            "zh": "把这项谋杀的罪责转嫁于他人是徒劳之举。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. （使）移动，（使）转移；（使）转换到（另一个人或另一事物）；（使）改变（意见、信仰、态度、政策、情况等）（shift 的第三人称单数）；换挡",
+      "n. 改变，转变；轮班工作时间，班次；轮班工作的人（shift 的复数）"
+    ]
+  },
+  "biblical": {
+    "w": "biblical",
+    "p": "ˈbɪblɪkl",
+    "uk": "ˈbɪblɪkl",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Biblical means contained in or relating to the Bible. 《圣经》中的;",
+        "zh": "与《圣经》有关的",
+        "ex": [
+          {
+            "en": "The community, whose links with Syria date back to biblical times, is mainly elderly.",
+            "zh": "这个村落与叙利亚的关联可以追溯到圣经时代，其中大部分是上了年纪的人。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 《圣经》中的，有关《圣经》的；宏大的，大规模的"
+    ]
+  },
+  "patriarchy": {
+    "w": "patriarchy",
+    "p": "ˈpeɪtriɑːrki",
+    "uk": "ˈpeɪtriɑːki",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Patriarchy is a system in which men have all or most of the power and importance in a society or group. (男性)家长制度; 族长制度;",
+        "zh": "父权制度",
+        "ex": [
+          {
+            "en": "The main cause of women's and children's oppression is patriarchy.",
+            "zh": "妇女及儿童受欺压的主要根源在于父权制度。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A patriarchy is a patriarchal society.",
+        "zh": "父权社会",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 父权制，男权制；父权社会，父系社会；家长制，族长制，家长统治"
+    ]
+  },
+  "sin": {
+    "w": "sin",
+    "p": "sɪn",
+    "uk": "sɪn",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Sin or a sin is an action or type of behaviour which is believed to break the laws of God. 罪过;",
+        "zh": "罪孽",
+        "ex": [
+          {
+            "en": "The Vatican's teaching on abortion is clear: it is a sin.",
+            "zh": "梵蒂冈有关坠胎的教义是清楚的：这是个罪过。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you sin, you do something that is believed to break the laws of God.",
+        "zh": "犯戒律",
+        "ex": [
+          {
+            "en": "The Spanish Inquisition charged him with sinning against God and man.",
+            "zh": "西班牙宗教法庭指控他违背了上帝和人类的律法。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "罪人",
+        "zh": "",
+        "ex": [
+          {
+            "en": "I was shown that I am a sinner, that I needed to repent of my sins.",
+            "zh": "我被证明是个罪人，需要为我的罪孽忏悔。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A sin is any action or behaviour that people disapprove of or consider morally wrong.",
+        "zh": "违背道德原则的行为",
+        "ex": [
+          {
+            "en": "...the sin of arrogant hard-heartedness.",
+            "zh": "…狂妄冷酷的恶行。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （违背宗教或道德的）罪，罪恶；过错，过失",
+      "v. 犯戒律，犯过失；亵渎，冒犯（上帝，人，原则）（sin against）",
+      "abbr. 正弦（sine 的缩写）",
+      "【名】 （Sin）（罗）西恩，（匈）欣，（柬、阿拉伯）辛，（缅）信（人名）"
+    ]
+  },
+  "wilson’s": {
+    "w": "wilson’s",
+    "miss": true
+  },
+  "highway": {
+    "w": "highway",
+    "p": "ˈhaɪweɪ",
+    "uk": "ˈhaɪweɪ",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A highway is a main road, especially one that connects towns or cities. (尤指城市间的)",
+        "zh": "公路",
+        "ex": [
+          {
+            "en": "I crossed the highway, dodging the traffic.",
+            "zh": "我闪身避让着来往的车辆，穿过了公路。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 公路，干道；公用通道"
+    ]
+  },
+  "patrol": {
+    "w": "patrol",
+    "p": "pəˈtroʊl",
+    "uk": "pəˈtrəʊl",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When soldiers, police, or guards patrol an area or building, they move around it in order to make sure that there is no trouble there.",
+        "zh": "在…巡逻",
+        "ex": [
+          {
+            "en": "Prison officers continued to patrol the grounds within the jail.",
+            "zh": "狱警们继续在监狱内的场地里巡逻。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Patrol is also a noun.",
+        "zh": "巡逻",
+        "ex": [
+          {
+            "en": "He failed to return from a patrol.",
+            "zh": "他没能从一次巡逻中回来。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "Soldiers, police, or guards who are on patrol are patrolling an area.",
+        "zh": "在巡逻",
+        "ex": [
+          {
+            "en": "The army is now on patrol in Srinagar and a curfew has been imposed.",
+            "zh": "军队现在在斯利那加巡逻，宵禁也已实行。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A patrol is a group of soldiers or vehicles that are patrolling an area.",
+        "zh": "巡逻队",
+        "ex": [
+          {
+            "en": "Guerrillas attacked a patrol with hand grenades.",
+            "zh": "游击队用手榴弹袭击了一支巡逻队。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 巡逻，巡查；巡逻队，巡逻车；童子军小队；\n（儿童穿越马路处的）交通管理员",
+      "v. （尤指士兵或员警）巡逻，巡查；（尤指威胁性）逛荡，闲逛"
+    ]
+  },
+  "stark": {
+    "w": "stark",
+    "p": "stɑːrk",
+    "uk": "stɑːk",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Stark choices or statements are harsh and unpleasant.",
+        "zh": "严酷的",
+        "ex": [
+          {
+            "en": "Companies face a stark choice if they want to stay competitive.",
+            "zh": "各公司要想保持竞争力就要面临一个严酷的选择。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "严酷地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "That issue is presented starkly and brutally by Bob Graham and David Cairns.",
+            "zh": "那个问题被鲍勃·格雷厄姆和戴维·凯恩斯冷酷无情地提了出来。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If two things are in stark contrast to one another, they are very different from each other in a way that is very obvious. (对比)",
+        "zh": "鲜明的",
+        "ex": [
+          {
+            "en": "...secret cooperation between London and Washington that was in stark contrast to official policy.",
+            "zh": "…伦敦和华盛顿之间的与官方政策明显相悖的秘密合作。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "鲜明地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Angus's child-like paintings contrast starkly with his adult subject matter in these portraits.",
+            "zh": "安格斯孩子般的绘画和他这些肖像画里的成人主题对比鲜明。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 荒凉的；严酷的；明显的，鲜明的；完全的，十足的；健壮的，结实的",
+      "adv. 完全地；彻底地",
+      "n. 【名】（Stark）（俄、罗）斯塔尔克，（德）施塔克，（英、芬、法、瑞典）斯塔克（人名）"
+    ]
+  },
+  "lesser": {
+    "w": "lesser",
+    "p": "ˈlesər",
+    "uk": "ˈlesə(r)",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "You use lesser in order to indicate that something is smaller in extent, degree, or amount than another thing that has been mentioned. (范围或程度) 较小的; (数量)",
+        "zh": "较少的",
+        "ex": [
+          {
+            "en": "No medication works in isolation but is affected to a greater or lesser extent by many other factors.",
+            "zh": "任何药都不能独立起效果，而是或多或少地受到很多其它因素的影响。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "Lesser is also an adverb. (范围或程度) 较小地; (数量)",
+        "zh": "较少地",
+        "ex": [
+          {
+            "en": "...lesser known works by famous artists.",
+            "zh": "…著名艺术家创作的名气较小的作品。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "You can use lesser to refer to something or someone that is less important than other things or people of the same type. 次要的;",
+        "zh": "较轻的",
+        "ex": [
+          {
+            "en": "They pleaded guilty to lesser charges of criminal damage.",
+            "zh": "他们对较轻的刑事伤害罪的指控服罪。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 较少的；次要的；更小的",
+      "adv. 较少地；更小地；不及",
+      "n. （Lesser）人名；（英、德）莱塞"
+    ]
+  },
+  "outbreaks": {
+    "w": "outbreaks",
+    "p": "",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If there is an outbreak of something unpleasant, such as violence or a disease, it suddenly starts to happen. (暴动、疾病等的)",
+        "zh": "爆发",
+        "ex": [
+          {
+            "en": "The four-day festival ended a day early after an outbreak of violence involving hundreds of youths.",
+            "zh": "由于一起数百名年轻人参与的暴力事件的爆发，为期4天的庆祝活动提前1天结束。"
+          },
+          {
+            "en": "...an outbreak of chickenpox.",
+            "zh": "…水痘的暴发。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 爆发，突发：指疾病、战争、暴力等突然发生的事件（为 outbreak 的复数形式，医学上常作“暴发”）。"
+    ]
+  },
+  "recognised": {
+    "w": "recognised",
+    "p": "ˈrekəɡnaɪzd",
+    "uk": "ˈrekəɡnaɪzd",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "v. 承认，认可；认出，识别，辨别（英式拼写 recognise 的过去式和过去分词）",
+      "adj. 认可的，公认的"
+    ]
   }
 }
