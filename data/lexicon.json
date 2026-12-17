@@ -246217,5 +246217,1119 @@
       "v. 承认，认可；认出，识别，辨别（英式拼写 recognise 的过去式和过去分词）",
       "adj. 认可的，公认的"
     ]
+  },
+  "shopping": {
+    "w": "shopping",
+    "p": "ˈʃɑːpɪŋ",
+    "uk": "ˈʃɒpɪŋ",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "When you do the shopping, you go to the stores or shops and buy things.",
+        "zh": "购物",
+        "ex": [
+          {
+            "en": "I'll do the shopping this afternoon.",
+            "zh": "我今天下午要去购物。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Your shopping is the things that you have bought from stores, especially food. 从商店买回来的东西 (尤指食品)",
+        "zh": "",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 购物；从商店采买的东西",
+      "v. 购物；逛商店；（向警察等）告发（shop 的现在分词）"
+    ]
+  },
+  "woolworths": {
+    "w": "woolworths",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 沃尔沃斯（澳大利亚大型零售集团，尤以连锁超市闻名）；亦指原英国高街连锁零售品牌，2009年关闭全部门店"
+    ]
+  },
+  "hacked": {
+    "w": "hacked",
+    "p": "hækt",
+    "uk": "hækt",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you hack something or hack at it, you cut it with strong, rough strokes using a sharp tool such as an axe or a knife. 劈;",
+        "zh": "砍",
+        "ex": [
+          {
+            "en": "An armed gang barged onto the train and began hacking and shooting anyone in sight.",
+            "zh": "一伙武装匪徒冲上火车，开始见人就刀砍枪击。"
+          },
+          {
+            "en": "Matthew desperately hacked through the leather.",
+            "zh": "马修绝望地刺穿了那块皮革。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If someone hacks into a computer system, they break into the system, especially in order to get secret information. 侵入 (计算机系统)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The saboteurs had demanded money in return for revealing how they hacked into the systems.",
+            "zh": "这些破坏分子要求以钱作交换，才会透露他们是如何侵入该系统的。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "(计算机系统的)",
+        "zh": "侵入",
+        "ex": [
+          {
+            "en": "...the common and often illegal art of computer hacking.",
+            "zh": "…那种常见且常为非法的电脑入侵行径。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "to ride (a horse) cross-country for pleasure 骑(马)",
+        "zh": "越野",
+        "ex": []
+      }
+    ],
+    "d": [
+      "v. hack 的过去式和过去分词：砍，劈；猛踢（球）；（尤指）非法侵入（计算机系统），攻破（网络等）",
+      "adj. 被入侵的，被攻破的；〈英，非正式〉生气的，恼怒的（常作 hacked off）"
+    ]
+  },
+  "bunnings": {
+    "w": "bunnings",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. （Bunning）人名；（德、英）邦宁"
+    ]
+  },
+  "civilian": {
+    "w": "civilian",
+    "p": "səˈvɪliən",
+    "uk": "səˈvɪliən",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "In a military situation, a civilian is anyone who is not a member of the armed forces.",
+        "zh": "平民",
+        "ex": [
+          {
+            "en": "The safety of civilians caught up in the fighting must be guaranteed.",
+            "zh": "卷入战斗中的平民的安全必须得到保障。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "In a military situation, civilian is used to describe people or things that are not military. 平民的;",
+        "zh": "民用的",
+        "ex": [
+          {
+            "en": "...the country's civilian population.",
+            "zh": "…这个国家的平民人口。"
+          },
+          {
+            "en": "...civilian casualties.",
+            "zh": "…平民伤亡。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 平民，百姓（区别于军、警）",
+      "adj. 平民的，民用的"
+    ]
+  },
+  "chechnya": {
+    "w": "chechnya",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 车臣（地名）"
+    ]
+  },
+  "efficacy": {
+    "w": "efficacy",
+    "p": "ˈefɪkəsi; ˈefəkəsi",
+    "uk": "ˈefɪkəsi; ˈefəkəsi",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If you talk about the efficacy of something, you are talking about its effectiveness and its ability to do what it is supposed to.",
+        "zh": "功效",
+        "ex": [
+          {
+            "en": "Recent medical studies confirm the efficacy of a healthier lifestyle.",
+            "zh": "近来的医学研究证实了更健康的生活方式的功效。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 功效，效力"
+    ]
+  },
+  "tamiflu": {
+    "w": "tamiflu",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "an oral antiviral drug that attacks the influenza virus and prevents it spreading inside the body",
+        "zh": "达菲药",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 克流感；特敏福（预防及治疗流行性感冒药物）"
+    ]
+  },
+  "sickest": {
+    "w": "sickest",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "生病的",
+      "恶心的（sick 的最高级）"
+    ]
+  },
+  "woman": {
+    "w": "woman",
+    "p": "ˈwʊmən",
+    "uk": "ˈwʊmən",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A woman is an adult female human being.",
+        "zh": "成年女子",
+        "ex": [
+          {
+            "en": "...a young Lithuanian woman named Dayva.",
+            "zh": "…一个名叫戴瓦的年轻立陶宛女子。"
+          },
+          {
+            "en": "...men and women over 75 years old.",
+            "zh": "…75岁以上的男女。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "You can refer to women in general as woman.",
+        "zh": "女性",
+        "ex": [
+          {
+            "en": "...the oppression of woman.",
+            "zh": "…对女性的压迫。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 成年女子，妇女；（泛指）女性；带修饰语指来自……（或做……、喜欢……等）的女子；女工，女仆；妻子，女友，情人；（盛气凌人的称呼）女人",
+      "v. 使女性化；配备女性员工；使（某人）与女性交往"
+    ]
+  },
+  "politico": {
+    "w": "politico",
+    "p": "pəˈlɪtɪkoʊ",
+    "uk": "pəˈlɪtɪkəʊ",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "You can describe a politician as a politico, especially if you do not like them or approve of what they do.",
+        "zh": "政客",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. （非正式，常含贬义）政客，从政者"
+    ]
+  },
+  "innovative": {
+    "w": "innovative",
+    "p": "ˈɪnəveɪtɪv",
+    "uk": "ˈɪnəveɪtɪv; ˈɪnəvətɪv",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Something that is innovative is new and original. 创新的;",
+        "zh": "革新的",
+        "ex": [
+          {
+            "en": "...products which are cheaper, more innovative and more reliable than those of their competitors.",
+            "zh": "…比其竞争对手更便宜、更新颖、更可靠的产品。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "An innovative person introduces changes and new ideas. 富有创新精神的;",
+        "zh": "采用新观念的",
+        "ex": [
+          {
+            "en": "He was one of the most creative and innovative engineers of his generation.",
+            "zh": "他是同代人中最富有创造力和革新精神的工程师之一。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 革新的，新颖的；富有革新精神的"
+    ]
+  },
+  "curator": {
+    "w": "curator",
+    "p": "ˈkjʊreɪtər",
+    "uk": "kjʊəˈreɪtə(r)",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A curator is someone who is in charge of the objects or works of art in a museum or art gallery. (博物馆、美术馆的)",
+        "zh": "馆长",
+        "ex": [
+          {
+            "en": "Peter Forey is curator of fossil fishes at the Natural History Museum.",
+            "zh": "彼得·富里是自然历史博物馆鱼化石的负责人。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （博物馆）馆长，（动物园）园长"
+    ]
+  },
+  "artwork": {
+    "w": "artwork",
+    "p": "ˈɑːrtwɜːrk",
+    "uk": "ˈɑːtwɜːk",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Artwork is drawings and photographs that are prepared in order to be included in something such as a book or advertisement.",
+        "zh": "图片",
+        "ex": [
+          {
+            "en": "The artwork for the poster was done by my sister.",
+            "zh": "该海报的图片是我妹妹制作的。"
+          }
+        ]
+      },
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Artworks are paintings or sculptures of high quality.",
+        "zh": "艺术品",
+        "ex": [
+          {
+            "en": "The museum contains 6,000 contemporary and modern artworks.",
+            "zh": "该博物馆藏有6000件现当代艺术作品。"
+          },
+          {
+            "en": "...a magnificent collection of priceless artwork.",
+            "zh": "…一个无价艺术珍品的极佳收藏。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 艺术品，美术品，艺术作品；插图，图稿，图片；（印刷、电子工程）原图，底图"
+    ]
+  },
+  "amassed": {
+    "w": "amassed",
+    "p": "əˈmæst",
+    "uk": "əˈmæst",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you amass something such as money or information, you gradually get a lot of it.",
+        "zh": "聚集",
+        "ex": [
+          {
+            "en": "How had he amassed his fortune?",
+            "zh": "他是如何聚集起他的财富的？"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 积聚，积累（amass 的过去式和过去分词）",
+      "adj. 积聚的，累积的（amass 的过去分词作形容词）"
+    ]
+  },
+  "bowes": {
+    "w": "bowes",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. （Bowes）人名；（英、西）鲍斯"
+    ]
+  },
+  "galleri": {
+    "w": "galleri",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. （Galleri）人名；（瑞典、意）加莱里"
+    ]
+  },
+  "cancers": {
+    "w": "cancers",
+    "p": "",
+    "uk": "",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Cancer is a serious disease in which cells in a person's body increase rapidly in an uncontrolled way, producing abnormal growths.",
+        "zh": "癌症",
+        "ex": [
+          {
+            "en": "Her mother died of breast cancer.",
+            "zh": "她母亲死于乳腺癌。"
+          },
+          {
+            "en": "Jane was just 25 when she learned she had cancer.",
+            "zh": "珍妮得知自己患了癌症时才25岁。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 癌症（cancer 的复数）"
+    ]
+  },
+  "minors": {
+    "w": "minors",
+    "p": "ˈmaɪnər",
+    "uk": "",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "You use minor when you want to describe something that is less important, serious, or significant than other things in a group or situation.",
+        "zh": "次要的",
+        "ex": [
+          {
+            "en": "She is known in Italy for a number of minor roles in films.",
+            "zh": "她因担任电影中一些配角而闻名意大利。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A minor illness or operation is not likely to be dangerous to someone's life or health.",
+        "zh": "不严重的",
+        "ex": [
+          {
+            "en": "Sarah had been plagued continually by a series of minor illnesses since her mid teens.",
+            "zh": "自从十四五岁起萨拉就一直小病不断。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A minor is a person who is still legally a child. In most states in the United States, people are minors until they reach the age of eighteen.",
+        "zh": "未成年者",
+        "ex": [
+          {
+            "en": "The approach has virtually ended cigarette sales to minors.",
+            "zh": "这一作法实际上已经终止了向未成年人出售香烟。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A minor scale is one in which the third note is three semitones higher than the first.",
+        "zh": "小调的",
+        "ex": [
+          {
+            "en": "...the unfinished sonata movement in F minor.",
+            "zh": "…未完成的F小调奏鸣曲乐章。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 未成年人（minor 的复数）；小联盟（the minors，尤指棒球小职业球队联盟）"
+    ]
+  },
+  "hate": {
+    "w": "hate",
+    "p": "heɪt",
+    "uk": "heɪt",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you hate someone or something, you have an extremely strong feeling of dislike for them.",
+        "zh": "仇恨",
+        "ex": [
+          {
+            "en": "Most people hate him, but they don't dare to say so, because he still rules the country.",
+            "zh": "大部分人都恨他只是不敢说出来，因为他仍统治着国家。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Hate is also a noun.",
+        "zh": "仇恨",
+        "ex": [
+          {
+            "en": "I was 17 and filled with a lot of hate.",
+            "zh": "我那时17岁，满腔仇恨。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you say that you hate something such as a particular activity, you mean that you find it very unpleasant.",
+        "zh": "讨厌",
+        "ex": [
+          {
+            "en": "Ted hated parties, even gatherings of people he liked individually.",
+            "zh": "特德讨厌聚会，即便是聚会上的每一个人他都喜欢。"
+          },
+          {
+            "en": "He hates to be interrupted during training.",
+            "zh": "他讨厌训练中被打断。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "You can use hate in expressions such as \"I hate to trouble you\" or \"I hate to bother you\" when you are apologizing to someone for interrupting them or asking them to do something.",
+        "zh": "不想",
+        "ex": [
+          {
+            "en": "I hate to rush you but I have another appointment later on.",
+            "zh": "我真不想催你，但我稍后还有一个约会。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 厌恶，不喜欢；仇恨，憎恨；（表示不愿说某事，或客气地请求）不愿，不想",
+      "n. 憎恶，憎恨；所憎恶的人（或事物）",
+      "【名】 （Hate）（法）阿特（人名）"
+    ]
+  },
+  "viet": {
+    "w": "viet",
+    "p": "vjet",
+    "uk": "vjet",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 越南；越南人",
+      "adj. 越南的；越南人的"
+    ]
+  },
+  "thanh": {
+    "w": "thanh",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. （Thanh）人名；越南地名组成成分，如 Thanh Hoa（清化）；老挝、柬埔寨人名中译作“坦”"
+    ]
+  },
+  "nguy": {
+    "w": "nguy",
+    "miss": true
+  },
+  "hurting": {
+    "w": "hurting",
+    "p": "ˈhɜːrtɪŋ",
+    "uk": "ˈhɜːtɪŋ",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you hurt yourself or hurt a part of your body, you feel pain because you have injured yourself.",
+        "zh": "使受伤",
+        "ex": [
+          {
+            "en": "Yasin had seriously hurt himself while trying to escape from the police.",
+            "zh": "亚辛在企图从警方手中逃脱时把自己伤得很厉害。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If a part of your body hurts, you feel pain there.",
+        "zh": "感到疼痛",
+        "ex": [
+          {
+            "en": "His collar bone only hurt when he lifted his arm.",
+            "zh": "他的锁骨只是在举起手臂时才感觉疼痛。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you are hurt, you have been injured.",
+        "zh": "受了伤的",
+        "ex": [
+          {
+            "en": "His comrades asked him if he was hurt.",
+            "zh": "他的伙伴们问他是否受伤了。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you hurt someone, you cause them to feel pain.",
+        "zh": "弄痛",
+        "ex": [
+          {
+            "en": "I didn't mean to hurt her, only to keep her still.",
+            "zh": "我没想把她弄痛，只是想让她别动。"
+          },
+          {
+            "en": "That hurts!",
+            "zh": "好痛呀！"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. hurt 的现在分词：弄痛；使受伤；伤害（感情），使伤心；感到疼痛；感到痛苦；处境困难",
+      "adj. 受伤害的；受损的"
+    ]
+  },
+  "disparate": {
+    "w": "disparate",
+    "p": "ˈdɪspərət",
+    "uk": "ˈdɪspərət",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Disparate things are clearly different from each other in quality or type.",
+        "zh": "迥然不同的",
+        "ex": [
+          {
+            "en": "Scientists are trying to pull together disparate ideas in astronomy.",
+            "zh": "科学家正试图把天文学界各种迥然不同的观点汇集起来。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A disparate thing is made up of very different elements.",
+        "zh": "多元的",
+        "ex": [
+          {
+            "en": "...a very disparate nation, with enormous regional differences.",
+            "zh": "…一个有着巨大地区差异、多元化的国家。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj.  迥然不同的，无法比较的；多元的",
+      "n. 全异的东西，无法相比较的东西"
+    ]
+  },
+  "cobbled": {
+    "w": "cobbled",
+    "p": "ˈkɑːbld",
+    "uk": "ˈkɒbld",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A cobbled street has a surface made of cobblestones.",
+        "zh": "铺着鹅卵石的",
+        "ex": [
+          {
+            "en": "...a cobbled courtyard.",
+            "zh": "...一个铺着鹅卵石的庭院。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 铺有鹅卵石的",
+      "v. 铺鹅卵石，用圆石铺面（cobble 的过去式和过去分词）；草率地拼凑，粗制滥造（常作 cobbled together）；修，拙劣地修补"
+    ]
+  },
+  "syria": {
+    "w": "syria",
+    "p": "ˈsirɪr",
+    "uk": "ˈsɪriə",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 叙利亚共和国"
+    ]
+  },
+  "reconstruction": {
+    "w": "reconstruction",
+    "p": "ˌriːkənˈstrʌkʃn; ˌriːkənˈstrʌkʃən",
+    "uk": "ˌriːkənˈstrʌkʃn",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Reconstruction is the process of making a country normal again after a war, for example by making the economy stronger and by replacing buildings that have been damaged. (战后国家的)",
+        "zh": "重建",
+        "ex": [
+          {
+            "en": "...America's part in the postwar reconstruction of Germany.",
+            "zh": "…美国在战后德国重建中扮演的角色。"
+          },
+          {
+            "en": "...the Reconstruction period immediately following the Civil War.",
+            "zh": "…美国内战后紧随而来的重建期。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "The reconstruction of a building, structure, or road is the activity of building it again, because it has been damaged. 修复; 重修 (建筑、道路等)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Work began on the reconstruction of the road.",
+            "zh": "重修这条路的工作已经开始了。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The reconstruction of a crime or event is when people try to understand or show exactly what happened, often by acting it out. (犯罪过程的)",
+        "zh": "再现",
+        "ex": [
+          {
+            "en": "Mrs. Kerr was too upset to take part in a reconstruction of her ordeal.",
+            "zh": "克尔夫人过于悲痛以至不能参加对她受折磨场面的再现。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 重建，再建，修复；改造，重组，重构；复兴；再现，重演，复原；重建物，复原物；（美国历史）重建时期（Reconstruction）"
+    ]
+  },
+  "transitional": {
+    "w": "transitional",
+    "p": "trænˈzɪʃən(ə)l",
+    "uk": "trænˈzɪʃən(ə)l",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A transitional period is one in which things are changing from one state to another.",
+        "zh": "过渡的",
+        "ex": [
+          {
+            "en": "...a transitional period following more than a decade of civil war.",
+            "zh": "…十多年内战之后的一个过渡时期。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Transitional is used to describe something that happens or exists during a transitional period.",
+        "zh": "过渡时期的",
+        "ex": [
+          {
+            "en": "The main rebel groups have agreed to join in a meeting to set up a transitional government.",
+            "zh": "主要的叛乱团体已同意参加会议来建立一个过渡政府。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 暂时的，转型的，过渡的；（建筑）过渡式样的"
+    ]
+  },
+  "innovations": {
+    "w": "innovations",
+    "p": "ˌɪnəˈveʃən",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An innovation is a new thing or a new method of doing something. 新事物;",
+        "zh": "新方法",
+        "ex": [
+          {
+            "en": "They produced the first vegetarian beanburger – an innovation which was rapidly exported.",
+            "zh": "他们制造出第一个素式豆堡包–一种被迅速销往国外的新食品。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Innovation is the introduction of new ideas, methods, or things. 创新;",
+        "zh": "革新",
+        "ex": [
+          {
+            "en": "We must promote originality, inspire creativity and encourage innovation.",
+            "zh": "我们必须提倡独创性，激发创造力，鼓励创新。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 创新（innovation 的复数），革新，改革；新事物，新方法"
+    ]
+  },
+  "pandemic-era": {
+    "w": "pandemic-era",
+    "miss": true
+  },
+  "reconsidering": {
+    "w": "reconsidering",
+    "p": "ˌriːkənˈsɪdərɪŋ",
+    "uk": "ˌriːkənˈsɪdərɪŋ",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you reconsider a decision or opinion, you think about it and try to decide whether it should be changed.",
+        "zh": "重新考虑",
+        "ex": [
+          {
+            "en": "We want you to reconsider your decision to resign from the board.",
+            "zh": "我们希望你能重新考虑从董事会辞职的决定。"
+          },
+          {
+            "en": "If at the end of two years you still feel the same, we will reconsider.",
+            "zh": "如果两年后你仍然有同样的感觉，我们将重新考虑。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v．重新考虑：再次思考某事，以确定是否需要改变原先的决定或观点。"
+    ]
+  },
+  "illegally": {
+    "w": "illegally",
+    "p": "ɪˈliːɡəli",
+    "uk": "ɪˈliːɡəli",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adv. 非法地，违法地"
+    ]
+  },
+  "contractor": {
+    "w": "contractor",
+    "p": "ˈkɑːntræktər",
+    "uk": "kənˈtræktə(r); ˈkɒntræktə(r)",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A contractor is a person or company that does work for other people or organizations. 承包人;",
+        "zh": "承包商",
+        "ex": [
+          {
+            "en": "We told the building contractor that we wanted a garage big enough for two cars.",
+            "zh": "我们告诉建筑承包商，我们想要一个可以停放两辆汽车的车库。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 承包商，立约人"
+    ]
+  },
+  "bankrolled": {
+    "w": "bankrolled",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To bankroll a person, organization, or project means to provide the financial resources that they need.",
+        "zh": "为…提供资金",
+        "ex": [
+          {
+            "en": "The company has bankrolled a couple of local movies.",
+            "zh": "这家公司已经为几部地方电影提供了资金。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v．资助，提供资金：为某人或某事提供经济支持。"
+    ]
+  },
+  "democrat’s": {
+    "w": "democrat’s",
+    "miss": true
+  },
+  "industries": {
+    "w": "industries",
+    "p": "ˈɪndəstriz",
+    "uk": "ˈɪndəstriz",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Industry is the work and processes involved in collecting raw materials, and making them into products in factories.",
+        "zh": "工业",
+        "ex": [
+          {
+            "en": "Our industry suffers through insufficient investment in research.",
+            "zh": "我们的工业因研究投入不足而大吃苦头。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A particular industry consists of all the people and activities involved in making a particular product or providing a particular service.",
+        "zh": "行业",
+        "ex": [
+          {
+            "en": "...the motor vehicle and textile industries.",
+            "zh": "…机动车与纺织行业。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If you refer to a social or political activity as an industry, you are criticizing it because you think it involves a lot of people in unnecessary or useless work.",
+        "zh": "兴师动众",
+        "ex": [
+          {
+            "en": "...the industry of western capitalism.",
+            "zh": "…西方资本主义的大张旗鼓。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Industry is the fact of working very hard.",
+        "zh": "勤奋",
+        "ex": [
+          {
+            "en": "No one doubted his ability, his industry or his integrity.",
+            "zh": "没有人怀疑他的能力、勤奋和正直。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 行业，产业，工业（industry 的复数）；（用于公司、集团等专有名称）实业公司，工业公司"
+    ]
+  },
+  "corporation": {
+    "w": "corporation",
+    "p": "ˌkɔːrpəˈreɪʃn",
+    "uk": "ˌkɔːpəˈreɪʃn",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT/N-IN-NAMES",
+        "tip": "",
+        "en": "A corporation is a large business or company with special rights and powers. 大公司;",
+        "zh": "企业",
+        "ex": [
+          {
+            "en": "...multinational corporations.",
+            "zh": "…跨国公司。"
+          },
+          {
+            "en": "Many voters resented the power of big corporations.",
+            "zh": "许多投票人憎恨大公司的权力。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 社团，公司，法人（团体）；市政当局"
+    ]
+  },
+  "investigates": {
+    "w": "investigates",
+    "p": "ɪnˈvestɪɡeɪts",
+    "uk": "ɪnˈvestɪɡeɪts",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If someone, especially an official, investigates an event, situation, or claim, they try to find out what happened or what is the truth.",
+        "zh": "调查",
+        "ex": [
+          {
+            "en": "They're still investigating the accident.",
+            "zh": "他们还在调查这个事故。"
+          }
+        ]
+      },
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "调查",
+        "zh": "",
+        "ex": [
+          {
+            "en": "He ordered an investigation into the affair.",
+            "zh": "他下令对此事进行调查。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 调查（某人）；侦察（某事）；研究（investigate 的第三人称单数）；对……进行调查（investigate into）"
+    ]
+  },
+  "regulates": {
+    "w": "regulates",
+    "p": "ˈreɡjuleɪts",
+    "uk": "ˈreɡjuleɪts",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To regulate an activity or process means to control it, especially by means of rules. 控制 (尤指通过规则)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Under such a plan, the government would regulate competition among insurance companies so that everyone gets care at lower cost.",
+            "zh": "根据这样一个计划，政府会控制保险公司之间的竞争，这样每个人都能以较低价格获得保险。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. （regulate 的第三人称单数现在时形式）控制，管理，监管；调节，调整，调控"
+    ]
   }
 }
