@@ -248863,5 +248863,1697 @@
     "d": [
       "adv. 正确地；恰当地；公正地；合适地"
     ]
+  },
+  "kim": {
+    "w": "kim",
+    "p": "kɪm",
+    "uk": "kɪm",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 金姆（人名），英语人名，男女通用，常作 Kimberly、Kimberley、Kimball、Kimiko、Joakim 等的昵称；朝鲜语/韩语姓氏（汉字为“金”）的常见拉丁转写"
+    ]
+  },
+  "sometime": {
+    "w": "sometime",
+    "p": "ˈsʌmtaɪm",
+    "uk": "ˈsʌmtaɪm",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "You use sometime to refer to a time in the future or the past that is unknown or that has not yet been decided.",
+        "zh": "某个时候",
+        "ex": [
+          {
+            "en": "The sales figures won't be released until sometime next month.",
+            "zh": "销售数据要到下个月的某个时候才会公布。"
+          },
+          {
+            "en": "Why don't you come and see me sometime.",
+            "zh": "你何不在某个时间来看看我？"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adv. 在（将来或过去的）某个时候",
+      "adj. 曾经的，以前的；偶尔的"
+    ]
+  },
+  "jae": {
+    "w": "jae",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "abbr. 日本航空电子"
+    ]
+  },
+  "mar-a-lago": {
+    "w": "mar-a-lago",
+    "miss": true
+  },
+  "jong-un": {
+    "w": "jong-un",
+    "miss": true
+  },
+  "myung": {
+    "w": "myung",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n.明（人名）"
+    ]
+  },
+  "year’": {
+    "w": "year’",
+    "miss": true
+  },
+  "tim": {
+    "w": "tim",
+    "p": "tɪm",
+    "uk": "tɪm",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 蒂姆（男子名）"
+    ]
+  },
+  "challenging": {
+    "w": "challenging",
+    "p": "ˈtʃælɪndʒɪŋ",
+    "uk": "ˈtʃælɪndʒɪŋ; ˈtʃæləndʒɪŋ",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A challenging task or job requires great effort and determination.",
+        "zh": "有挑战性的",
+        "ex": [
+          {
+            "en": "Mike found a challenging job as a computer programmer.",
+            "zh": "迈克找到了一份富有挑战性的工作——当电脑程序师。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you do something in a challenging way, you seem to be inviting people to argue with you or compete against you in some way.",
+        "zh": "挑衅的",
+        "ex": [
+          {
+            "en": "Mona gave him a challenging look.",
+            "zh": "莫娜挑衅地看了他一眼。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 富于挑战性的，困难而有趣的；挑衅的，不赞同的",
+      "v. 挑战，向……下战书；质疑，拒绝接受；考验（challenge 的现在分词形式）"
+    ]
+  },
+  "fiscal": {
+    "w": "fiscal",
+    "p": "ˈfɪskl",
+    "uk": "ˈfɪskl",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Fiscal is used to describe something that relates to government money or public money, especially taxes.",
+        "zh": "财政的",
+        "ex": [
+          {
+            "en": "...in 1987, when the government tightened fiscal policy.",
+            "zh": "…1987年，当该政府紧缩财政政策时。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. （政府）财政的；财政年度的；金融的",
+      "n. （某些国家的）检察官，财政官员；领伯劳",
+      "【名】 （Fiscal）（法）菲斯卡尔（人名）"
+    ]
+  },
+  "ayres": {
+    "w": "ayres",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 艾尔丝（人名）"
+    ]
+  },
+  "esa": {
+    "w": "esa",
+    "p": "ˌiː es ˈeɪ",
+    "uk": "ˌiː es ˈeɪ",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ABBREVIATION for",
+        "tip": "",
+        "en": "Environmentally Sensitive Area: an area that contains a natural feature, such as the habitat of a rare species, and which is protected by government regulations",
+        "zh": "环境敏感地区",
+        "ex": []
+      }
+    ],
+    "d": [
+      "abbr. 欧洲航天局（European Space Agency）的缩写；环境敏感地区（Environmentally Sensitive Area）的缩写；教育储蓄账户（Education Savings Account）的缩写",
+      "n. 埃萨（芬兰男子名 Esa）"
+    ]
+  },
+  "environment’": {
+    "w": "environment’",
+    "miss": true
+  },
+  "mountains": {
+    "w": "mountains",
+    "p": "ˈmaʊntnz",
+    "uk": "ˈmaʊntənz",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A mountain is a very high area of land with steep sides.",
+        "zh": "山",
+        "ex": [
+          {
+            "en": "Mt. McKinley, in Alaska, is the highest mountain in North America.",
+            "zh": "位于阿拉斯加的麦金利山是北美最高的山。"
+          }
+        ]
+      },
+      {
+        "pos": "QUANT",
+        "tip": "数量词",
+        "en": "If you talk about a mountain of something, or mountains of something, you are emphasizing that there is a large amount of it.",
+        "zh": "大堆",
+        "ex": [
+          {
+            "en": "They are faced with a mountain of bureaucracy.",
+            "zh": "他们面临着一大堆的官僚制度。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you say that someone has a mountain to climb, you mean that it will be difficult for them to achieve what they want to achieve.",
+        "zh": "困难",
+        "ex": [
+          {
+            "en": "\"We had a mountain to climb after the second goal went in,\" said Crosby.",
+            "zh": "克罗斯比说:“第2个球进了后，我们面临着很大的困难。”"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 山脉，群山，山岳（mountain 的复数）；山区（the mountains）；（非正式）大量，一大堆（用于 mountains of）"
+    ]
+  },
+  "colorado": {
+    "w": "colorado",
+    "p": "ˌkɑːləˈrædoʊ; ˌkɑːləˈrɑːdoʊ",
+    "uk": "ˌkɒləˈrɑːdəʊ",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 科罗拉多州（美国西部落基山区一州）；科罗拉多河（源出落基山脉，流经美国西南部）；科罗拉多（人名）"
+    ]
+  },
+  "shrew": {
+    "w": "shrew",
+    "p": "ʃruː",
+    "uk": "ʃruː",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A shrew is a small brown animal like a mouse with a long pointed nose.",
+        "zh": "鼩鼱",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. （动物）鼩鼱；（旧时或文学）泼妇，悍妇"
+    ]
+  },
+  "tiny": {
+    "w": "tiny",
+    "p": "ˈtaɪni",
+    "uk": "ˈtaɪni",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Something or someone that is tiny is extremely small.",
+        "zh": "极小的",
+        "ex": [
+          {
+            "en": "The living room is tiny.",
+            "zh": "这间起居室极小。"
+          },
+          {
+            "en": "Though she was tiny, she had a very loud voice.",
+            "zh": "虽然她个头很小，嗓门却很大。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 极小的，微小的",
+      "n. 幼童",
+      "【名】 （Tiny）（葡、印）蒂尼（人名）"
+    ]
+  },
+  "pleistocene": {
+    "w": "pleistocene",
+    "p": "ˈplaɪstəˌsiːn",
+    "uk": "",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "of, denoting, or formed in the first epoch of the Quaternary period, which lasted for about 1 600 000 years. It was characterized by extensive glaciations of the N hemisphere and the evolutionary development of man",
+        "zh": "更新世的",
+        "ex": []
+      },
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "the Pleistocene epoch or rock series",
+        "zh": "更新世",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 更新世；更新世岩",
+      "adj. 更新世的"
+    ]
+  },
+  "curation": {
+    "w": "curation",
+    "p": "ˌkjuːˈreɪʃən",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. （博物馆、美术馆等）策展，藏品管理；（媒体、网络等）内容策展，内容筛选、整合与推荐；（信息科学）数据策管，数据管理"
+    ]
+  },
+  "programs": {
+    "w": "programs",
+    "p": "ˈproʊɡræmz",
+    "uk": "ˈprəʊɡræms",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When you program a machine or system, you set its controls so that it will work in a particular way. 设定 (机器、系统等的)",
+        "zh": "程序",
+        "ex": [
+          {
+            "en": "Parents can program the machine not to turn on at certain times.",
+            "zh": "父母可设定机器在某些时候不启动。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A program is a set of instructions that a computer follows in order to perform a particular task. (计算机)",
+        "zh": "程序",
+        "ex": [
+          {
+            "en": "The chances of an error occurring in a computer program increase with the size of the program.",
+            "zh": "计算机程序出错的几率随程序的增大而增高。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When you program a computer, you give it a set of instructions to make it able to perform a particular task. 给 (计算机)",
+        "zh": "编程",
+        "ex": [
+          {
+            "en": "He programmed his computer to compare the 1,431 possible combinations of pairs in this population.",
+            "zh": "他给他的计算机编了程来比较这些人中1431种可能的成对组合。"
+          },
+          {
+            "en": "...45 million people, about half of whom can program their own computers.",
+            "zh": "4500万人，其中约有一半会给他们自己的计算机编程。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "编程",
+        "zh": "",
+        "ex": [
+          {
+            "en": "...programming skills.",
+            "zh": "…编程技巧。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （program 的复数）计算机程序；计划，规划，项目；广播、电视或演出节目；课程，培养计划",
+      "v. （program 的第三人称单数）（给计算机）编写程序，设计程序；设置，预设（机器或系统的程序）"
+    ]
+  },
+  "reforms": {
+    "w": "reforms",
+    "p": "rɪˈfɔːrmz",
+    "uk": "",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Reform consists of changes and improvements to a law, social system, or institution. A reform is an instance of such a change or improvement. 改革;",
+        "zh": "改良",
+        "ex": [
+          {
+            "en": "The party embarked on a programme of economic reform.",
+            "zh": "这个政党开始了一个经济改革的计划。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone reforms something such as a law, social system, or institution, they change or improve it. 改革;",
+        "zh": "改良",
+        "ex": [
+          {
+            "en": "...his plans to reform the country's economy.",
+            "zh": "…他改革国家经济的计划。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "When someone reforms or when something reforms them, they stop doing things that society does not approve of, such as breaking the law or drinking too much alcohol. 改造;",
+        "zh": "改过自新",
+        "ex": [
+          {
+            "en": "When his court case was coming up, James promised to reform.",
+            "zh": "当他的案件即将被审理时，詹姆斯承诺要改过自新。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "改过自新的",
+        "zh": "",
+        "ex": [
+          {
+            "en": "...a reformed alcoholic.",
+            "zh": "…一个改过自新的酗酒者。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 改革，改良，变革（reform 的复数）",
+      "v. 改革，改良；改造，（使）改过自新（reform 的单数第三人称）"
+    ]
+  },
+  "massachusetts": {
+    "w": "massachusetts",
+    "p": "ˌmæsəˈtʃuːsɪts",
+    "uk": "ˌmæsəˈtʃuːsɪts",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "a member of a North American Indian people formerly living around Massachusetts Bay 马萨诸塞人;",
+        "zh": "原主要居住在马萨诸塞湾附近的北美印第安人",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 马萨诸塞州（美国）；马萨诸塞湾殖民地（17世纪英国在北美的殖民地，美国最初的13个殖民地之一）"
+    ]
+  },
+  "newly": {
+    "w": "newly",
+    "p": "ˈnuːli",
+    "uk": "ˈnjuːli",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "Newly is used before a past participle or an adjective to indicate that a particular action is very recent, or that a particular state of affairs has very recently begun to exist.",
+        "zh": "新近地",
+        "ex": [
+          {
+            "en": "She was young at the time, and newly married.",
+            "zh": "那时她还年轻，刚结婚。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adv. adv. （常修饰过去分词或形容词）最近，新近；重新，再次；以新的方式"
+    ]
+  },
+  "glemway": {
+    "w": "glemway",
+    "miss": true
+  },
+  "hormones": {
+    "w": "hormones",
+    "p": "",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A hormone is a chemical, usually occurring naturally in your body, that makes an organ of your body do something.",
+        "zh": "荷尔蒙",
+        "ex": [
+          {
+            "en": "...the male sex hormone testosterone.",
+            "zh": "…男性性激素睾酮。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （生理）激素，荷尔蒙；性激素；（医学）激素制剂，荷尔蒙制剂（hormone 的复数）"
+    ]
+  },
+  "weight-related": {
+    "w": "weight-related",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj．与体重相关的：与体重有关或与体重有因果关系的。"
+    ]
+  },
+  "thoroughly": {
+    "w": "thoroughly",
+    "p": "ˈθɜːrəli",
+    "uk": "ˈθʌrəli",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adv. 完全地，极度地；仔细地，认真地，彻底地"
+    ]
+  },
+  "marvel": {
+    "w": "marvel",
+    "p": "ˈmɑːrvl",
+    "uk": "ˈmɑːvl",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you marvel at something, you express your great surprise, wonder, or admiration.",
+        "zh": "大为赞叹",
+        "ex": [
+          {
+            "en": "Her fellow members marvelled at her seemingly infinite energy.",
+            "zh": "她的同事们对她那似乎无尽的精力大为赞叹。"
+          },
+          {
+            "en": "Sara and I read the story and marvelled.",
+            "zh": "我和萨拉读了这个故事后惊叹不已。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "You can describe something or someone as a marvel to indicate that you think that they are wonderful.",
+        "zh": "奇迹",
+        "ex": [
+          {
+            "en": "The whale, like the dolphin, has become a symbol of the marvels of creation.",
+            "zh": "鲸，和海豚一样，已经成为造物杰作的象征。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 令人惊异的人（或事），奇迹",
+      "v. 感到惊奇，大为赞叹",
+      "【名】 （Marvel）（美）马弗尔（人名）"
+    ]
+  },
+  "titular": {
+    "w": "titular",
+    "p": "ˈtɪtʃələr",
+    "uk": "ˈtɪtjələ(r)",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A titular job or position has a name that makes it seem important, although the person who has it is not really powerful.",
+        "zh": "名义上的",
+        "ex": [
+          {
+            "en": "He is titular head, and merely signs laws occasionally.",
+            "zh": "他是名义上的首长，仅是偶尔签署法律而已。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. （常作定语）名义上的，挂名的，有名无实的；（常作定语）有头衔的，有称号的，领衔的；（作品，常作定语）标题的，同名的，以标题命名的；（法律）与法定所有权有关的，有合法权属依据的",
+      "n. （较少用）有头衔或称号的人；只有名义职位而无实际权力或职责的人"
+    ]
+  },
+  "villain": {
+    "w": "villain",
+    "p": "ˈvɪlən",
+    "uk": "ˈvɪlən",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A villain is someone who deliberately harms other people or breaks the law in order to get what he or she wants.",
+        "zh": "恶棍",
+        "ex": [
+          {
+            "en": "I left the room, feeling like a villain and a murderer.",
+            "zh": "我离开了那个房间，感觉自己就像一个恶棍，一个杀人犯。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The villain in a novel, movie, or play is the main bad character. (小说、电影、戏剧中的)",
+        "zh": "反面主角",
+        "ex": [
+          {
+            "en": "He also played a villain opposite Sylvester Stallone in Demolition Man (1992).",
+            "zh": "他在1992年的影片《超级战警》中扮演了一个与西尔维斯特·史泰龙敌对的反面主角。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 反派角色，反面人物；罪犯；祸首，元凶；坏人，恶棍",
+      "【名】 （Villain）（法）维兰（人名）"
+    ]
+  },
+  "mishandles": {
+    "w": "mishandles",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you say that someone has mishandled something, you are critical of them because you think they have dealt with it badly.",
+        "zh": "对…处理不当",
+        "ex": [
+          {
+            "en": "She completely mishandled an important project purely through lack of attention.",
+            "zh": "她纯粹由于不用心，把一件重要项目完全搞砸了。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "处理不当",
+        "zh": "",
+        "ex": [
+          {
+            "en": "...the government's mishandling of the economy.",
+            "zh": "…政府对经济的不当管理。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v．处理不当，误操作：在处理、操作或管理方面出现错误或疏忽。"
+    ]
+  },
+  "monitor": {
+    "w": "monitor",
+    "p": "ˈmɑːnɪtər",
+    "uk": "ˈmɒnɪtə(r)",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you monitor something, you regularly check its development or progress, and sometimes comment on it.",
+        "zh": "监控",
+        "ex": [
+          {
+            "en": "Officials had not been allowed to monitor the voting.",
+            "zh": "官员们未曾获许监控选举。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone monitors radio broadcasts from other countries, they record them or listen carefully to them in order to obtain information.",
+        "zh": "监听",
+        "ex": [
+          {
+            "en": "Peter Murray is in Washington and has been monitoring reports out of Monrovia.",
+            "zh": "彼得·默里在华盛顿，一直监听来自蒙罗维亚的报道。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A monitor is a machine that is used to check or record things, for example processes or substances inside a person's body.",
+        "zh": "监控器",
+        "ex": [
+          {
+            "en": "The heart monitor shows low levels of consciousness.",
+            "zh": "心脏监控器显示低意识水平。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A monitor is a screen which is used to display certain kinds of information, for example on a computer, in airports, or in television studios.",
+        "zh": "显示屏",
+        "ex": [
+          {
+            "en": "He was watching a game of tennis on a television monitor.",
+            "zh": "他那时正在电视监控器上观看一场网球赛。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 显示器，监控器；监视仪，监护仪；监督员，监察员；（学校里的）班长，级长；（电台的）监听员；扬声器；巨蜥；浅水重炮舰",
+      "v. 监视；监听（外国广播或电话）；监控（无线电或电视传输信号）"
+    ]
+  },
+  "operate": {
+    "w": "operate",
+    "p": "ˈɑːpəreɪt",
+    "uk": "ˈɒpəreɪt",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you operate a business or organization, you work to keep it running. If a business or organization operates, it carries out its work. 经营;",
+        "zh": "运营",
+        "ex": [
+          {
+            "en": "Until his death in 1986 Greenwood owned and operated an enormous pear orchard.",
+            "zh": "直到1986年去世，格林伍德一直拥有并经营着一个规模巨大的梨园。"
+          },
+          {
+            "en": "...allowing commercial banks to operate in the country.",
+            "zh": "…允许商业银行在本国运营。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "经营",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Company finance is to provide funds for the everyday operation of the business.",
+            "zh": "公司财务将为公司业务的日常运转提供资金。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "The way that something operates is the way that it works or has a particular effect.",
+        "zh": "起作用",
+        "ex": [
+          {
+            "en": "Ceiling and wall lights can operate independently.",
+            "zh": "天花板和墙上的灯能够独立操控。"
+          },
+          {
+            "en": "How do accounting records operate?",
+            "zh": "结算记录是如何运作的？"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "运行",
+        "zh": "",
+        "ex": [
+          {
+            "en": "No money can be spent on the construction and operation of the tram.",
+            "zh": "没有钱可以用于有轨电车的建设和运行。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 操纵，操作（机器或设备）；（机器等）运转，运行 ；管理，经营（企业、部门等）；（组织或公司）运营；（使）运行，（使）工作；起作用，发生影响；（以某种方式）行事；开刀，动手术；（士兵或警察在某地区）行动，执行公务"
+    ]
+  },
+  "believes": {
+    "w": "believes",
+    "p": "bɪˈliːvz",
+    "uk": "bɪˈliːvz",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Belief is a feeling of certainty that something exists, is true, or is good.",
+        "zh": "信仰",
+        "ex": [
+          {
+            "en": "One billion people throughout the world are Muslims, united by belief in one god.",
+            "zh": "全世界有10亿人是穆斯林，因为对一位神灵的信仰而团结在一起。"
+          }
+        ]
+      },
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "Your religious or political beliefs are your views on religious or political matters. (宗教或政治的)",
+        "zh": "观念",
+        "ex": [
+          {
+            "en": "He refuses to compete on Sundays because of his religious beliefs.",
+            "zh": "由于他的宗教观念，他拒绝星期天进行比赛。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "If it is your belief that something is the case, it is your strong opinion that it is the case.",
+        "zh": "坚定的信念",
+        "ex": [
+          {
+            "en": "It is our belief that improvements in health care will lead to a stronger, more prosperous economy.",
+            "zh": "我们坚定的信念是卫生保健的改善会带来更加茁壮、繁荣的经济。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "You use beyond belief to emphasize that something is true to a very great degree or that it happened to a very great degree.",
+        "zh": "难以置信",
+        "ex": [
+          {
+            "en": "We are devastated, shocked beyond belief.",
+            "zh": "我们遭到了挫败，震惊得难以置信。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 认为；相信；信任；信仰（believe 的第三人称单数形式，其中“信任”“信仰”义用于 believe in）"
+    ]
+  },
+  "advancing": {
+    "w": "advancing",
+    "p": "ədˈvænsɪŋ",
+    "uk": "ədˈvɑːnsɪŋ",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "To advance means to move forward, often in order to attack someone. (常指为攻击而)",
+        "zh": "前进",
+        "ex": [
+          {
+            "en": "Reports from Chad suggest that rebel forces are advancing on the capital.",
+            "zh": "来自乍得的报导指出叛军正在向首都挺进。"
+          },
+          {
+            "en": "According to one report, the water is advancing at a rate of between 8 and 10 inches a day.",
+            "zh": "根据一份报告，大水在以每天8至10英寸的速度逼近。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "To advance means to make progress, especially in your knowledge of something. (尤指知识)",
+        "zh": "发展",
+        "ex": [
+          {
+            "en": "Medical technology has advanced considerably.",
+            "zh": "医学技术已大大发展了。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you advance someone a sum of money, you lend it to them, or pay it to them earlier than arranged. 提前借 (一笔钱给某人); 提前付 (一笔钱给某人)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "I advanced him some money, which he would repay on our way home.",
+            "zh": "我先借了些钱给他，他会在回家的路上还给我。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To advance an event, or the time or date of an event, means to bring it forward to an earlier time or date.",
+        "zh": "使提前",
+        "ex": [
+          {
+            "en": "Too much protein in the diet may advance the aging process.",
+            "zh": "饮食中过多的蛋白质会使衰老的过程提前。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 前进的，推进的；年长的（指年事渐高）",
+      "v. 前进，推进，进展；促进，推动；将……提前，超前；预付（advance 的现在分词/动名词）"
+    ]
+  },
+  "neel": {
+    "w": "neel",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. Neel：人名或姓氏，音译“尼尔”；也指法国物理学家 Louis Néel（法语原名 Néel，英文常拼作 Neel），中文译名“奈耳”。"
+    ]
+  },
+  "nanda": {
+    "w": "nanda",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. （Nanda）人名；（英、意、印、巴基、斯里）南达"
+    ]
+  },
+  "individual": {
+    "w": "individual",
+    "p": "ˌɪndɪˈvɪdʒuəl",
+    "uk": "ˌɪndɪˈvɪdʒuəl; ˌɪndəˈvɪdʒuəl",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Individual means relating to one person or thing, rather than to a large group.",
+        "zh": "单独的",
+        "ex": [
+          {
+            "en": "...waiting for the group to decide rather than making individual decisions.",
+            "zh": "…等待集体作决定而不是作单独的决定。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "单独地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "...individually crafted tiles.",
+            "zh": "…一块块单独制作的瓦片。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An individual is a person.",
+        "zh": "个人",
+        "ex": [
+          {
+            "en": "...anonymous individuals who are doing good things within our community.",
+            "zh": "…一些在我们社区里做好事不留名人士。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you describe someone or something as individual, you mean that you admire them because they are very unusual and do not try to imitate other people or things.",
+        "zh": "独特的",
+        "ex": [
+          {
+            "en": "It was really all part of her very individual personality.",
+            "zh": "那确实是她非常独特个性的全部。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 单独的，个别的；个人的；独特的，与众不同的",
+      "n. 个人，个体；与众不同的人，有个性的人；某种类型的人"
+    ]
+  },
+  "monthly": {
+    "w": "monthly",
+    "p": "ˈmʌnθli",
+    "uk": "ˈmʌnθli",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A monthly event or publication happens or appears every month. 每月的;",
+        "zh": "每月一次的",
+        "ex": [
+          {
+            "en": "Many people are now having trouble making their monthly house payments.",
+            "zh": "现在许多人都有支付按月房贷的困难。"
+          },
+          {
+            "en": "Kidscape runs monthly workshops for teachers.",
+            "zh": "基德思加坡为教师举行每月一次的研讨会。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "Monthly is also an adverb. 每月地;",
+        "zh": "每月一次地",
+        "ex": [
+          {
+            "en": "In some areas the property price can rise monthly.",
+            "zh": "有些地区，房价能每月都涨。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "You can refer to a publication that is published monthly as a monthly.",
+        "zh": "月刊",
+        "ex": [
+          {
+            "en": "...a satirical monthly.",
+            "zh": "…一份讽刺月刊。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Monthly quantities or rates relate to a period of one month.",
+        "zh": "每月的",
+        "ex": [
+          {
+            "en": "Consumers are charged a monthly fee above their basic cable costs.",
+            "zh": "消费者每月被收取高于基本有线费的一笔费用。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 每月的，每月一次的；按月支付的，按月计算的；（票、通行证等）有效期为一个月的",
+      "n. 月刊",
+      "adv. 每个月，每月一次"
+    ]
+  },
+  "insolvencies": {
+    "w": "insolvencies",
+    "p": "",
+    "uk": "",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Insolvency is the state of not having enough money to pay your debts. 无清偿能力;",
+        "zh": "破产",
+        "ex": [
+          {
+            "en": "...eight mortgage companies, seven of which are on the brink of insolvency.",
+            "zh": "…8家抵押贷款公司，其中7家濒临破产。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n．破产，无力偿还债务：指个人或企业无法按时支付到期债务的状态。"
+    ]
+  },
+  "fourth-highest": {
+    "w": "fourth-highest",
+    "miss": true
+  },
+  "undergone": {
+    "w": "undergone",
+    "p": "ˌʌndərˈɡɑːn",
+    "uk": "ˌʌndəˈɡɒn",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "v. 经历，经受，遭受（undergo 的过去分词，过去式为 underwent；常与 have/has/had 构成完成时，也可用于被动结构）"
+    ]
+  },
+  "kaliningrad": {
+    "w": "kaliningrad",
+    "p": "kəliːnɪnˈɡræd",
+    "uk": "kəliːnɪnˈɡræd",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 加里宁格勒（苏联的一个城市）"
+    ]
+  },
+  "sandwiched": {
+    "w": "sandwiched",
+    "p": "ˈsænwɪtʃt",
+    "uk": "",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If something is sandwiched between two other things, it is in a narrow space between them.",
+        "zh": "夹在中间的",
+        "ex": [
+          {
+            "en": "It was a small shop sandwiched between a coffee shop on one side and a bakery on the other.",
+            "zh": "这家小店被一个咖啡店和一个面包房夹在中间。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 被夹在……中间（sandwich 的过去式及过去分词）",
+      "adj. 夹于中间的，位于两者之间的"
+    ]
+  },
+  "refusals": {
+    "w": "refusals",
+    "p": "",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Someone's refusal to do something is the fact of them showing or saying that they will not do it, allow it, or accept it.",
+        "zh": "拒绝",
+        "ex": [
+          {
+            "en": "Her country suffered through her refusal to accept change.",
+            "zh": "她的国家因为她拒绝接受变革而受了害。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If someone has first refusal on something that is being sold or offered, they have the right to decide whether or not to buy it or take it before it is offered to anyone else.",
+        "zh": "优先购买权",
+        "ex": [
+          {
+            "en": "A tenant may have a right of first refusal if a property is offered for sale.",
+            "zh": "如果房产要出售，房客可以有优先购买权。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n．拒绝，拒绝接受（refusal的复数形式）"
+    ]
+  },
+  "undo": {
+    "w": "undo",
+    "p": "ʌnˈduː",
+    "uk": "ʌnˈduː",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you undo something that is closed, tied, or held together, or if you undo the thing holding it, you loosen or remove the thing holding it. 打开; 解开;",
+        "zh": "松开",
+        "ex": [
+          {
+            "en": "I managed secretly to undo a corner of the parcel.",
+            "zh": "我设法偷偷地打开包裹的一角。"
+          },
+          {
+            "en": "I undid the bottom two buttons of my yellow and grey shirt.",
+            "zh": "我解开了我黄灰色相间衬衫最下面的两个钮扣。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To undo something that has been done means to reverse its effect.",
+        "zh": "使无效",
+        "ex": [
+          {
+            "en": "A heavy-handed approach from the police could undo that good impression.",
+            "zh": "警察的专制手段能使那个好印象化为乌有。"
+          },
+          {
+            "en": "She knew it would be difficult to undo the damage that had been done.",
+            "zh": "她知道难以挽回已造成的损失。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 解开，松开；消除……影响或结果，使恢复原状；撤销（先前的计算机指令）；破坏，毁掉",
+      "n. （计算机）撤消还原"
+    ]
+  },
+  "colleges": {
+    "w": "colleges",
+    "p": "ˈkɑːlɪdʒz",
+    "uk": "",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR/N-IN-NAMES",
+        "tip": "",
+        "en": "A college is an institution where students study after they have left secondary school. 大学;",
+        "zh": "学院",
+        "ex": [
+          {
+            "en": "Their daughter Joanna is taking business courses at a local college.",
+            "zh": "他们的女儿乔安娜正在当地一所大学修习商务课程。"
+          },
+          {
+            "en": "Stephanie took up making jewellery after leaving art college this summer.",
+            "zh": "斯特凡妮今年夏天从艺术学院毕业以后开始从事珠宝的制作工作。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT/N-IN-NAMES",
+        "tip": "",
+        "en": "At some universities in the United States, colleges are divisions which offer degrees in particular subjects. (美国某些大学中的)",
+        "zh": "学院",
+        "ex": [
+          {
+            "en": "...a professor at the University of Florida College of Law.",
+            "zh": "…一位佛罗里达大学法学院的教授。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A college is one of the institutions which some British universities are divided into. (英国某些大学中的)",
+        "zh": "学院",
+        "ex": [
+          {
+            "en": "He was educated at Balliol College, Oxford.",
+            "zh": "他毕业于牛津大学贝列尔学院。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 学院；大学；专科学院（college 的复数形式）；colleges and universities：高等学校"
+    ]
+  },
+  "universities": {
+    "w": "universities",
+    "p": "ˌjʊnəˈvɜːrsəti",
+    "uk": "",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR/N-IN-NAMES",
+        "tip": "",
+        "en": "A university is an institution where students study for degrees and where academic research is done.",
+        "zh": "大学",
+        "ex": [
+          {
+            "en": "Offenbacker earned an education degree at the University of Washington and taught elementary school.",
+            "zh": "奥芬巴克在华盛顿大学获得了教育学位，教了小学。"
+          },
+          {
+            "en": "She goes to Duke University.",
+            "zh": "她上杜克大学。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 大学（university 的复数）"
+    ]
+  },
+  "dan": {
+    "w": "dan",
+    "p": "dæn",
+    "uk": "dæn",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "a small buoy used as a marker at sea 小浮标 (Also called dan buoy)",
+        "zh": "",
+        "ex": []
+      },
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "any one of the 10 black-belt grades of proficiency 段;",
+        "zh": "竞技项目的等级",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 段（围棋、柔道、空手道等运动员的技艺等级）；浮标"
+    ]
+  },
+  "sterile": {
+    "w": "sterile",
+    "p": "ˈsterəl",
+    "uk": "ˈsteraɪl",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Something that is sterile is completely clean and free from germs.",
+        "zh": "无菌的",
+        "ex": [
+          {
+            "en": "He always made sure that any cuts were protected by sterile dressings.",
+            "zh": "他总是确保所有伤口都用无菌的敷料包好。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "无菌",
+        "zh": "",
+        "ex": [
+          {
+            "en": "...the antiseptic sterility of the hospital.",
+            "zh": "…医院的无菌消毒。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A person or animal that is sterile is unable to have or produce babies.",
+        "zh": "不育的",
+        "ex": [
+          {
+            "en": "George was sterile.",
+            "zh": "乔治不能生育。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "不育",
+        "zh": "",
+        "ex": [
+          {
+            "en": "This disease causes sterility in both males and females.",
+            "zh": "这种疾病会导致男女不育。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 无生殖能力的，不育的；无菌的，消过毒的；（争论或讨论）毫无新意的，无结果的；（建筑、房间等）呆板的，乏味的；（土地）贫瘠的，不长作物的"
+    ]
+  },
+  "bureaucratic": {
+    "w": "bureaucratic",
+    "p": "ˌbjʊrəˈkrætɪk",
+    "uk": "ˌbjʊərəˈkrætɪk",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Bureaucratic means involving complicated rules and procedures which can cause long delays.",
+        "zh": "官僚主义的",
+        "ex": [
+          {
+            "en": "Bureaucratic delays are inevitable.",
+            "zh": "官僚主义所致的延误是不可避免的。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 官僚的，官僚政治的"
+    ]
+  },
+  "dodge": {
+    "w": "dodge",
+    "p": "dɑːdʒ",
+    "uk": "dɒdʒ",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you dodge, you move suddenly, often to avoid being hit, caught, or seen.",
+        "zh": "躲闪",
+        "ex": [
+          {
+            "en": "I dodged back into the alley and waited a minute.",
+            "zh": "我往后一闪，躲进胡同里等了一会儿。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you dodge something, you avoid it by quickly moving aside or out of reach so that it cannot hit or reach you.",
+        "zh": "闪开",
+        "ex": [
+          {
+            "en": "He desperately dodged a speeding car trying to run him down.",
+            "zh": "他拼命地闪身躲开一辆高速撞向自己的汽车。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you dodge something, you deliberately avoid thinking about it or dealing with it, often by being deceitful.",
+        "zh": "逃避",
+        "ex": [
+          {
+            "en": "He boasts of dodging military service by feigning illness.",
+            "zh": "他吹嘘说自己装病逃过了兵役。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Dodge is also a noun.",
+        "zh": "逃避",
+        "ex": [
+          {
+            "en": "This was not just a tax dodge.",
+            "zh": "这不仅仅是逃税的问题。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 闪开，躲开；巧妙躲避，施计回避；按变换序列鸣钟；（冲洗或放大时）局部遮光",
+      "n. 逃避的诡计，骗人的伎俩；躲闪",
+      "【名】 （Dodge）（美）道奇（人名）"
+    ]
+  },
+  "oscillation": {
+    "w": "oscillation",
+    "p": "ˌɑːsɪˈleɪʃn",
+    "uk": "ˌɒsɪˈleɪʃn",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 振荡；振动；摆动；（物理/工程）物理量围绕平衡位置或平均值作周期性变化；（可数）一次完整的周期振动（即一个周期）；（引申）在状态、意见等之间摇摆不定；波动"
+    ]
+  },
+  "branding": {
+    "w": "branding",
+    "p": "ˈbrændɪŋ",
+    "uk": "ˈbrændɪŋ",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "The branding of a product is the presentation of it to the public in a way that makes it easy for people to recognize or identify.",
+        "zh": "品牌",
+        "ex": [
+          {
+            "en": "Local companies find the sites and build the theme parks, while we will look after the branding.",
+            "zh": "本地公司选择场地及兴建主题公园，我们则负责品牌维护。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 品牌化（品牌术），品牌推广，品牌建设（亦可指包装、宣传上的品牌标识与品牌形象）；烙印，给牲畜打烙印（用热烙铁在牲畜皮肤上留标记）；（Branding）人名；（德）布兰丁",
+      "v. 给……打烙印；在……上加商标；将……称为（或标为）；使显得独一无二（brand 的现在分词）"
+    ]
+  },
+  "jargon": {
+    "w": "jargon",
+    "p": "ˈdʒɑːrɡən",
+    "uk": "ˈdʒɑːɡən",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "You use jargon to refer to words and expressions that are used in special or technical ways by particular groups of people, often making the language difficult to understand.",
+        "zh": "行话",
+        "ex": [
+          {
+            "en": "The manual is full of the jargon and slang of self-improvement courses.",
+            "zh": "该手册中满是自我完善课程的行话和俚语。"
+          }
+        ]
+      },
+      {
+        "pos": "V",
+        "tip": "动词",
+        "en": "to use or speak in jargon 说行话;",
+        "zh": "使用术语",
+        "ex": []
+      },
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "a golden yellow, smoky, or colourless variety of zircon 黄锆英石 (Also jargoon)",
+        "zh": "",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 行话，黑话；烟色红皓石，黄皓石"
+    ]
+  },
+  "tendency": {
+    "w": "tendency",
+    "p": "ˈtendənsi",
+    "uk": "ˈtendənsi",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A tendency is a worrying or unpleasant habit or action that keeps occurring.",
+        "zh": "倾向",
+        "ex": [
+          {
+            "en": "...the government's tendency to secrecy in recent years.",
+            "zh": "…近年来政府的保密倾向。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A tendency is a part of your character that makes you often behave in an unpleasant or worrying way. (性格方面不好的)",
+        "zh": "倾向",
+        "ex": [
+          {
+            "en": "He is spoiled, arrogant and has a tendency toward snobbery.",
+            "zh": "他被宠坏了，很傲慢，而且有势利倾向。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 经常性行为，偏好；趋势，趋向；（性格中不良的）倾向；（政党内的）极端派别"
+    ]
+  },
+  "virtue": {
+    "w": "virtue",
+    "p": "ˈvɜːrtʃuː",
+    "uk": "ˈvɜːtʃuː",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Virtue is thinking and doing what is right and avoiding what is wrong.",
+        "zh": "正直的品性",
+        "ex": [
+          {
+            "en": "Virtue is not confined to the Christian world.",
+            "zh": "正直的品性并不限于基督教世界。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A virtue is a good quality or way of behaving.",
+        "zh": "美德",
+        "ex": [
+          {
+            "en": "His virtue is patience.",
+            "zh": "他的美德就是耐心。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The virtue of something is an advantage or benefit that it has, especially in comparison with something else. 优势;",
+        "zh": "益处",
+        "ex": [
+          {
+            "en": "There was no virtue in returning to Calvi the way I had come.",
+            "zh": "按我来的路线返回卡尔维并不可取。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "You use by virtue of to explain why something happens or is true.",
+        "zh": "因为",
+        "ex": [
+          {
+            "en": "The article stuck in my mind by virtue of one detail.",
+            "zh": "该文章因一细节而印入我脑海。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 高尚的道德，德行；美德，优秀品质；优点，长处；（尤指妇女的）贞操；功效；（传统基督教天使学）道德天使（天国九级制度的第七级）（virtues）",
+      "【名】 （Virtue）弗丘（人名）"
+    ]
+  },
+  "definitively": {
+    "w": "definitively",
+    "p": "dɪˈfɪnətɪvli",
+    "uk": "dɪˈfɪnətɪvli",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adv. 决定性地，确定地；最终地，最后地"
+    ]
+  },
+  "exomoons": {
+    "w": "exomoons",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n．系外卫星：指绕行在系外行星（即太阳系以外的行星）周围的天然卫星。"
+    ]
   }
 }
