@@ -250555,5 +250555,1561 @@
     "d": [
       "n．系外卫星：指绕行在系外行星（即太阳系以外的行星）周围的天然卫星。"
     ]
+  },
+  "musicians": {
+    "w": "musicians",
+    "p": "mjuˈzɪʃənz",
+    "uk": "mju:ˈzɪʃənz",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A musician is a person who plays a musical instrument as their job or hobby. 音乐家;",
+        "zh": "音乐演奏者",
+        "ex": [
+          {
+            "en": "He was a brilliant musician.",
+            "zh": "他曾是一位出色的音乐家。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 音乐家，乐师，作曲家，指挥家（musician 的复数）"
+    ]
+  },
+  "restriction": {
+    "w": "restriction",
+    "p": "rɪˈstrɪkʃn; rɪˈstrɪkʃən",
+    "uk": "rɪˈstrɪkʃn",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A restriction is an official rule that limits what you can do or that limits the amount or size of something.",
+        "zh": "限制条例",
+        "ex": [
+          {
+            "en": "...the lifting of restrictions on political parties and the news media.",
+            "zh": "…政党和新闻媒体限制条例的取消。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "You can refer to anything that limits what you can do as a restriction.",
+        "zh": "限制",
+        "ex": [
+          {
+            "en": "His parents are trying to make up to him for the restrictions of urban living.",
+            "zh": "他的父母正试图为城市生活的诸多限制而补偿他。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 限制规定，限制法规；（受）限制（状态），（受）约束（状态）；制约因素"
+    ]
+  },
+  "venue": {
+    "w": "venue",
+    "p": "ˈvenjuː",
+    "uk": "ˈvenjuː",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The venue for an event or activity is the place where it will happen.",
+        "zh": "举办场所",
+        "ex": [
+          {
+            "en": "The International Convention Centre is the venue for a three-day arts festival.",
+            "zh": "国际会议中心是为期3天的艺术节的举办场所。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （事件的）发生地点，（活动的）场所；审判地（指郡或区）"
+    ]
+  },
+  "club-goers": {
+    "w": "club-goers",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 去夜店寻欢作乐的人（clubgoer 的复数）"
+    ]
+  },
+  "boogie": {
+    "w": "boogie",
+    "p": "ˈbʊɡi",
+    "uk": "ˈbuːɡi",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "When you boogie, you dance to fast pop music. (合着摇滚乐)",
+        "zh": "跳舞",
+        "ex": [
+          {
+            "en": "At night, a good place to boogie through till sunrise is the Pink Panther Bar.",
+            "zh": "到了晚上，一个快舞到天明的好去处是粉红豹酒吧。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 布吉乐（一种布鲁斯/爵士乐风格，boogie-woogie 的简称）；布吉舞；布吉舞会",
+      "v. 随着快节奏的流行音乐跳舞；快速离开"
+    ]
+  },
+  "pines": {
+    "w": "pines",
+    "p": "paɪnz",
+    "uk": "paɪnz",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "A pine tree or a pine is a tall tree that has very thin, sharp leaves called needles and a fresh smell. Pine trees have leaves all year round.",
+        "zh": "松树",
+        "ex": [
+          {
+            "en": "...high mountains covered in pine trees.",
+            "zh": "…长满松树的高山。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Pine is the wood of this tree.",
+        "zh": "松木",
+        "ex": [
+          {
+            "en": "...a big pine table.",
+            "zh": "…一张大松木桌子。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you pine for someone who has died or gone away, you want them to be with you very much and feel sad because they are not there.",
+        "zh": "苦苦思念",
+        "ex": [
+          {
+            "en": "She'd be sitting at home pining for her lost husband.",
+            "zh": "她会一直坐在家里苦苦思念着她死去的丈夫。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you pine for something, you want it very much, especially when it is unlikely that you will be able to have it. 渴望 (尤指不可能得到的东西)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "I pine for the countryside.",
+            "zh": "我渴望乡下的生活。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 松树（pine 的复数）",
+      "v. （pine 的第三人称单数形式）衰弱，憔悴；渴望，苦苦思念（常与 for 连用）"
+    ]
+  },
+  "tasmanian": {
+    "w": "tasmanian",
+    "p": "tæzˈmenɪənjən",
+    "uk": "tæzˈmeɪniən",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj. 塔斯马尼亚的；塔斯马尼亚语的",
+      "n. 塔斯马尼亚人"
+    ]
+  },
+  "civil-military": {
+    "w": "civil-military",
+    "miss": true
+  },
+  "rhetoric": {
+    "w": "rhetoric",
+    "p": "ˈretərɪk",
+    "uk": "ˈretərɪk",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If you refer to speech or writing as rhetoric, you disapprove of it because it is intended to convince and impress people but may not be sincere or honest.",
+        "zh": "虚华词藻",
+        "ex": [
+          {
+            "en": "The change is largely cosmetic, a matter of acceptable political rhetoric rather than social reality.",
+            "zh": "这一变化主要是表面文章，不过是受欢迎的政治性虚华词藻而非社会现实。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Rhetoric is the skill or art of using language effectively.",
+        "zh": "修辞艺术",
+        "ex": [
+          {
+            "en": "...the noble institutions of political life, such as political rhetoric, public office, and public service.",
+            "zh": "…政治生活中令人尊崇的机制，诸如政治修辞艺术、政府机构以及公益服务。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 花言巧语，浮夸之词；修辞，修辞学"
+    ]
+  },
+  "partisan": {
+    "w": "partisan",
+    "p": "ˈpɑːrtəzn",
+    "uk": "ˈpɑːtɪzæn; ˌpɑːtɪˈzæn",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Someone who is partisan strongly supports a particular person or cause, often without thinking carefully about the matter.",
+        "zh": "盲目拥护的",
+        "ex": [
+          {
+            "en": "He is clearly too partisan to be a referee.",
+            "zh": "他显然过于偏袒，不适合担任裁判。"
+          }
+        ]
+      },
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "an adherent or devotee of a cause, party, etc",
+        "zh": "事业或党派的追随者",
+        "ex": []
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Partisans are ordinary people, rather than soldiers, who join together to fight enemy soldiers who are occupying their country.",
+        "zh": "游击队员",
+        "ex": [
+          {
+            "en": "He was rescued by some Italian partisans.",
+            "zh": "他被一些意大利游击队员救了。"
+          }
+        ]
+      },
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "a spear or pike with two opposing axe blades or spikes",
+        "zh": "戟",
+        "ex": []
+      }
+    ],
+    "d": [
+      "adj. （对个别人、团体或思想）偏袒的，盲目拥护的；游击战的",
+      "n. （领袖、团体或事业的）坚定的支持者，信徒；游击队员"
+    ]
+  },
+  "relations": {
+    "w": "relations",
+    "p": "rɪˈleɪʃnz",
+    "uk": "rɪˈleɪʃnz",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Relations between people, groups, or countries are contacts between them and the way in which they behave toward each other.",
+        "zh": "关系",
+        "ex": [
+          {
+            "en": "Greece has established full diplomatic relations with Israel.",
+            "zh": "希腊已经和以色列建立了全面的外交关系。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If you talk about the relation of one thing to another, you are talking about the ways in which they are connected.",
+        "zh": "关系",
+        "ex": [
+          {
+            "en": "It is a question of the relation of ethics to economics.",
+            "zh": "这是个道德和经济之间关系的问题。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Your relations are the members of your family.",
+        "zh": "亲属",
+        "ex": [
+          {
+            "en": "...visits to friends and relations.",
+            "zh": "…对亲友的拜访。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "You can talk about something in relation to something else when you want to compare the size, condition, or position of the two things.",
+        "zh": "与…相比",
+        "ex": [
+          {
+            "en": "The money he'd been ordered to pay was minimal in relation to his salary.",
+            "zh": "他被要求支付的钱与他的薪水相比是少的。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 关系；交往；事务"
+    ]
+  },
+  "chief’s": {
+    "w": "chief’s",
+    "miss": true
+  },
+  "emergence": {
+    "w": "emergence",
+    "p": "ɪˈmɜːrdʒəns",
+    "uk": "ɪˈmɜːdʒəns",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "The emergence of something is the process or event of its coming into existence.",
+        "zh": "兴起",
+        "ex": [
+          {
+            "en": "...the emergence of new democracies in Latin America.",
+            "zh": "…拉丁美洲新民主国家的兴起。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 出现，显现；崭露头角；摆脱困境"
+    ]
+  },
+  "rough": {
+    "w": "rough",
+    "p": "rʌf",
+    "uk": "rʌf",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If a surface is rough, it is uneven and not smooth.",
+        "zh": "粗糙的",
+        "ex": [
+          {
+            "en": "His hands were rough and callused, from years of karate practice.",
+            "zh": "他的双手由于多年的空手道练习，粗糙而布满老茧。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "粗糙",
+        "zh": "",
+        "ex": [
+          {
+            "en": "She rested her cheek against the roughness of his jacket.",
+            "zh": "她把脸靠在了他粗糙的夹克上。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "You say that people or their actions are rough when they use too much force and not enough care or gentleness. 粗暴的;",
+        "zh": "粗野的",
+        "ex": [
+          {
+            "en": "American football's a rough game at the best of times.",
+            "zh": "在最好的情况下足球也是一项粗野的运动。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "粗暴地;",
+        "zh": "粗野地",
+        "ex": [
+          {
+            "en": "They roughly pushed her forward.",
+            "zh": "他们粗暴地向前推她。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. （表面）粗糙的，不平的；（网球或软式墙网球拍）粗面的；粗暴的，猛烈的；（地方）多暴力的，犯罪盛行的；汹涌的，风浪很大的；粗制的，不完善的；粗俗的，不讲究的；粗略的，大致的； 艰难的，不愉快的； 身体不适的；（声音）粗哑的，不悦耳的；（酒）涩味的；未经加工的；（文具）用以打草稿的",
+      "n. （高尔夫球场的）深草区（the rough）；草稿，草图； 粗野的人，暴徒；未加工的宝石；高低不平的地面；粗糙的部分；艰苦，不愉快",
+      "v. 粗制，对……粗加工；草拟，画……的轮廓；使不平，把……弄毛糙； 因陋就简地生活；粗暴地对待；（在美式橄榄球、冰球等比赛中对对手）动粗",
+      "adv.  粗糙地，粗暴地； 风餐露宿"
+    ]
+  },
+  "year-old": {
+    "w": "year-old",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj. 一岁的；用于数词后构成复合形容词时表示……岁",
+      "n. ……岁的人（尤指孩子）"
+    ]
+  },
+  "murder": {
+    "w": "murder",
+    "p": "ˈmɜːrdər",
+    "uk": "ˈmɜːdə(r)",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Murder is the deliberate and illegal killing of a person.",
+        "zh": "谋杀",
+        "ex": [
+          {
+            "en": "The three accused, aged between 19 and 20, are charged with attempted murder.",
+            "zh": "3名年龄在19到20岁之间的被告被指控蓄意谋杀。"
+          },
+          {
+            "en": "She refused to testify, unless the murder charge against her was dropped.",
+            "zh": "她拒绝作证，除非取消她的谋杀指控。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To murder someone means to commit the crime of killing them deliberately.",
+        "zh": "谋杀",
+        "ex": [
+          {
+            "en": "...a thriller about two men who murder a third to see if they can get away with it.",
+            "zh": "…一部惊悚电影，关于两人谋杀了第3个人并看他们是否能逃脱惩罚。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you say that someone gets away with murder, you are complaining that they can do whatever they like without anyone trying to control them or punish them.",
+        "zh": "无法无天为所欲为",
+        "ex": [
+          {
+            "en": "His charm and the fact that he is so likeable often allows him to get away with murder.",
+            "zh": "他的魅力和受宠程度常让他无法无天为所欲为。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 谋杀，凶杀；困难的事，讨厌的事；一群乌鸦",
+      "v. 谋杀，凶杀；糟蹋，毁坏；彻底击败；对……大发雷霆；贪婪地吃（或喝）"
+    ]
+  },
+  "thompson": {
+    "w": "thompson",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 汤普森（姓）"
+    ]
+  },
+  "brian": {
+    "w": "brian",
+    "p": "ˈbraɪən",
+    "uk": "ˈbraɪən",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 布莱恩（男子名）"
+    ]
+  },
+  "shooting": {
+    "w": "shooting",
+    "p": "ˈʃuːtɪŋ",
+    "uk": "ˈʃuːtɪŋ",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A shooting is an occasion when someone is killed or injured by being shot with a gun.",
+        "zh": "枪击",
+        "ex": [
+          {
+            "en": "Two more bodies were found nearby after the shooting.",
+            "zh": "附近又有两具尸体在枪击后被找到。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Shooting is hunting animals with a gun as a leisure activity.",
+        "zh": "狩猎",
+        "ex": [
+          {
+            "en": "Grouse shooting begins in August.",
+            "zh": "松鸡狩猎8月份开始。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "The shooting of a movie is the act of filming it.",
+        "zh": "拍摄",
+        "ex": [
+          {
+            "en": "Ingrid was busy learning her lines for the next day's shooting.",
+            "zh": "英格里德正忙着背第二天拍摄的台词。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "In sports such as basketball and football, a player's shooting is their ability to score points or goals.",
+        "zh": "得分",
+        "ex": [
+          {
+            "en": "When asked whether the injury affected his shooting, Iverson said: \"Not at all.\"",
+            "zh": "当被问及受伤是否会影响到他得分时，艾弗森说: “根本不会。”"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 枪击，枪杀（事件）；射击（运动），打猎；拍摄；狩猎权；狩猎场；得分",
+      "adj. 射击的；枪击事件的；拍摄的；抽痛的，剧痛的；快速移动（或生长）的",
+      "v. 射击；拍摄；射门，投篮（shoot 的现在分词）"
+    ]
+  },
+  "unitedhealthcare": {
+    "w": "unitedhealthcare",
+    "miss": true
+  },
+  "predictions": {
+    "w": "predictions",
+    "p": "prɪˈdɪkʃən",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "If you make a prediction about something, you say what you think will happen.",
+        "zh": "预言",
+        "ex": [
+          {
+            "en": "He was unwilling to make a prediction for the coming year.",
+            "zh": "他不愿对来年作出预言。"
+          },
+          {
+            "en": "Weather prediction has never been a perfect science.",
+            "zh": "天气预报从来都不是一门准确无误的科学。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 预测，预言，预报（prediction 的复数形式）"
+    ]
+  },
+  "agendas": {
+    "w": "agendas",
+    "p": "əˈdʒendəz",
+    "uk": "",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "You can refer to the political issues that are important at a particular time as an agenda. (政治)",
+        "zh": "议题",
+        "ex": [
+          {
+            "en": "Does television set the agenda on foreign policy?",
+            "zh": "电视安排了有关外交政策的议题了吗？"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An agenda is a list of the items that have to be discussed at a meeting.",
+        "zh": "议事日程",
+        "ex": [
+          {
+            "en": "This is sure to be an item on the agenda next week.",
+            "zh": "这必将成为下周议事日程上的一项议题。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 会议议程，议事日程（agenda 的复数）；某一时期的重要政治议题，政策议程；行为背后的意图，动机"
+    ]
+  },
+  "clicks": {
+    "w": "clicks",
+    "p": "klɪks",
+    "uk": "klɪks",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If something clicks or if you click it, it makes a short, sharp sound. 使发咔嚓声;",
+        "zh": "发出咔嚓声",
+        "ex": [
+          {
+            "en": "The applause rose to a crescendo and cameras clicked.",
+            "zh": "掌声越来越来响，照相机咔嚓咔嚓地响。"
+          },
+          {
+            "en": "He clicked off the radio.",
+            "zh": "他咔嗒一声关上了收音机。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Click is also a noun.",
+        "zh": "咔嚓声",
+        "ex": [
+          {
+            "en": "The telephone rang three times before I heard a click and then her recorded voice.",
+            "zh": "电话响了3次后我听到了咔嗒一声响，然后是她的录音留言。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you click on an area of a computer screen, you point the cursor at that area and press one of the buttons on the mouse in order to make something happen. (用鼠标)",
+        "zh": "点击",
+        "ex": [
+          {
+            "en": "I clicked on a link and recent reviews of the production came up.",
+            "zh": "我点击了一个链接，最近的演出评论就出来了。"
+          },
+          {
+            "en": "Click the link and see what happens.",
+            "zh": "点击那个链接，看看会发生什么。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Click is also a noun.",
+        "zh": "点击",
+        "ex": [
+          {
+            "en": "You can check your e-mail with a click of your mouse.",
+            "zh": "通过鼠标的一点你就能查电子邮件。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 点击，点击数（click 的复数）；滴答声，咔嗒声（click 的复数）",
+      "v. 点击，单击（click 的第三人称单数）；发出滴答声，发出咔嗒声（click 的第三人称单数）；突然明白，恍然大悟（click 的第三人称单数）"
+    ]
+  },
+  "forecasts": {
+    "w": "forecasts",
+    "p": "",
+    "uk": "",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A forecast is a statement of what is expected to happen in the future, especially in relation to a particular event or situation.",
+        "zh": "预报",
+        "ex": [
+          {
+            "en": "...a forecast of a 2.25 percent growth in the economy.",
+            "zh": "…2.25%经济增长的预报。"
+          },
+          {
+            "en": "He delivered his election forecast.",
+            "zh": "他作了他的选举预报。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you forecast future events, you say what you think is going to happen in the future.",
+        "zh": "预言",
+        "ex": [
+          {
+            "en": "They forecast a humiliating defeat for the president.",
+            "zh": "他们预言总统蒙受羞辱的一次失败。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 预测；预报；展望（forecast 的复数）",
+      "v. 预言；作预测（forecast 的第三人称单数）"
+    ]
+  },
+  "unrest": {
+    "w": "unrest",
+    "p": "ʌnˈrest",
+    "uk": "ʌnˈrest",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If there is unrest in a particular place or society, people are expressing anger and dissatisfaction about something, often by demonstrating or rioting.",
+        "zh": "骚乱",
+        "ex": [
+          {
+            "en": "The real danger is civil unrest in the east of the country.",
+            "zh": "真正的危险是该国东部的民众骚乱。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 不安；动荡的局面；不安的状态"
+    ]
+  },
+  "publish": {
+    "w": "publish",
+    "p": "ˈpʌblɪʃ",
+    "uk": "ˈpʌblɪʃ",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When a company publishes a book or magazine, it prints copies of it, which are sent to stores to be sold.",
+        "zh": "出版",
+        "ex": [
+          {
+            "en": "They publish reference books.",
+            "zh": "他们出版参考书。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When the people in charge of a newspaper or magazine publish a piece of writing or a photograph, they print it in their newspaper or magazine.",
+        "zh": "刊登",
+        "ex": [
+          {
+            "en": "Womens' magazines just don't publish articles on the harmful effects of smoking.",
+            "zh": "女性杂志就是不刊登关于吸烟有害的文章。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone publishes a book or an article that they have written, they arrange to have it published. 出版;",
+        "zh": "发表",
+        "ex": [
+          {
+            "en": "Walker has published four books of her verse.",
+            "zh": "沃克已经出版了4本诗集。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you publish information or an opinion, you make it known to the public by having it printed in a newspaper, magazine, or official document.",
+        "zh": "公开",
+        "ex": [
+          {
+            "en": "The demonstrators called on the government to publish a list of registered voters.",
+            "zh": "示威者要求政府公开已登记的选民名单。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 出版，发行（书、杂志等）；（作家、 音乐家等）发表（自己的作品），使（作品）出版；（在互联网上）发表；（在报纸或杂志上）刊登，登载；公布，公开；颁布（法令），宣读（法令，结婚预告）；向第三方传布（诽谤）"
+    ]
+  },
+  "charity’s": {
+    "w": "charity’s",
+    "miss": true
+  },
+  "continent": {
+    "w": "continent",
+    "p": "ˈkɑːntɪnənt",
+    "uk": "ˈkɒntɪnənt",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A continent is a very large area of land, such as Africa or Asia, that consists of several countries.",
+        "zh": "洲",
+        "ex": [
+          {
+            "en": "She loved the African continent.",
+            "zh": "她热爱非洲大陆。"
+          }
+        ]
+      },
+      {
+        "pos": "N-PROPER",
+        "tip": "专有名词",
+        "en": "People sometimes use the Continent to refer to the continent of Europe except for Britain. (除英国外的)",
+        "zh": "欧洲大陆",
+        "ex": [
+          {
+            "en": "Its shops are among the most stylish on the Continent.",
+            "zh": "其商店位列欧洲大陆最时尚的商店之中。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "able to control urination and defecation",
+        "zh": "能控制大小便的",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 洲，大陆",
+      "adj. 有排便节制力的；节制性欲的"
+    ]
+  },
+  "keating": {
+    "w": "keating",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 基廷（姓氏，男子名）"
+    ]
+  },
+  "grave": {
+    "w": "grave",
+    "p": "ɡreɪv; ɡrɑːv",
+    "uk": "ɡreɪv; ɡrɑːv",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A grave is a place where a dead person is buried.",
+        "zh": "坟墓",
+        "ex": [
+          {
+            "en": "They used to visit her grave twice a year.",
+            "zh": "他们以前每年给她上两次坟。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A grave event or situation is very serious, important, and worrying.",
+        "zh": "严重的",
+        "ex": [
+          {
+            "en": "He said that the situation in his country is very grave.",
+            "zh": "他说他的国家形势很严峻。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "严重地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "They had gravely impaired the credibility of the government.",
+            "zh": "他们已严重地损害了政府的信用。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A grave person is quiet and serious in their appearance or behaviour.",
+        "zh": "严肃的",
+        "ex": [
+          {
+            "en": "Anxiously, she examined his unusually grave face.",
+            "zh": "她不安地审视着他那张异常严肃的脸。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 坟墓，墓穴；死亡，终结；（废旧机器等的）堆积处；（法语等语言里的）抑音符号，沉音符",
+      "adj. 严峻的，严重的；严肃的，庄重的；认真的，深切的；带钝重音符的；（用作演奏演唱指示）缓慢的，庄严的",
+      "adv. （用作演奏演唱指示）缓慢地，庄严地",
+      "v. 铭记，铭刻；刻（铭文，图像）；（用烧掉附着物然后涂以沥青的方法）清理（船底），拷铲油漆（船底）"
+    ]
+  },
+  "doubts": {
+    "w": "doubts",
+    "p": "daʊts",
+    "uk": "daʊts",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "If you have doubt or doubts about something, you feel uncertain about it and do not know whether it is true or possible. If you say you have no doubt about it, you mean that you are certain it is true.",
+        "zh": "怀疑",
+        "ex": [
+          {
+            "en": "This raises doubts about the point of advertising.",
+            "zh": "这引起了人们对于广告作用的怀疑。"
+          },
+          {
+            "en": "There is little doubt that man has had an impact on the Earth's climate.",
+            "zh": "毫无疑问人类对地球上的气候造成了影响。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you doubt whether something is true or possible, you believe that it is probably not true or possible.",
+        "zh": "怀疑",
+        "ex": [
+          {
+            "en": "Others doubted whether that would happen.",
+            "zh": "其他人都怀疑那会不会发生。"
+          },
+          {
+            "en": "He doubted if he would learn anything new from Marie.",
+            "zh": "他怀疑自己是否能从玛丽那里学到什么新东西。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you doubt something, you believe that it might not be true or genuine.",
+        "zh": "怀疑",
+        "ex": [
+          {
+            "en": "No one doubted his ability.",
+            "zh": "没有人怀疑他的能力。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you doubt someone or doubt their word, you think that they may not be telling the truth.",
+        "zh": "不信",
+        "ex": [
+          {
+            "en": "No one directly involved with the case doubted him.",
+            "zh": "直接涉及此案的人都没有怀疑他。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. doubt 的复数形式：怀疑，疑虑，表示对事物的真实性、准确性或可靠性的不确定或不信任，常与 about 连用。",
+      "v. doubt 的第三人称单数现在时：怀疑，不相信，表示认为某事可能不真实、不准确或不可信。"
+    ]
+  },
+  "militaries": {
+    "w": "militaries",
+    "p": "",
+    "uk": "",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Military means relating to the armed forces of a country.",
+        "zh": "军事的",
+        "ex": [
+          {
+            "en": "Military action may become necessary.",
+            "zh": "军事行动可能会成为必要。"
+          },
+          {
+            "en": "The president is sending in almost 20,000 military personnel to help with the relief efforts.",
+            "zh": "总统将派遣近20000名军事人员来协助救援行动。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "在军事上",
+        "zh": "",
+        "ex": [
+          {
+            "en": "They remain unwilling to intervene militarily in what could be an unending war.",
+            "zh": "他们仍然不愿意对一场可能无休止的战争进行军事干预。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT-COLL",
+        "tip": "集体可数名词",
+        "en": "The military are the armed forces of a country, especially officers of high rank. 军方 (尤指高级军官)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The bombing has been far more widespread than the military will admit.",
+            "zh": "爆炸波及的范围远大于军方愿意承认的范围。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Military means well organized, controlled, or neat, in a way that is typical of a soldier.",
+        "zh": "军人般的",
+        "ex": [
+          {
+            "en": "Your working day will need to be organized with military precision.",
+            "zh": "你们的工作日需要以军人般的精确性来安排。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n.军人；军队（military 的复数）"
+    ]
+  },
+  "lose": {
+    "w": "lose",
+    "p": "luːz",
+    "uk": "luːz",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you lose a contest, a fight, or an argument, you do not succeed because someone does better than you and defeats you. 输掉;",
+        "zh": "失败",
+        "ex": [
+          {
+            "en": "The Golden Bears have lost three games this season.",
+            "zh": "金熊队本赛季已输了3场比赛。"
+          },
+          {
+            "en": "The government lost the argument over the pace of reform.",
+            "zh": "政府输掉了关于改革速度的辩论。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you lose something, you do not know where it is, for example, because you have forgotten where you put it.",
+        "zh": "丢失",
+        "ex": [
+          {
+            "en": "I lost my keys.",
+            "zh": "我丢了钥匙。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "You say that you lose something when you no longer have it because it has been taken away from you or destroyed.",
+        "zh": "失去",
+        "ex": [
+          {
+            "en": "I lost my job when the company moved to another state.",
+            "zh": "当公司迁往另一个州时我失去了工作。"
+          },
+          {
+            "en": "He lost his licence for six months.",
+            "zh": "他曾被吊销执照6个月。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone loses a quality, characteristic, attitude, or belief, they no longer have it. 丧失 (品质、特征、态度或信仰等)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "He lost all sense of reason.",
+            "zh": "他完全丧失了理智。"
+          },
+          {
+            "en": "The government had lost all credibility.",
+            "zh": "政府完全丧失了信誉。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 遗失，丢失；失去（某一特性、特点、态度或信念）；被剥夺，被损坏；失去（亲人或朋友等）；输掉（比赛、战斗、争论等）；降低，减少；摆脱，甩掉（追赶者）；使不明白，使迷惑；去掉，拿掉；亏（本），赔（钱）；浪费，错过；（钟、表）走慢",
+      "【名】 （Lose）（英）洛斯，（德）洛泽（人名）"
+    ]
+  },
+  "closest": {
+    "w": "closest",
+    "p": "ˈkloʊsɪst",
+    "uk": "kləusɪst",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj. 最靠近的，最近的（close 的最高级，指空间、时间、次序或程度上的接近）；最亲密的，最知心的（多指人、关系或友谊）",
+      "adv. 最近地，最接近地（close 作副词的最高级）",
+      "n. （天文学、航天、航海）最接近点（状态）（closest approach）"
+    ]
+  },
+  "eight": {
+    "w": "eight",
+    "p": "eɪt",
+    "uk": "eɪt",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "NUM",
+        "tip": "数词",
+        "en": "Eight is the number 8. 8",
+        "zh": "",
+        "ex": [
+          {
+            "en": "So far eight workers have been killed.",
+            "zh": "到目前为止已有8名员工遇难。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "num. 八；八个；第八；八岁；八点",
+      "adj. 八的",
+      "n. 八人划船队"
+    ]
+  },
+  "moon": {
+    "w": "moon",
+    "p": "muːn",
+    "uk": "muːn",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "The moon is the object that you can often see in the sky at night. It goes around the earth once every four weeks, and as it does so its appearance changes from a circle to part of a circle.",
+        "zh": "月亮",
+        "ex": [
+          {
+            "en": "...the first man on the moon.",
+            "zh": "…登月第一人。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A moon is an object similar to a small planet that travels around a planet.",
+        "zh": "卫星",
+        "ex": [
+          {
+            "en": "...Neptune's large moon.",
+            "zh": "…海王星的大卫星。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 月亮，月球；月光；卫星；月份；渴望之物；月状物",
+      "v. 懒散度日，浪荡；出神，呆视；（向某人）亮屁股；虚度（时间）",
+      "【名】 （Moon）（英）穆恩，（瑞典）莫恩，（柬）蒙，（缅）孟（人名）"
+    ]
+  },
+  "they’ve": {
+    "w": "they’ve",
+    "p": "ðev",
+    "uk": "ðeɪv",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "",
+        "tip": "",
+        "en": "They've is the usual spoken form of \"they have,\" especially when \"have\" is an auxiliary verb. (they have)的口语形式，尤其当(have)",
+        "zh": "为助动词时",
+        "ex": [
+          {
+            "en": "The worst thing is when you call friends and they've gone out.",
+            "zh": "最糟糕的是，你给朋友们打电话时他们却出去了。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "abbr. they have 的缩约形式；口语中常用，尤指 have 作助动词时，可表示“他们已/他们已经”或“他们有”。"
+    ]
+  },
+  "refuge": {
+    "w": "refuge",
+    "p": "ˈrefjuːdʒ",
+    "uk": "ˈrefjuːdʒ",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If you take refuge somewhere, you try to protect yourself from physical harm by going there.",
+        "zh": "避难",
+        "ex": [
+          {
+            "en": "They took refuge in a bomb shelter.",
+            "zh": "他们在一个防空洞里避难。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A refuge is a place where you go for safety and protection, for example from violence or from bad weather. 避难所;",
+        "zh": "收容所",
+        "ex": [
+          {
+            "en": "Eventually Suzanne fled to a refuge for battered women.",
+            "zh": "最后苏珊娜逃到了一家受虐妇女收容所。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If you take refuge in a particular way of behaving or thinking, you try to protect yourself from unhappiness or unpleasantness by behaving or thinking in that way.",
+        "zh": "庇护",
+        "ex": [
+          {
+            "en": "All too often, they get bored and seek refuge in drink and drugs.",
+            "zh": "多数时间，他们感觉厌倦便借酒和毒品得以逃避。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 庇护，避难；（行为和想法的）逃避，躲避；避难所，庇护处；（街道中央的）避车岛，安全岛",
+      "v. 给予庇护，接纳避难；避难，逃避"
+    ]
+  },
+  "utah": {
+    "w": "utah",
+    "p": "ˈjuːˌtɑː",
+    "uk": "ˈjuːtɑː",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 美国犹他州"
+    ]
+  },
+  "curbing": {
+    "w": "curbing",
+    "p": "ˈkɜːrbɪŋ",
+    "uk": "ˈkɜːbɪŋ",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "v. curb 的现在分词：控制，抑制，约束；勒住（马）",
+      "n. （美国英语，通常不可数）路缘石，边石；砌路缘的材料（英国英语通常作 kerbing）"
+    ]
+  },
+  "settle": {
+    "w": "settle",
+    "p": "ˈset(ə)l",
+    "uk": "ˈset(ə)l",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If people settle an argument or problem, or if something settles it, they solve it, for example, by making a decision about who is right or about what to do. 解决 (纠纷、问题等)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "They agreed to try to settle their dispute by negotiation.",
+            "zh": "他们同意尽量通过谈判解决他们之间的纠纷。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If people settle a legal dispute or if they settle, they agree to end the dispute without going to a court of law, for example, by paying some money or by apologizing. (庭外)",
+        "zh": "和解",
+        "ex": [
+          {
+            "en": "In an attempt to settle the case, Molken has agreed to pay restitution.",
+            "zh": "为了结此案，莫尔肯已同意赔偿。"
+          },
+          {
+            "en": "She got much less than she would have done if she had settled out of court.",
+            "zh": "她得到的远不如她若庭外和解得到的多。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you settle a bill or debt, you pay the amount that you owe. 结算;",
+        "zh": "算清",
+        "ex": [
+          {
+            "en": "I settled the bill for my coffee and his two glasses of wine.",
+            "zh": "我为我的咖啡和他的两杯葡萄酒付了钱。"
+          },
+          {
+            "en": "She has now settled with her landlord.",
+            "zh": "她现在已经和她的房东算清了。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If something is settled, it has all been decided and arranged.",
+        "zh": "确定",
+        "ex": [
+          {
+            "en": "As far as we're concerned, the matter is settled.",
+            "zh": "在我们看来，此事已定。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 解决，结束（争端等）；确定，决定；定居，安家；殖民，移居于；安置，安顿；（使）平静，（使）安定；降落，停留；（使）沉降，下陷；付清，结算；处理，分配（财产）；笼罩，稳定下来；把......放好，安放；（无可奈何地）接受（或答应）",
+      "n. 高背扶手木长椅",
+      "【名】 （Settle）（英）塞特尔（人名）"
+    ]
+  },
+  "millennium": {
+    "w": "millennium",
+    "p": "mɪˈleniəm; məˈlenɪəm",
+    "uk": "mɪˈleniəm",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A millennium is a period of one thousand years, especially one which begins and ends with a year ending in \"000,\" for example the period from the year 1000 to the year 2000.",
+        "zh": "一千年",
+        "ex": [
+          {
+            "en": "...the dawn of a new millennium.",
+            "zh": "…新千年的开始。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "Many people refer to the year 2000 as the Millennium. 2000年;",
+        "zh": "千禧年",
+        "ex": [
+          {
+            "en": "...the eve of the Millennium.",
+            "zh": "…千禧年的前夜。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 一千年；千周年纪念日，千禧年（the millennium）；世界末日前基督治理世界的一千年（the millennium）；（作为乌托邦的）美满时期，太平盛世（the millennium）"
+    ]
+  },
+  "solving": {
+    "w": "solving",
+    "p": "ˈsɑːlvɪŋ",
+    "uk": "ˈsɒlvɪŋ",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you solve a problem or a question, you find a solution or an answer to it.",
+        "zh": "解决",
+        "ex": [
+          {
+            "en": "Their domestic reforms did nothing to solve the problem of unemployment.",
+            "zh": "他们的国内改革没有采取任何措施以解决失业问题。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 解决，解答，求解（solve 的现在分词和动名词）",
+      "n. 解决问题的行为或过程，求解，解答"
+    ]
+  },
+  "proof": {
+    "w": "proof",
+    "p": "pruːf",
+    "uk": "pruːf",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Proof is a fact, argument, or piece of evidence showing that something is definitely true or definitely exists.",
+        "zh": "证明",
+        "ex": [
+          {
+            "en": "You have to have proof of residence in the state of Texas, such as a Texas ID card.",
+            "zh": "你必须有在德克萨斯州的居住证明，例如一张得克萨斯州的身份证。"
+          },
+          {
+            "en": "This is not necessarily proof that he is wrong.",
+            "zh": "这未必是他错了的证明。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Proof is used after a number of degrees or a percentage, when indicating the strength of a strong alcoholic drink such as whisky. (用于度数或百分比之后)",
+        "zh": "标准酒精度的",
+        "ex": [
+          {
+            "en": "...a glass of Wild Turkey bourbon: 101 proof.",
+            "zh": "…一杯101标准酒精度的野火鸡牌波旁威士忌。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 证明，证据；检验，证实；（数学）验算，验证；校样，样张；（酒的）标准酒精度；法官单独听证",
+      "adj. 防……的，耐……的；试印的",
+      "v. 保护……免受影响（或损害）；印……的校样；校对；加水使（酵母）活化；揉（面团）；（面团）发酵"
+    ]
+  },
+  "mathematics": {
+    "w": "mathematics",
+    "p": "ˌmæθəˈmætɪks",
+    "uk": "ˌmæθəˈmætɪks; ˌmæθɪˈmætɪks",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Mathematics is the study of numbers, quantities, or shapes.",
+        "zh": "数学",
+        "ex": [
+          {
+            "en": "...a professor of mathematics at Boston College.",
+            "zh": "…一位波士顿大学的数学教授。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "The mathematics of a problem is the calculations that are involved in it.",
+        "zh": "数学运算",
+        "ex": [
+          {
+            "en": "Once you understand the mathematics of debt you can work your way out of it.",
+            "zh": "一旦你理解了债务的数学计算，你就能解决它。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 数学；数学运算"
+    ]
   }
 }
