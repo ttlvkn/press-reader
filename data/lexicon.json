@@ -252111,5 +252111,1276 @@
     "d": [
       "n. 数学；数学运算"
     ]
+  },
+  "secures": {
+    "w": "secures",
+    "p": "",
+    "uk": "",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you secure something that you want or need, you obtain it, often after a lot of effort.",
+        "zh": "争取到",
+        "ex": [
+          {
+            "en": "Federal leaders continued their efforts to secure a ceasefire.",
+            "zh": "联邦政府的领导人们继续他们争取停火的努力。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you secure a place, you make it safe from harm or attack. 使 (某地)",
+        "zh": "免遭伤害或攻击",
+        "ex": [
+          {
+            "en": "Staff withdrew from the main part of the prison but secured the perimeter.",
+            "zh": "工作人员从监狱的主体区域撤了出来，但封锁了监狱四周。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A secure place is tightly locked or well protected, so that people cannot enter it or leave it. 锁牢了的;",
+        "zh": "严密保护的",
+        "ex": [
+          {
+            "en": "We'll make sure our home is as secure as possible from now on.",
+            "zh": "我们将从现在起确保我们的家尽可能安全。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "锁牢了地;",
+        "zh": "严密保护地",
+        "ex": [
+          {
+            "en": "He locked the heavy door securely and kept the key in his pocket.",
+            "zh": "他锁牢了那扇重门把钥匙放在了他的口袋里。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. （动词 secure 的第三人称单数现在时形式）确保，保护：使某人或某物免受伤害、攻击或损失；固定，锁定：使某物牢固地固定在某个位置；获得，达成：经努力成功地取得或实现某事物；（金融、法律）以…作担保：用财产等保证贷款、债务等的偿还。"
+    ]
+  },
+  "sloviansk": {
+    "w": "sloviansk",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 斯拉维扬斯克：位于乌克兰东部的一个城市，是顿涅茨克州的一个重要交通枢纽。"
+    ]
+  },
+  "sway": {
+    "w": "sway",
+    "p": "sweɪ",
+    "uk": "sweɪ",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "When people or things sway, they lean or swing slowly from one side to the other.",
+        "zh": "摇摆",
+        "ex": [
+          {
+            "en": "The people swayed back and forth with arms linked.",
+            "zh": "人们手拉手前后摇摆着。"
+          },
+          {
+            "en": "The whole boat swayed and tipped.",
+            "zh": "整条船摇晃着，然后翻了。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you are swayed by someone or something, you are influenced by them.",
+        "zh": "影响",
+        "ex": [
+          {
+            "en": "Don't ever be swayed by fashion.",
+            "zh": "不要受时尚的影响。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If someone or something holds sway, they have great power or influence over a particular place or activity.",
+        "zh": "统治",
+        "ex": [
+          {
+            "en": "Powerful traditional chiefs hold sway over more than 15 million people in rural areas.",
+            "zh": "有权势的传统首领们统治着乡村地区的1500万人。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 摇摆，摇晃，摆动；影响（某人），使改变看法； 统治，管理；（使）摇摆，摇动",
+      "n. 统治，势力，支配，控制，影响；摇摆，摆动；统治，影响"
+    ]
+  },
+  "morgan": {
+    "w": "morgan",
+    "p": "ˈmɔːrɡən",
+    "uk": "ˈmɔːɡən",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "an American breed of small compact saddle horse (美国)",
+        "zh": "摩根马",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 摩根（姓氏或名字）； 摩根马，一种小型紧凑的骑乘马品种；（遗传学）摩（morgan），染色体图距单位，符号 M"
+    ]
+  },
+  "shelter": {
+    "w": "shelter",
+    "p": "ˈʃeltər",
+    "uk": "ˈʃeltə(r)",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A shelter is a small building or covered place which is made to protect people from bad weather or danger.",
+        "zh": "躲避处",
+        "ex": [
+          {
+            "en": "The city's bomb shelters were being prepared for possible air raids.",
+            "zh": "这座城市的防空掩体正在准备中，以防可能发生的空袭。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If a place provides shelter, it provides you with a place to stay or live, especially when you need protection from bad weather or danger. 遮蔽;",
+        "zh": "庇护",
+        "ex": [
+          {
+            "en": "The number of families seeking shelter rose by 17 percent.",
+            "zh": "寻求避难的家庭数目上升了17％。"
+          },
+          {
+            "en": "Although horses do not generally mind the cold, shelter from rain and wind is important.",
+            "zh": "尽管马通常不怕冷，但对风雨的遮挡还是很重要的。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A shelter is a building where homeless people can sleep and get food.",
+        "zh": "收容所",
+        "ex": [
+          {
+            "en": "...a shelter for homeless women.",
+            "zh": "…一个收留无家可归妇女的收容所。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you shelter in a place, you stay there and are protected from bad weather or danger.",
+        "zh": "躲避",
+        "ex": [
+          {
+            "en": "...a man sheltering in a doorway.",
+            "zh": "…躲避在门廊里的一名男子。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 居所，住处；（尤指用以躲避风雨或攻击的）遮蔽物，庇护处；遮蔽，庇护；（人或动物）收容所",
+      "v. 提供庇护，提供保护；躲避，避难；使（某人）免遭（困难，讨厌的事）；使免交税",
+      "【名】 （Shelter）（英）谢尔特（人名）"
+    ]
+  },
+  "robins": {
+    "w": "robins",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A robin is a fairly large brown bird found in North America that has a reddish brown breast. 鸲;",
+        "zh": "知更鸟",
+        "ex": []
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A robin is a small brown bird found in Europe that has an orangey red neck and breast. European robins are smaller then North American ones, and are a completely different species of bird.",
+        "zh": "鸫",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. robin 的复数：知更鸟（欧亚鸲）；美洲知更鸟（旅鸫）；罗宾斯（姓氏）"
+    ]
+  },
+  "songbirds": {
+    "w": "songbirds",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A songbird is a bird that produces musical sounds which are like singing. There are many different kinds of songbird.",
+        "zh": "鸣鸟",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 鸣禽；黄莺；女歌唱家；供认者（songbird 的复数）"
+    ]
+  },
+  "susan": {
+    "w": "susan",
+    "p": "ˈsuːzn",
+    "uk": "ˈsuːzn",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 苏珊（女子名）"
+    ]
+  },
+  "providing": {
+    "w": "providing",
+    "p": "prəˈvaɪdɪŋ",
+    "uk": "prəˈvaɪdɪŋ",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "CONJ",
+        "tip": "连词",
+        "en": "If you say that something will happen providing or providing that something else happens, you mean that the first thing will happen only if the second thing also happens.",
+        "zh": "如果…才会…",
+        "ex": [
+          {
+            "en": "I do believe in people being able to do what they want to do, providing they're not hurting someone else.",
+            "zh": "我确实相信人们可以做他们想做的事，只要他们不伤害他人。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "conj. 假如，倘若（=providing that/provided）",
+      "v. 提供，给予；为（可能事件）做充分准备；抚养，赡养（provide 的现在分词）"
+    ]
+  },
+  "coveted": {
+    "w": "coveted",
+    "p": "ˈkʌvətɪd",
+    "uk": "ˈkʌvətɪd",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "You use coveted to describe something that very many people would like to have.",
+        "zh": "令人垂涎的",
+        "ex": [
+          {
+            "en": "Allan Little from Radio 4 took the coveted title of reporter of the year.",
+            "zh": "第4电台的艾伦·利特尔获得了令人垂涎的年度记者的头衔。"
+          },
+          {
+            "en": "...one of sport's most coveted trophies.",
+            "zh": "…体育界最令人向往的奖杯之一。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 令人垂涎的，梦寐以求的（多作定语）",
+      "v. 垂涎，渴望，贪图（covet 的过去式和过去分词）"
+    ]
+  },
+  "gong": {
+    "w": "gong",
+    "p": "ɡɔːŋ",
+    "uk": "ɡɒŋ",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A gong is a large, flat, circular piece of metal that you hit with a hammer to make a sound like a loud bell. Gongs are sometimes used as musical instruments, or to give a signal that it is time to do something.",
+        "zh": "锣",
+        "ex": [
+          {
+            "en": "On the stroke of seven, a gong summons guests into the diningroom.",
+            "zh": "7点整，一声锣响召唤客人们进餐厅。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 锣，铜锣（亦指钟状物）；（英国英语，非正式）奖章，勋章；（Gong）人名、姓氏（中文或韩语人名译写常见作龚、巩、公、贡、孔等；德国、缅甸译名作“贡”）",
+      "vt. 鸣锣传唤；鸣锣命令驾车者停驶",
+      "vi. 鸣锣；发出铜锣般的声音"
+    ]
+  },
+  "stock-market": {
+    "w": "stock-market",
+    "p": "ˈstɑːk mɑːrkɪt",
+    "uk": "ˈstɒk mɑːkɪt",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The stock market consists of the general activity of buying stocks and shares, and the people and institutions that organize it.",
+        "zh": "股票市场",
+        "ex": [
+          {
+            "en": "He's been studying and playing the stock market since he was 14.",
+            "zh": "他自14岁起就一直研究和投资股票市场。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "股票市场"
+    ]
+  },
+  "thermal": {
+    "w": "thermal",
+    "p": "ˈθɜːrm(ə)l",
+    "uk": "ˈθɜːm(ə)l",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Thermal means relating to or caused by heat or by changes in temperature. 热的; 由热引起的;",
+        "zh": "由温度变化引起的",
+        "ex": [
+          {
+            "en": "...thermal power stations.",
+            "zh": "…热电站。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Thermal streams or baths contain water which is naturally hot or warm.",
+        "zh": "天然温热的",
+        "ex": [
+          {
+            "en": "Volcanic activity has created thermal springs and boiling mud pools.",
+            "zh": "火山活动产生了温泉和沸腾的泥浆池。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Thermal clothes are specially designed to keep you warm in cold weather. 保暖的 (衣服)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "...thermal underwear.",
+            "zh": "…保暖内衣"
+          },
+          {
+            "en": "My feet were like blocks of ice despite the thermal socks.",
+            "zh": "我的双脚尽管穿着保暖袜，还是像冰块。"
+          }
+        ]
+      },
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "Thermals are thermal clothes.",
+        "zh": "保暖衣",
+        "ex": [
+          {
+            "en": "Have you got your thermals on?",
+            "zh": "你穿上保暖衣了吗？"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 热的，热量的；（衣服）保暖的，御寒的；（水）天然温热的；地热的，地温的（同 geothermal）",
+      "n. 上升的热气流；保暖衣服，保暖内衣（thermals）"
+    ]
+  },
+  "update": {
+    "w": "update",
+    "p": "ˌʌpˈdeɪt",
+    "uk": "ˌʌpˈdeɪt",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you update something, you make it more modern, usually by adding new parts to it or giving new information.",
+        "zh": "更新",
+        "ex": [
+          {
+            "en": "He was back in the office, updating the work schedule on the computer.",
+            "zh": "他回到办公室，在计算机上更新了工作日程。"
+          },
+          {
+            "en": "Airlines would prefer to update rather than retrain crews.",
+            "zh": "航空公司宁愿增添新机组人员而不愿对老的机组人员进行再培训。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An update is a news item containing the latest information about a particular situation. 最新消息;",
+        "zh": "快讯",
+        "ex": [
+          {
+            "en": "She had heard the newsflash on a TV channel's news update.",
+            "zh": "她在电视频道的新闻快讯里听到了这条简短报道。"
+          },
+          {
+            "en": "...a weather update.",
+            "zh": "…最新天气预报。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you update someone on a situation, you tell them the latest developments in that situation.",
+        "zh": "给…提供最新信息",
+        "ex": [
+          {
+            "en": "We'll update you on the day's top news stories.",
+            "zh": "我们将向你提供当天的头条新闻。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 为……增加最新信息，更新；使现代化；向……提供最新信息",
+      "n. 最新报道，最新消息；（计算机软件的）更新；新型，新版"
+    ]
+  },
+  "overload’": {
+    "w": "overload’",
+    "miss": true
+  },
+  "i-pace": {
+    "w": "i-pace",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "捷豹首款纯电动汽车"
+    ]
+  },
+  "cardiovascular": {
+    "w": "cardiovascular",
+    "p": "ˌkɑːrdioʊˈvæskjələr",
+    "uk": "ˌkɑːdiəʊˈvæskjələ(r)",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Cardiovascular means relating to the heart and blood vessels.",
+        "zh": "心血管的",
+        "ex": [
+          {
+            "en": "Smoking places you at serious risk of cardiovascular and respiratory disease.",
+            "zh": "吸烟会严重增加罹患心血管和呼吸道疾病的风险。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 心血管的；心脏强化运动的"
+    ]
+  },
+  "emphasize": {
+    "w": "emphasize",
+    "p": "ˈemfəsaɪz",
+    "uk": "ˈemfəsaɪz",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To emphasize something means to indicate that it is particularly important or true, or to draw special attention to it.",
+        "zh": "强调",
+        "ex": [
+          {
+            "en": "But it's also been emphasized that no major policy changes can be expected to come out of the meeting.",
+            "zh": "但是也强调，这次会议预期不会做出重大政策改变。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 强调，着重；重读（单词或短语）；使突出（或明显）"
+    ]
+  },
+  "guidelines": {
+    "w": "guidelines",
+    "p": "ˈɡaɪdlaɪnz",
+    "uk": "ˈɡaɪdlaɪnz",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If an organization issues guidelines on something, it issues official advice about how to do it.",
+        "zh": "指导方针",
+        "ex": [
+          {
+            "en": "The government should issue clear guidelines on the content of religious education.",
+            "zh": "政府应该颁布明确的关于宗教教育内容的指导方针。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A guideline is something that can be used to help you plan your actions or to form an opinion about something.",
+        "zh": "参考",
+        "ex": [
+          {
+            "en": "A written IQ test is merely a guideline.",
+            "zh": "书面的智商测试只是个参考。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 指导方针，准则，指引；参考，参照标准"
+    ]
+  },
+  "sadiya": {
+    "w": "sadiya",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 萨地亚（印度地名）"
+    ]
+  },
+  "one-off": {
+    "w": "one-off",
+    "p": "ˌwʌn ˈɔːf",
+    "uk": "ˌwʌn ˈɒf",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "You can refer to something as a one-off when it is made or happens only once.",
+        "zh": "一次性事物",
+        "ex": [
+          {
+            "en": "Our survey revealed that these allergies were mainly one-offs.",
+            "zh": "我们的调查显示，这些过敏大多是一次性反应。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A one-off thing is made or happens only once.",
+        "zh": "一次性的",
+        "ex": [
+          {
+            "en": "...a one-off charge.",
+            "zh": "…一次性收费。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 一次性的，只发生、制作或支付一次的",
+      "n. 一次性事物，只发生或制作一次的事情或物品；与他人完全不同者，独一无二的人或事物"
+    ]
+  },
+  "behavior": {
+    "w": "behavior",
+    "p": "bɪˈheɪvjər",
+    "uk": "bɪˈheɪvjə(r)",
+    "s": 4,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 行为，举止，态度；（机器、物质等在特定条件下的）性能，性状，反应；（心理学）有机体对刺激的可观察反应或活动"
+    ]
+  },
+  "vips": {
+    "w": "vips",
+    "p": "",
+    "uk": "",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A VIP is someone who is given better treatment than ordinary people because they are famous, influential, or important. VIP is an abbreviation for \"very important person.\"",
+        "zh": "贵宾",
+        "ex": [
+          {
+            "en": "...such VIPs as Prince Charles and Richard Nixon.",
+            "zh": "…像查尔斯王子和理查德·尼克松这样的贵宾。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "abbr. 音频中断优先系统（Voice Interruption Priority System）"
+    ]
+  },
+  "at-risk": {
+    "w": "at-risk",
+    "p": "ˌæt ˈrɪsk",
+    "uk": "ˌæt ˈrɪsk",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj. 处于危险中的"
+    ]
+  },
+  "microschools": {
+    "w": "microschools",
+    "miss": true
+  },
+  "omaha": {
+    "w": "omaha",
+    "p": "ˈoʊməhɑː",
+    "uk": "ˈəʊməhɑː",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 奥马哈；奥马哈市（美国内布拉斯加州）；美国奥马哈族印第安人"
+    ]
+  },
+  "scientific": {
+    "w": "scientific",
+    "p": "ˌsaɪənˈtɪfɪk",
+    "uk": "ˌsaɪənˈtɪfɪk",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Scientific is used to describe things that relate to science or to a particular science.",
+        "zh": "科学的",
+        "ex": [
+          {
+            "en": "Scientific research is widely claimed to be the source of the high standard of living in the U.S.",
+            "zh": "在美国，科学研究被广泛宣称为高生活水平的来源。"
+          },
+          {
+            "en": "...the use of animals in scientific experiments.",
+            "zh": "…科学实验中对动物的使用。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "科学地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "...scientifically advanced countries.",
+            "zh": "…科学发达的国家。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you do something in a scientific way, you do it carefully and thoroughly, using experiments or tests. 仔细严谨的;",
+        "zh": "使用科学方法的",
+        "ex": [
+          {
+            "en": "It's not a scientific way to test their opinions.",
+            "zh": "这样检验他们的观点不是一个科学的方式。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "细致严谨地;",
+        "zh": "使用科学方法上",
+        "ex": [
+          {
+            "en": "Efforts are being made to research it scientifically.",
+            "zh": "正在努力对它进行科学研究。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 科学的，与科学有关的；细致严谨的，使用科学方法的"
+    ]
+  },
+  "phase": {
+    "w": "phase",
+    "p": "feɪz",
+    "uk": "feɪz",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A phase is a particular stage in a process or in the gradual development of something.",
+        "zh": "阶段",
+        "ex": [
+          {
+            "en": "This autumn, 6000 residents will participate in the first phase of the project.",
+            "zh": "今年秋季，6000名居民将参与这项计划的第一阶段。"
+          },
+          {
+            "en": "The crisis is entering a crucial, critical phase.",
+            "zh": "危机正进入一个至关重要的决定性阶段。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （发展或变化的）阶段，时期；做出某种行为的短时期；（动物生活周期或年周期的）阶段，期；（月亮的）位相，盈亏；同步，协调；（化）相；（动）（由遗传或季节引起的）动物颜色变化（期）；（物理）相位，相角；（线圈的）匝，（多相电机或电路的）连接；（语言学）（系统语法用语）相（指链接动词与后续动词的关系）；相结构（含有链接动词和后续动词的结构）",
+      "v. 分阶段进行；（物理）使相位同步，使定相"
+    ]
+  },
+  "smarter": {
+    "w": "smarter",
+    "p": "smɑːrtər",
+    "uk": "ˈsmɑ:tə",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj. 更聪明、更机灵、更精明的；（外表、衣着或事物）更整洁漂亮、更新颖时髦、更高档的；（设备、系统、算法等）更智能的；（动作、步伐等）更迅速、更敏捷的；（言语、态度）更无礼、更不恭敬、更冷嘲热讽的；（疼痛）更剧烈、更刺痛的"
+    ]
+  },
+  "entering": {
+    "w": "entering",
+    "p": "ˈentərɪŋ",
+    "uk": "ˈentərɪŋ",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "When you enter a place such as a room or building, you go into it or come into it.",
+        "zh": "进入",
+        "ex": [
+          {
+            "en": "He entered the room briskly and stood near the door.",
+            "zh": "他轻快地进入房间，靠近门站着。"
+          },
+          {
+            "en": "When Spinks entered they all turned to look at him.",
+            "zh": "当斯平克斯进来的时候，他们都转过来看着他。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you enter an organization or institution, you start to work there or become a member of it.",
+        "zh": "加入",
+        "ex": [
+          {
+            "en": "He entered the firm as a junior associate.",
+            "zh": "他作为一名初级职员进入了该公司。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If something new enters your mind, you suddenly think about it.",
+        "zh": "突然出现于",
+        "ex": [
+          {
+            "en": "Dreadful doubts began to enter my mind.",
+            "zh": "可怕的疑虑开始突然出现在我的脑子里。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If it does not enter your head to do, think, or say something, you do not think of doing that thing although you should have.",
+        "zh": "想过",
+        "ex": [
+          {
+            "en": "It never enters his mind that anyone is better than him.",
+            "zh": "他从来没有想过有人比他更出色。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. enter 的现在分词，进入；录入，键入，输入",
+      "n. 进入，入场"
+    ]
+  },
+  "breakthroughs": {
+    "w": "breakthroughs",
+    "p": "",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A breakthrough is an important development or achievement.",
+        "zh": "突破",
+        "ex": [
+          {
+            "en": "The company looks poised to make a significant breakthrough in China.",
+            "zh": "该公司看上去稳将在中国实现一次重大突破。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 突破；突破性进展（breakthrough 的复数形式）；（军事）突破敌方防线或包围的行动"
+    ]
+  },
+  "divers": {
+    "w": "divers",
+    "p": "ˈdaɪvərz",
+    "uk": "ˈdaɪvəz",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "DET",
+        "tip": "限定词",
+        "en": "various; sundry; some",
+        "zh": "几个",
+        "ex": []
+      },
+      {
+        "pos": "DET",
+        "tip": "限定词",
+        "en": "(as pronoun; functioning as plural)",
+        "zh": "若干个",
+        "ex": [
+          {
+            "en": "divers of them",
+            "zh": ""
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. diver（潜水员，潜水者；跳水运动员）的复数；（Divers）（美、英）迪韦尔（人名）",
+      "adj. （旧式）不同种类的，各式各样的；若干个的",
+      "det. （旧式）几个，若干个"
+    ]
+  },
+  "filmed": {
+    "w": "filmed",
+    "p": "fɪlmd",
+    "uk": "fɪlmd",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A film consists of moving pictures that have been recorded so that they can be shown in a theatre or on television. A film tells a story, or shows a real situation.",
+        "zh": "电影",
+        "ex": [
+          {
+            "en": "Everything about the film was good. Good acting, good story, good fun.",
+            "zh": "这部电影样样都好：演技好，故事好，非常有趣。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A film of powder, liquid, or oil is a very thin layer of it.",
+        "zh": "薄层",
+        "ex": [
+          {
+            "en": "The sea is coated with a film of raw sewage.",
+            "zh": "海上覆盖着薄薄一层未经处理的污水。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you film something, you use a camera to take moving pictures which can be shown on a screen or on television.",
+        "zh": "把…拍摄成影片",
+        "ex": [
+          {
+            "en": "He had filmed her life story.",
+            "zh": "他已经把她的人生故事拍成了电影。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Film of something is moving pictures of a real event that are shown on television or on a screen.",
+        "zh": "记实影片",
+        "ex": [
+          {
+            "en": "He likes to look at film of old-time players.",
+            "zh": "他喜欢看那些以前运动员的影片。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. film 的过去式和过去分词：拍摄，摄制；给……覆以薄膜",
+      "adj. 被拍摄的，摄制成影片的，录像的；覆有薄膜的"
+    ]
+  },
+  "shark": {
+    "w": "shark",
+    "p": "ʃɑːrk",
+    "uk": "ʃɑːk",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "A shark is a very large fish. Some sharks have very sharp teeth and may attack people.",
+        "zh": "鲨鱼",
+        "ex": []
+      },
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "a person who preys on or victimizes others, esp by swindling or extortion 坑蒙拐骗的人;",
+        "zh": "诈骗者",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 鲨鱼；坑蒙拐骗的人，诈骗者；鲨尾鱼；冬夜蛾",
+      "v. （多指男子在社交场合中）努力追逐性伴侣"
+    ]
+  },
+  "popped": {
+    "w": "popped",
+    "p": "pɑːpt",
+    "uk": "pɒpt",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Pop is modern music that usually has a strong rhythm and uses electronic equipment.",
+        "zh": "流行乐",
+        "ex": [
+          {
+            "en": "...the perfect combination of Caribbean rhythms, European pop, and American soul.",
+            "zh": "…加勒比旋律、欧洲流行乐及美国灵乐的完美结合。"
+          },
+          {
+            "en": "...a life-size poster of a pop star.",
+            "zh": "…一张如真人大小的流行歌星海报。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "You can refer to carbonated drinks such as cola as pop.",
+        "zh": "碳酸饮料",
+        "ex": [
+          {
+            "en": "...a can of pop.",
+            "zh": "…一听碳酸饮料。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT/SOUND",
+        "tip": "",
+        "en": "Pop is used to represent a short sharp sound such as the sound made by bursting a balloon or by pulling a cork out of a bottle.",
+        "zh": "爆裂声",
+        "ex": [
+          {
+            "en": "Each corn kernel will make a loud pop when cooked.",
+            "zh": "每颗玉米粒炒熟的时候都会发出很响的爆裂声。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If something pops, it makes a short sharp sound.",
+        "zh": "发爆裂声",
+        "ex": [
+          {
+            "en": "He untwisted the wire off the champagne bottle, and the cork popped and shot to the ceiling.",
+            "zh": "他拧开香槟瓶子上的铁丝，瓶塞砰的一声冲到了天花板上。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 突然爆开；发出爆裂声；突然出现；突然想到；迅速放置；取出（pop 的过去式和过去分词）",
+      "adj. 被逮捕的，被警察局拘押的"
+    ]
+  },
+  "videos": {
+    "w": "videos",
+    "p": "",
+    "uk": "",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A video is a movie or television programme recorded on tape for people to watch on a television set.",
+        "zh": "录像带",
+        "ex": [
+          {
+            "en": "...sports and exercise videos.",
+            "zh": "…体育和运动录像带。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Video is the system of recording movies and events on tape so that people can watch them on a television set.",
+        "zh": "录像",
+        "ex": [
+          {
+            "en": "She has watched the race on video.",
+            "zh": "她已观看了比赛的录像。"
+          },
+          {
+            "en": "...manufacturers of audio and video equipment.",
+            "zh": "…录音和录像设备制造商。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A video is a machine that you can use to record television programmes and play videotapes on a television set.",
+        "zh": "录像机",
+        "ex": [
+          {
+            "en": "Panasonic's Programme Director lets you program your video so easily!",
+            "zh": "松下的程序设置指南让你如此轻松地设置自己的卡式录像机！"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you video a television programme or event, you record it on tape using video recorder or video camera, so that you can watch it later.",
+        "zh": "录制",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. video 的复数形式，指多个视频、录像或视频文件；影像资料"
+    ]
+  },
+  "blacktip": {
+    "w": "blacktip",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n.有黑边鳍的鱼类"
+    ]
+  },
+  "anglers": {
+    "w": "anglers",
+    "p": "",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An angler is someone who fishes with a fishing rod as a hobby.",
+        "zh": "垂钓爱好者",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 钓鱼者，垂钓者（angler 的复数）"
+    ]
+  },
+  "smoothtooth": {
+    "w": "smoothtooth",
+    "miss": true
+  },
+  "rivalry": {
+    "w": "rivalry",
+    "p": "ˈraɪv(ə)lri",
+    "uk": "ˈraɪv(ə)lri",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Rivalry is competition or fighting between people, businesses, or organizations who are in the same area or want the same things. 竞争;",
+        "zh": "斗争",
+        "ex": [
+          {
+            "en": "The rivalry between the Inkatha and the ANC has resulted in violence in the black townships.",
+            "zh": "英卡塔自由党与非洲国民大会之间的斗争导致了黑人城镇之间的暴力冲突。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 竞争，较量"
+    ]
+  },
+  "earths": {
+    "w": "earths",
+    "p": "ɜːrθ",
+    "uk": "ɜːθ",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-PROPER",
+        "tip": "专有名词",
+        "en": "Earth or the Earth is the planet on which we live. People usually say Earth when they are referring to the planet as part of the universe, and the Earth when they are talking about the planet as the place where we live.",
+        "zh": "地球",
+        "ex": [
+          {
+            "en": "The space shuttle Atlantis returned safely to Earth today.",
+            "zh": "亚特兰蒂斯号航天飞机今天安全返回地球。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "The earth is the land surface on which we live and move around. 陆地;",
+        "zh": "地面",
+        "ex": [
+          {
+            "en": "The earth shook and swayed and the walls of neighbouring houses fell around them.",
+            "zh": "地面晃动起来，附近房子的墙壁在他们周围坍塌了。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Earth is the substance on the land surface of the earth, for example clay or sand, in which plants grow. 土壤;",
+        "zh": "土地",
+        "ex": [
+          {
+            "en": "The road winds for miles through parched earth, scrub and cactus.",
+            "zh": "那条路蜿蜒数英里，穿过干热的土地、灌木丛和仙人掌，。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "The earth in an electric plug or piece of electrical equipment is the wire through which electricity passes into the ground and which makes the equipment safe.",
+        "zh": "地线",
+        "ex": [
+          {
+            "en": "...an insulated earth.",
+            "zh": "…一根绝缘地线。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 地球，世界；陆地，地面；泥土，土壤；地线，电线；一大笔钱；尘世；兽穴",
+      "v. 把（电线）接地；用土掩盖；追赶入洞穴"
+    ]
+  },
+  "taiwan": {
+    "w": "taiwan",
+    "p": "ˈtaɪˈwɑːn",
+    "uk": "ˈtaɪˈwɑːn",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 台湾省"
+    ]
+  },
+  "us-china": {
+    "w": "us-china",
+    "miss": true
   }
 }
