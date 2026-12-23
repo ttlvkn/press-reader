@@ -254696,5 +254696,1092 @@
       "adj. 非国家的，非政府的",
       "n. 非国家"
     ]
+  },
+  "hails": {
+    "w": "hails",
+    "p": "",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If a person, event, or achievement is hailed as important or successful, they are praised publicly.",
+        "zh": "称赞",
+        "ex": [
+          {
+            "en": "Faulkner has been hailed as the greatest American novelist of his generation.",
+            "zh": "福克纳被赞颂为他那一代人中最伟大的美国小说家。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Hail consists of small balls of ice that fall like rain from the sky.",
+        "zh": "冰雹",
+        "ex": [
+          {
+            "en": "...a sharp short-lived storm with heavy hail.",
+            "zh": "…一场来去匆匆的带着大冰雹的暴风雨。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "When it hails, hail falls like rain from the sky.",
+        "zh": "下冰雹",
+        "ex": [
+          {
+            "en": "It started to hail, huge great stones.",
+            "zh": "天空开始下冰雹，巨大的雹子。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "A hail of things, usually small objects, is a large number of them that hit you at the same time and with great force. (雹子般的)",
+        "zh": "一阵",
+        "ex": [
+          {
+            "en": "The victim was hit by a hail of bullets.",
+            "zh": "那名受害者被一阵弹雨击中了。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v．",
+      "1. 招呼，喊叫：向某人发出招呼或喊叫，以引起注意或表示问候。",
+      "2. 来自，出生于：表示某人的出生地或来源地。",
+      "n．冰雹：由冰块组成的降水，通常在雷暴时出现。"
+    ]
+  },
+  "unsustainable’": {
+    "w": "unsustainable’",
+    "miss": true
+  },
+  "strike’": {
+    "w": "strike’",
+    "miss": true
+  },
+  "portal": {
+    "w": "portal",
+    "p": "ˈpɔːrtl",
+    "uk": "ˈpɔːtl",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "On the Internet, a portal is a website that consists of links to other sites. (互联网上的)",
+        "zh": "门户网站",
+        "ex": [
+          {
+            "en": "The site acts as a portal for thousands of online dealers.",
+            "zh": "该站点为数千名网络交易者的门户网站。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （建筑物的）壮观的大门，正门；门户网站，入口站点",
+      "adj. （剖）门静脉的，肝门的",
+      "【名】 （Portal）（法、西、葡）波塔尔，（英）波特尔（人名）"
+    ]
+  },
+  "asic": {
+    "w": "asic",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "abbr. 特定用途集成电路（Application Specific Integrated Circuit）"
+    ]
+  },
+  "funnel": {
+    "w": "funnel",
+    "p": "ˈfʌn(ə)l",
+    "uk": "ˈfʌn(ə)l",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A funnel is an object with a wide, circular top and a narrow short tube at the bottom. Funnels are used to pour liquids into containers which have a small opening, for example, bottles.",
+        "zh": "漏斗",
+        "ex": [
+          {
+            "en": "Rain falls through the funnel into the jar below.",
+            "zh": "雨水通过漏斗落进下面的罐子里。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A funnel is a metal chimney on a ship or railway engine powered by steam. (蒸汽轮船或火车机车的)",
+        "zh": "烟囱",
+        "ex": [
+          {
+            "en": "...a ship with three masts and two funnels.",
+            "zh": "…一艘有3根桅杆和2个烟囱的轮船。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "You can describe as a funnel something that is narrow, or narrow at one end, through which a substance flows and is directed.",
+        "zh": "漏斗状物",
+        "ex": [
+          {
+            "en": "Along the road, funnels of dark grey smoke rose from bombed villages.",
+            "zh": "沿那条公路，暗灰色烟成漏斗状从遭到轰炸的村庄里升起。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If something funnels somewhere or is funnelled there, it is directed through a narrow space. 使经过狭窄空间;",
+        "zh": "经过狭窄空间",
+        "ex": [
+          {
+            "en": "The winds came from the north, across the plains, funnelling down the valley.",
+            "zh": "风从北方吹来，刮过平原，穿过山谷。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 漏斗；漏斗状物；（船、蒸汽机车上的）烟囱",
+      "v. 通过漏斗，穿过狭窄通道；输送，传送（金钱、货物或信息）；（一端逐渐扩大或收缩）形成漏斗状"
+    ]
+  },
+  "wallets": {
+    "w": "wallets",
+    "p": "",
+    "uk": "",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A wallet is a small flat folded case, usually made of leather or plastic, in which you can keep money and credit cards.",
+        "zh": "钱包",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 钱包，皮夹，钱夹（wallet 的复数形式）"
+    ]
+  },
+  "musk’s": {
+    "w": "musk’s",
+    "miss": true
+  },
+  "launches": {
+    "w": "launches",
+    "p": "ˈlɔːntʃɪz",
+    "uk": "ˈlɔːntʃɪz",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To launch a rocket, missile, or satellite means to send it into the air or into space.",
+        "zh": "发射",
+        "ex": [
+          {
+            "en": "NASA plans to launch a satellite to study cosmic rays.",
+            "zh": "美国国家航空航天局计划发射一颗卫星来研究宇宙射线。"
+          }
+        ]
+      },
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Launch is also a noun.",
+        "zh": "发射",
+        "ex": [
+          {
+            "en": "This morning's launch of the space shuttle Columbia has been delayed.",
+            "zh": "定于今天上午哥伦比亚号航天飞机的发射已经被推迟了。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To launch a ship or a boat means to put it into water, often for the first time after it has been built. 使 (新船等)",
+        "zh": "下水",
+        "ex": [
+          {
+            "en": "There was no time to launch the lifeboats because the ferry capsized with such alarming speed.",
+            "zh": "因为渡船倾斜的速度如此之快，根本没有时间把救生艇放下水。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Launch is also a noun.",
+        "zh": "下水",
+        "ex": [
+          {
+            "en": "The launch of a ship was a big occasion.",
+            "zh": "船下水曾是一件大事。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 发射、下水、发布、发起等行为（launch 的复数）；汽艇（launch 的复数）",
+      "v. 发射（launch 的第三人称单数）；使（新船等）下水；发起，推出（活动、产品）；投入（launches into）；（计算机）启动（程序、应用）"
+    ]
+  },
+  "storm": {
+    "w": "storm",
+    "p": "stɔːrm",
+    "uk": "stɔːm",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A storm is very bad weather, with heavy rain, strong winds, and often thunder and lightning.",
+        "zh": "暴风雨",
+        "ex": [
+          {
+            "en": "...the violent storms which whipped the East Coast.",
+            "zh": "…席卷东海岸的猛烈暴风雨。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If something causes a storm, it causes an angry or excited reaction from a large number of people.",
+        "zh": "强烈的反响",
+        "ex": [
+          {
+            "en": "The photos caused a storm when they were first published.",
+            "zh": "那些照片最初出版时引起强烈的反响。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A storm of applause or other noise is a sudden loud amount of it made by an audience or other group of people in reaction to something.",
+        "zh": "暴风雨般的声音",
+        "ex": [
+          {
+            "en": "His speech was greeted with a storm of applause.",
+            "zh": "他的演讲博得暴风雨般的掌声。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you storm into or out of a place, you enter or leave it quickly and noisily, because you are angry.",
+        "zh": "气冲冲地走",
+        "ex": [
+          {
+            "en": "After a bit of an argument, he stormed out.",
+            "zh": "一次小小的争吵之后，他就气冲冲地走出去。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 暴风雨，暴风雪，风暴；（感情或反应的）爆发，迸发；强低气压天气，旋风；暴雨般的飞弹（或打击）；（军队的）强击，猛攻；（防雨雪寒风的）外重窗",
+      "v. 猛烈攻击，突然袭击；气冲冲地走；非常生气地说，怒骂；暴风雨来临；迅速获得成功；（游戏或竞赛中）强有力并且胸有成竹地行动"
+    ]
+  },
+  "investigating": {
+    "w": "investigating",
+    "p": "ɪnˈvestɪɡeɪtɪŋ",
+    "uk": "",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If someone, especially an official, investigates an event, situation, or claim, they try to find out what happened or what is the truth.",
+        "zh": "调查",
+        "ex": [
+          {
+            "en": "They're still investigating the accident.",
+            "zh": "他们还在调查这个事故。"
+          }
+        ]
+      },
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "调查",
+        "zh": "",
+        "ex": [
+          {
+            "en": "He ordered an investigation into the affair.",
+            "zh": "他下令对此事进行调查。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 调查，侦查（某事或某人）；研究，探究（investigate 的现在分词）",
+      "n. 调查，研究（investigate 的动名词）"
+    ]
+  },
+  "spikes": {
+    "w": "spikes",
+    "p": "spaɪks",
+    "uk": "spaɪks",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A spike is a long piece of metal with a sharp point.",
+        "zh": "长金属锥",
+        "ex": [
+          {
+            "en": "...a 15-foot wall topped with iron spikes.",
+            "zh": "…顶上装有长铁锥的15英尺高的墙。"
+          }
+        ]
+      },
+      {
+        "pos": "V",
+        "tip": "动词",
+        "en": "to add alcohol to (a drink) (向饮料中)",
+        "zh": "加酒",
+        "ex": []
+      },
+      {
+        "pos": "V",
+        "tip": "动词",
+        "en": "to hit (a ball) sharply downwards with an overarm motion from the front of one's own court into the opposing court (排球中的)",
+        "zh": "大力扣杀",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 钉鞋（spike 的复数）；尖钉，尖刺；尖峰，激增，峰值；（植物学）穗状花序；（Spikes）人名；斯派克斯",
+      "v. 把……钉牢（spike 的第三人称单数）；刺穿；偷偷给（饮料）加酒；激增，急升；（排球）扣杀"
+    ]
+  },
+  "bottlenecks": {
+    "w": "bottlenecks",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A bottleneck is a place where a road becomes narrow or where it meets another road so that the traffic slows down or stops, often causing traffic jams.",
+        "zh": "道路上的狭窄处",
+        "ex": []
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A bottleneck is a situation that stops a process or activity from progressing.",
+        "zh": "瓶颈",
+        "ex": [
+          {
+            "en": "He pushed everyone full speed ahead until production hit a bottleneck.",
+            "zh": "他敦促每个人全速前进，直到生产遇到瓶颈。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 瓶颈（bottleneck 的复数；指瓶子靠近顶部的细窄部分）；道路变窄或交汇处造成的交通拥堵点；阻碍流程、生产或活动进展的制约因素；（计算机、工程系统等的）性能瓶颈"
+    ]
+  },
+  "cover-ups": {
+    "w": "cover-ups",
+    "p": "",
+    "uk": "",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A cover-up is an attempt to hide a crime or mistake. (对罪行、错误的)",
+        "zh": "掩盖",
+        "ex": [
+          {
+            "en": "General Schwarzkopf denied there'd been any cover-up.",
+            "zh": "施瓦茨科夫将军否认有任何遮掩。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "掩饰",
+      "隐蔽（cover-up 的名词复数）"
+    ]
+  },
+  "green-power": {
+    "w": "green-power",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "绿色能源：利用水力、风力、太阳能或植物或动物废弃物等非化石燃料发电的电力。"
+    ]
+  },
+  "broaden": {
+    "w": "broaden",
+    "p": "ˈbrɔːdn",
+    "uk": "ˈbrɔːdn",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "When something broadens, it becomes wider.",
+        "zh": "变宽",
+        "ex": [
+          {
+            "en": "The trails broadened into roads.",
+            "zh": "小径变宽成大路了。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "When you broaden something such as your experience or popularity, or when it broadens, the number of things or people that it includes becomes greater. 扩宽;",
+        "zh": "开阔",
+        "ex": [
+          {
+            "en": "We must broaden our appeal.",
+            "zh": "我们必须扩大我们的吸引力。"
+          },
+          {
+            "en": "I thought you wanted to broaden your horizons.",
+            "zh": "我以为你想拓宽自己的视野。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 增长（经验、知识等）；变宽，变阔；（使）扩大影响"
+    ]
+  },
+  "liabilities": {
+    "w": "liabilities",
+    "p": "ˌlaɪəˈbɪlətɪz",
+    "uk": "ˌlaɪəˈbɪlətɪz",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If you say that someone or something is a liability, you mean that they cause a lot of problems or embarrassment.",
+        "zh": "累赘",
+        "ex": [
+          {
+            "en": "As the president's prestige continues to fall, they're clearly beginning to consider him a liability.",
+            "zh": "随着总统的威信持续下降，他们显然开始认为他是一个累赘。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A company's or organization's liabilities are the sums of money which it owes.",
+        "zh": "负债",
+        "ex": [
+          {
+            "en": "The company had assets of $138 million and liabilities of $120.5 million.",
+            "zh": "该公司有1.38亿美元资产和1.205亿美元的负债。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （会计）负债，债务（liability 的复数形式）；法律义务，责任；累赘，负担，碍事的人或物"
+    ]
+  },
+  "sheet": {
+    "w": "sheet",
+    "p": "ʃiːt",
+    "uk": "ʃiːt",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A sheet is a large rectangular piece of cotton or other cloth that you sleep on or cover yourself with in a bed. 床单;",
+        "zh": "被单",
+        "ex": [
+          {
+            "en": "Once a week, a maid changes the sheets.",
+            "zh": "女仆每个星期换一次床单。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A sheet of paper is a rectangular piece of paper. (一) 张 (纸)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "...a sheet of newspaper.",
+            "zh": "…一张报纸。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "You can use sheet to refer to a piece of paper which gives information about something. (一份)",
+        "zh": "资料",
+        "ex": [
+          {
+            "en": "...information sheets on each country in the world.",
+            "zh": "…有关世界各国的情报资料。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A sheet of glass, metal, or wood is a large, flat, thin piece of it. (一) 块 (玻璃、金属或木头等)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "...a cracked sheet of glass.",
+            "zh": "…一块裂开的玻璃。"
+          },
+          {
+            "en": "Overhead cranes were lifting giant sheets of steel.",
+            "zh": "高架起重机正吊起一块块巨大的钢材。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 床单，被单；布罩，盖布；纸片，纸张；（Excel 中的）工作表；简要记录，纪要；一整版邮票；（尤指大地区系列地图的一部分的）一张地图；薄板，薄片；（冰或水的）一大片；（雨或火）一大片；拉帆绳，帆脚索；敞舱船的首尾区域",
+      "v. （用布）盖上，裹上；把（帆）扣紧（或放松）；（雨）倾盆（或瓢泼）而下",
+      "【名】 （Sheet）（英）希特（人名）"
+    ]
+  },
+  "outgoing": {
+    "w": "outgoing",
+    "p": "ˈaʊtɡoʊɪŋ",
+    "uk": "ˈaʊtɡəʊɪŋ",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Outgoing things such as planes, mail, and passengers are leaving or being sent somewhere.",
+        "zh": "往外去的",
+        "ex": [
+          {
+            "en": "All outgoing flights were grounded.",
+            "zh": "所有的离港航班都停飞了。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Someone who is outgoing is very friendly and likes meeting and talking to people. 友好的;",
+        "zh": "喜欢交际的",
+        "ex": [
+          {
+            "en": "She's very outgoing.",
+            "zh": "她非常友好。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "You use outgoing to describe a person in charge of something who is soon going to leave that position.",
+        "zh": "行将离职的",
+        "ex": [
+          {
+            "en": "...the outgoing director of the International Folk Festival.",
+            "zh": "…即将卸任的国际民俗节负责人。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 爱交际的，外向的；即将离职的；往外去的，离去的",
+      "n. 外出，离开物；日常支出，开销（outgoings）",
+      "v. 超过，优于（outgo 的现在分词形式）"
+    ]
+  },
+  "succeeds": {
+    "w": "succeeds",
+    "p": "",
+    "uk": "",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you succeed in doing something, you manage to do it. (某人在做某事上)",
+        "zh": "成功",
+        "ex": [
+          {
+            "en": "We have already succeeded in working out ground rules with the Department of Defense.",
+            "zh": "我们已和国防部成功地制定出了基本原则。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If something succeeds, it works in a satisfactory way or has the result that is intended. (某事物)",
+        "zh": "成功",
+        "ex": [
+          {
+            "en": "The talks can succeed if both sides are flexible and serious.",
+            "zh": "如果双方都灵活并且认真，这些会谈就能成功。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "Someone who succeeds gains a high position in what they do, for example in business or politics. (某人在商业、政治等方面)",
+        "zh": "成功",
+        "ex": [
+          {
+            "en": "...the skills and qualities needed to succeed in small and medium-sized businesses.",
+            "zh": "…在中小企业中要成功所需的技术和素质。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you succeed another person, you are the next person to have their job or position.",
+        "zh": "接替",
+        "ex": [
+          {
+            "en": "David Rowland is almost certain to succeed him as chairman on January 1.",
+            "zh": "戴维·罗兰几乎肯定会在1月1日接替他当主席。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. succeed 的第三人称单数形式：成功，达到预期目标；接替，继任；继承（职位、王位、头衔等）；随后发生，接在…之后（常用 be succeeded by）"
+    ]
+  },
+  "underscores": {
+    "w": "underscores",
+    "p": "",
+    "uk": "",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If something such as an action or an event underscores another, it draws attention to the other thing and emphasizes its importance. 突出显示;",
+        "zh": "强调",
+        "ex": [
+          {
+            "en": "The Labour Department figures underscore the shaky state of the economic recovery.",
+            "zh": "劳工部的数字突出显示了经济复苏的不稳定。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you underscore something such as a word or a sentence, you draw a line underneath it in order to make people notice it or give it extra importance.",
+        "zh": "在…下面划线",
+        "ex": [
+          {
+            "en": "He heavily underscored his note to Shelley.",
+            "zh": "他在写给谢利的短笺下重重地划了线。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 下划线“_”（underscore 的复数）",
+      "v. 强调，突出显示；在……的下面划线（underscore 的第三人称单数）"
+    ]
+  },
+  "difficulty": {
+    "w": "difficulty",
+    "p": "ˈdɪfɪkəlti",
+    "uk": "ˈdɪfɪkəlti",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A difficulty is a problem.",
+        "zh": "难题",
+        "ex": [
+          {
+            "en": "...the difficulty of getting accurate information.",
+            "zh": "…获得准确信息的困难。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If you have difficulty doing something, you are not able to do it easily.",
+        "zh": "困难",
+        "ex": [
+          {
+            "en": "Do you have difficulty getting up?",
+            "zh": "你起床有困难吗？"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If someone or something is in difficulty, they are having a lot of problems.",
+        "zh": "在困境中",
+        "ex": [
+          {
+            "en": "The city's film industry is in difficulty.",
+            "zh": "该市的电影业举步维艰。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 难题，困难"
+    ]
+  },
+  "whoever": {
+    "w": "whoever",
+    "p": "huːˈevər",
+    "uk": "huːˈevə(r)",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "CONJ",
+        "tip": "连词",
+        "en": "You use whoever to refer to someone when their identity is not yet known. 无论谁 (表示不确切知道是谁)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Whoever did this will sooner or later be caught and will be punished.",
+            "zh": "无论是谁干的，迟早都会被抓住并被惩罚。"
+          },
+          {
+            "en": "Whoever wins the election is going to have a tough job getting the economy back on its feet.",
+            "zh": "无论谁在选举中取胜都将面临使经济复苏的艰巨任务。"
+          }
+        ]
+      },
+      {
+        "pos": "CONJ",
+        "tip": "连词",
+        "en": "You use whoever to indicate that the actual identity of the person who does something will not affect a situation. 无论谁 (表示做某件事的人的身份无关紧要)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "You can have whoever you like to visit you.",
+            "zh": "你可以让任何你想见的人拜访你。"
+          }
+        ]
+      },
+      {
+        "pos": "QUEST",
+        "tip": "疑问词",
+        "en": "You use whoever in questions as an emphatic way of saying \"who,\" usually when you are surprised about something. 究竟谁 (用于疑问句中，是who的强调形式,通常表示对某事感到惊讶)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Whoever thought up that joke?",
+            "zh": "究竟是谁想出那个笑话的？"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "pron. 无论谁；任何人",
+      "n. 《爱谁谁》（电影名）"
+    ]
+  },
+  "fiction": {
+    "w": "fiction",
+    "p": "ˈfɪkʃn; ˈfɪkʃən",
+    "uk": "ˈfɪkʃn",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Fiction refers to books and stories about imaginary people and events, rather than books about real people or events.",
+        "zh": "小说",
+        "ex": [
+          {
+            "en": "Immigrant tales have always been popular themes in fiction.",
+            "zh": "移民故事一直是小说的流行主题。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "A statement or account that is fiction is not true.",
+        "zh": "虚构",
+        "ex": [
+          {
+            "en": "The truth or fiction of this story has never been truly determined.",
+            "zh": "这个故事是真实还是虚构，一直没有定论。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If something is a fiction, it is not true, although people sometimes pretend that it is true.",
+        "zh": "假象",
+        "ex": [
+          {
+            "en": "Total recycling is a fiction.",
+            "zh": "完全回收利用是假象。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 小说；虚构的事，谎言；杜撰，编造"
+    ]
+  },
+  "biography": {
+    "w": "biography",
+    "p": "baɪˈɑːɡrəfi",
+    "uk": "baɪˈɒɡrəfi",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A biography of someone is an account of their life, written by someone else.",
+        "zh": "传记",
+        "ex": [
+          {
+            "en": "...recent biographies of Stalin.",
+            "zh": "…近年的斯大林传记。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Biography is the branch of literature which deals with accounts of people's lives.",
+        "zh": "传记文学",
+        "ex": [
+          {
+            "en": "...a volume of biography and criticism.",
+            "zh": "…一册传记文学与评论。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 传记，传记文学；生平"
+    ]
+  },
+  "topples": {
+    "w": "topples",
+    "p": "",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If someone or something topples somewhere or if you topple them, they become unsteady or unstable and fall over.",
+        "zh": "倒下",
+        "ex": [
+          {
+            "en": "He just released his hold and toppled slowly backwards.",
+            "zh": "他就松手，慢慢地向后倒下了。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASAL VERB",
+        "tip": "动词词组",
+        "en": "Topple over means the same as . 同(topple)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The tree is so badly damaged they are worried it might topple over.",
+            "zh": "这棵树损伤非常严重以至于他们担心它会倒下。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To topple a government or leader, especially one that is not elected by the people, means to cause them to lose power.",
+        "zh": "推翻",
+        "ex": [
+          {
+            "en": "...the revolution which toppled the regime.",
+            "zh": "…推翻了该政权的革命。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v．倾覆，推翻：使某物失去平衡而倒下或翻转。"
+    ]
+  },
+  "cowardly": {
+    "w": "cowardly",
+    "p": "ˈkaʊərdli",
+    "uk": "ˈkaʊədli",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you describe someone as cowardly, you disapprove of them because they are easily frightened and avoid doing dangerous and difficult things. 胆小的;",
+        "zh": "怯懦的",
+        "ex": [
+          {
+            "en": "I was too cowardly to complain.",
+            "zh": "我胆小得都不敢抱怨。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 怯懦的，胆小的；恃强凌弱的",
+      "adv. 胆怯地，怯懦地"
+    ]
+  },
+  "scavengers": {
+    "w": "scavengers",
+    "p": "ˈskævɪndʒər",
+    "uk": "ˈskævɪndʒə(r)",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 食腐动物；清道夫；[助剂] 清除剂；拾荒者"
+    ]
+  },
+  "myths": {
+    "w": "myths",
+    "p": "mɪθs",
+    "uk": "mɪθs",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "A myth is a well-known story which was made up in the past to explain natural events or to justify religious beliefs or social customs.",
+        "zh": "神话",
+        "ex": [
+          {
+            "en": "There is a famous Greek myth in which Icarus flew too near to the Sun.",
+            "zh": "一个著名的希腊神话中说，伊卡洛斯飞得离太阳太近了。"
+          }
+        ]
+      },
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "If you describe a belief or explanation as a myth, you mean that many people believe it but it is actually untrue.",
+        "zh": "谬见",
+        "ex": [
+          {
+            "en": "Contrary to the popular myth, women are not reckless spendthrifts.",
+            "zh": "与盛行的谬见相反，女人们并非挥霍无度。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. myth 的复数：神话；谬见，迷思"
+    ]
+  },
+  "hunters": {
+    "w": "hunters",
+    "p": "ˈhʌntərz",
+    "uk": "ˈhʌntəz",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A hunter is a person who hunts wild animals for food or as a sport.",
+        "zh": "猎人",
+        "ex": [
+          {
+            "en": "The hunters stalked their prey.",
+            "zh": "猎人们隐伏跟踪猎物。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "People who are searching for things of a particular kind are often referred to as hunters.",
+        "zh": "搜寻者",
+        "ex": [
+          {
+            "en": "...job-hunters.",
+            "zh": "…求职者。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 猎人，狩猎者（hunter 的复数）；搜寻者，追寻者（常用于 bargain hunters、treasure hunters、job hunters 等复合词）"
+    ]
   }
 }
