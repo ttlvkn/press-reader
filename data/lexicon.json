@@ -257330,5 +257330,750 @@
     "d": [
       "n. 贡献，促成作用；捐款，捐助；（保险金、养老金等的）定期缴款；稿件，投稿"
     ]
+  },
+  "ceasefires": {
+    "w": "ceasefires",
+    "p": "ˈsiːsfaɪr",
+    "uk": "ˈsiːsfaɪə(r)",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A ceasefire is an arrangement in which countries or groups of people that are fighting each other agree to stop fighting. 停火;",
+        "zh": "休战",
+        "ex": [
+          {
+            "en": "They have agreed to a ceasefire after three years of conflict.",
+            "zh": "他们在3年冲突之后同意停火。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 停火（停战）协议；停火命令，停火信号"
+    ]
+  },
+  "merging": {
+    "w": "merging",
+    "p": "ˈmɜːrdʒɪŋ",
+    "uk": "ˈmɜːdʒɪŋ",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-RECIP",
+        "tip": "相互动词",
+        "en": "If one thing merges with another, or is merged with another, they combine or come together to make one whole thing. You can also say that two things merge, or are merged. 使合并;",
+        "zh": "合并",
+        "ex": [
+          {
+            "en": "Bank of America merged with a rival bank.",
+            "zh": "美国银行和一家竞争银行合并了。"
+          },
+          {
+            "en": "The rivers merge just north of a vital irrigation system.",
+            "zh": "这些河流在一个重要的灌溉系统的北部汇合了。"
+          }
+        ]
+      },
+      {
+        "pos": "V-RECIP",
+        "tip": "相互动词",
+        "en": "If one sound, colour, or object merges into another, the first changes so gradually into the second that you do not notice the change.",
+        "zh": "融入",
+        "ex": [
+          {
+            "en": "Like a chameleon, he could merge unobtrusively into the background.",
+            "zh": "他像变色龙一样，可以不引人注意地融入背景之中。"
+          },
+          {
+            "en": "His features merged with the darkness.",
+            "zh": "他的面容融入了黑暗中。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. （使）合并；融入，融合（merge 的现在分词，常与 into/with 连用）",
+      "n. 合并；汇合",
+      "adj. 合并的；汇合的（多作定语）"
+    ]
+  },
+  "admits": {
+    "w": "admits",
+    "p": "ədˈmɪts",
+    "uk": "ədˈmɪts",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you admit that something bad, unpleasant, or embarrassing is true, you agree, often unwillingly, that it is true. 承认 (不好、不快或尴尬的事实)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "I am willing to admit that I do make mistakes.",
+            "zh": "我愿意承认我确实会犯错误。"
+          },
+          {
+            "en": "Up to two thirds of 14 to 16 year olds admit to buying alcohol illegally.",
+            "zh": "14至16岁的少年中有多达2/3的少年承认非法买过酒。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone is admitted to a hospital, they are taken into the hospital for treatment and kept there until they are well enough to go home. 接收 (入院)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "She was admitted to the hospital with a soaring temperature.",
+            "zh": "她因高烧被接收入院。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone is admitted to an organization or group, they are allowed to join it. 接收 (加入)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "He was admitted to the Académie Culinaire de France.",
+            "zh": "他被接收加入法国厨艺学会。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To admit someone to a place means to allow them to enter it.",
+        "zh": "准许进入",
+        "ex": [
+          {
+            "en": "Embassy security personnel refused to admit him or his wife.",
+            "zh": "使馆保安人员拒绝让他或他的妻子进入。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. （admit 的第三人称单数）（勉强）承认，招认，招供；准许进入（某处）；接纳，接收（入学、加入组织等）；收治（入院）；（正式）admit of：容许，有…的可能"
+    ]
+  },
+  "unsafe": {
+    "w": "unsafe",
+    "p": "ʌnˈseɪf",
+    "uk": "ʌnˈseɪf",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If a building, machine, activity, or area is unsafe, it is dangerous.",
+        "zh": "危险的",
+        "ex": [
+          {
+            "en": "Critics claim the trucks are unsafe.",
+            "zh": "批评者声称这些卡车很危险。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you are unsafe, you are in danger of being harmed.",
+        "zh": "不安全的",
+        "ex": [
+          {
+            "en": "In the larger neighbourhood, I felt very unsafe.",
+            "zh": "在较大的街区，我感到非常不安全。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 不安全的，危险的；（指人）不安稳的，无安全感的"
+    ]
+  },
+  "chatbots": {
+    "w": "chatbots",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 聊天机器人（一种能模拟人类对话、自动交流的计算机程序，chatbot 的复数）"
+    ]
+  },
+  "reverted": {
+    "w": "reverted",
+    "p": "rɪˈvɜːrtɪd",
+    "uk": "rɪˈvɜːtɪd",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "When people or things revert to a previous state, system, or type of behaviour, they go back to it. 恢复 (先前的状态、制度或行为)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Jackson said her boss became increasingly depressed and reverted to smoking heavily.",
+            "zh": "杰克逊说她的老板变得越来越抑郁，又重新大量吸烟了。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "When someone reverts to a previous topic, they start talking or thinking about it again. 重回 (先前的话题)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "In the car she reverted to the subject uppermost in her mind. \"You know, I really believe what Grandma told you.\"",
+            "zh": "在车里她又提起了她头脑里最重要的话题：“你知道，我确实相信奶奶告诉你的那些事。”"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If property, rights, or money revert to someone, they become that person's again after someone else has had them for a period of time.",
+        "zh": "归还",
+        "ex": [
+          {
+            "en": "When the lease ends, the property reverts to the owner.",
+            "zh": "租约到期后，房屋归还业主。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. revert 的过去式和过去分词（常与 to 连用）：回复，恢复，回到（先前的状态、制度或行为等）；重回（先前话题）；（法律）（财产、权利、金钱等）归还（原主）"
+    ]
+  },
+  "resisted": {
+    "w": "resisted",
+    "p": "rɪˈzɪstɪd",
+    "uk": "rɪˈzɪstɪd",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you resist something such as a change, you refuse to accept it and try to prevent it.",
+        "zh": "抵制",
+        "ex": [
+          {
+            "en": "They resisted our attempts to modernize the distribution of books.",
+            "zh": "他们抵制我们将书籍发行现代化的努力。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you resist someone or resist an attack by them, you fight back against them.",
+        "zh": "反抗",
+        "ex": [
+          {
+            "en": "The man was shot outside his house as he tried to resist arrest.",
+            "zh": "那个男人因为试图拒捕在他住宅外被击中。"
+          },
+          {
+            "en": "When she attempted to cut his nails he resisted.",
+            "zh": "当她试图给他剪指甲时，他反抗了。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you resist doing something, or resist the temptation to do it, you stop yourself from doing it although you would like to do it.",
+        "zh": "抗拒",
+        "ex": [
+          {
+            "en": "Congress should resist the temptation to try quick economic fixes.",
+            "zh": "国会应该抗拒尝试快速经济调整的诱惑。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone or something resists damage of some kind, they are not damaged.",
+        "zh": "抵抗住",
+        "ex": [
+          {
+            "en": "...bodies trained and toughened to resist the cold.",
+            "zh": "…经过锻炼和强化能抵抗寒冷的身体。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 阻挡，抵制；抵抗，回击；忍住，抗拒（诱惑）；耐得住，抵挡（resist 的过去式和过去分词）"
+    ]
+  },
+  "readiness": {
+    "w": "readiness",
+    "p": "ˈredinəs; ˈredɪnɪs",
+    "uk": "ˈredinəs; ˈredinɪs",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If someone is very willing to do something, you can talk about their readiness to do it.",
+        "zh": "乐意",
+        "ex": [
+          {
+            "en": "...their readiness to co-operate with the new U.S. envoy.",
+            "zh": "…他们乐意与美国的新特使合作。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If you do something in readiness for a future event, you do it so that you are prepared for that event.",
+        "zh": "准备就绪",
+        "ex": [
+          {
+            "en": "Security tightened in the capital in readiness for the president's arrival.",
+            "zh": "首都的安全加强了,为总统的到来做好了准备。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 准备就绪状态；愿意，乐意；快，迅捷"
+    ]
+  },
+  "exclusion": {
+    "w": "exclusion",
+    "p": "ɪkˈskluːʒn",
+    "uk": "ɪkˈskluːʒn",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "The exclusion of something is the act of deliberately not using, allowing, or considering it. 故意不用;",
+        "zh": "故意不考虑",
+        "ex": [
+          {
+            "en": "It calls for the exclusion of all commercial lending institutions from the college loan programme.",
+            "zh": "这要求大学贷款项目不考虑所有商业贷款机构。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Exclusion is the act of preventing someone from entering a place or taking part in an activity.",
+        "zh": "排斥",
+        "ex": [
+          {
+            "en": "...women's exclusion from political power.",
+            "zh": "…政治权力对妇女的排斥。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you do one thing to the exclusion of something else, you only do the first thing and do not do the second thing at all.",
+        "zh": "抛开…",
+        "ex": [
+          {
+            "en": "Diane had dedicated her life to caring for him to the exclusion of all else.",
+            "zh": "黛安娜曾抛开其他一切，来一心一意地照顾他。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 排斥，排除在外；被排除在外的人（或事物）；认为不可能；（合约中的）除外事项；开除学籍"
+    ]
+  },
+  "catherine": {
+    "w": "catherine",
+    "p": "ˈkæθrɪn",
+    "uk": "ˈkæθ(ə)rɪn",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 凯瑟琳（女子名）"
+    ]
+  },
+  "pollard": {
+    "w": "pollard",
+    "p": "ˈpɑːlərd",
+    "uk": "ˈpɒləd",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "an animal, such as a sheep or deer, that has either shed its horns or antlers or has had them removed",
+        "zh": "去角动物",
+        "ex": []
+      },
+      {
+        "pos": "V",
+        "tip": "动词",
+        "en": "to convert into a pollard; poll 使...",
+        "zh": "化为无角动物",
+        "ex": []
+      }
+    ],
+    "d": [
+      "vt. 将……截角；将……去梢",
+      "n. 截去树梢的树；角被割下的动物",
+      "【名】 （Pollard）人名；（西）波利亚德；（英）波拉德"
+    ]
+  },
+  "gifts": {
+    "w": "gifts",
+    "p": "ɡɪfts",
+    "uk": "ɡɪfts",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A gift is something that you give someone as a present.",
+        "zh": "礼物",
+        "ex": [
+          {
+            "en": "...a gift of $50.00.",
+            "zh": "…一件$50.00的礼物。"
+          },
+          {
+            "en": "They believed the unborn child was a gift from God.",
+            "zh": "他们相信那个尚未出生的孩子就是上帝赐予的一份礼物。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If someone has a gift for doing something, they have a natural ability for doing it.",
+        "zh": "天赋",
+        "ex": [
+          {
+            "en": "As a youth he discovered a gift for teaching.",
+            "zh": "年轻的时候他就发现了自己教书的天赋。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 礼品，礼物，赠品；天赋，才能（gift 的复数形式）",
+      "v. 赠送，赐予，给与（gift 的第三人称单数形式）"
+    ]
+  },
+  "morewedge": {
+    "w": "morewedge",
+    "miss": true
+  },
+  "carey": {
+    "w": "carey",
+    "p": "ˈkeri",
+    "uk": "ˈkeəri",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 凯里（等于 Cary）"
+    ]
+  },
+  "libraries": {
+    "w": "libraries",
+    "p": "",
+    "uk": "",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A public library is a building where things such as books, newspapers, videos, and music are kept for people to read, use, or borrow.",
+        "zh": "图书馆",
+        "ex": [
+          {
+            "en": "...the local library.",
+            "zh": "…当地的图书馆。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A private library is a collection of things such as books or music, that is normally only used with the permission of the owner.",
+        "zh": "收藏品",
+        "ex": [
+          {
+            "en": "The company owns a very diverse library of Arabic music.",
+            "zh": "公司收藏有多种多样的阿拉伯音乐。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A library is a public building or a room, for example in a school or hospital, where things such as books, newspapers, videos, and music are kept for people to read, use, or borrow. 图书馆;",
+        "zh": "图书室",
+        "ex": []
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "In some large houses the library is the room where most of the books are kept.",
+        "zh": "书房",
+        "ex": [
+          {
+            "en": "Guests were rarely entertained in the library.",
+            "zh": "很少会在书房招待客人。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. library 的复数：图书馆，图书室；藏书，成套收藏的图书、音乐等资料；（计算机）库，程序库，函数库"
+    ]
+  },
+  "trawl": {
+    "w": "trawl",
+    "p": "trɔːl",
+    "uk": "trɔːl",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you trawl through a large number of similar things, you search through them looking for something that you want or something that is suitable for a particular purpose.",
+        "zh": "搜索",
+        "ex": [
+          {
+            "en": "A team of officers is trawling through the records of thousands of petty thieves.",
+            "zh": "一队警察正在数千名小偷的记录中搜索。"
+          },
+          {
+            "en": "Petra trawled the aisles of the Europa supermarket.",
+            "zh": "佩特拉搜索了欧罗巴超市的各个通道。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "When fishermen trawl for fish, they pull a wide net behind their ship in order to catch fish. 用拖网捕 (鱼);",
+        "zh": "拖网捕鱼",
+        "ex": [
+          {
+            "en": "They had seen him trawling and therefore knew that there were fish.",
+            "zh": "他们看见他正用拖网捕鱼，因此他们知道那里有鱼。"
+          },
+          {
+            "en": "She would walk on to the beach and watch the night fishermen trawl the shallow waters.",
+            "zh": "她会步行到海滩去看夜间工作的渔民在浅水中拖网捕鱼。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 用拖网捕鱼；查阅（资料），网罗（人或物）；彻底搜查；（在水等液体中）拖，拽",
+      "n. 拖网；（在大量文件中）搜寻；彻底搜查；用拖网捕鱼；排钩"
+    ]
+  },
+  "archives": {
+    "w": "archives",
+    "p": "ˈɑːrkaɪvz",
+    "uk": "ˈɑːkaɪvz",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Archives are a collection of documents and records that contain historical information. You can also use archives to refer to the place where archives are stored. 档案;",
+        "zh": "档案馆",
+        "ex": [
+          {
+            "en": "...the State Library's archives.",
+            "zh": "…国立图书馆的档案。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Archive material is information that comes from archives.",
+        "zh": "记入档案的",
+        "ex": [
+          {
+            "en": "...archive material.",
+            "zh": "…档案资料。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you archive material such as documents or data, you store it in an archive.",
+        "zh": "把…存档",
+        "ex": [
+          {
+            "en": "The system will archive the information so agencies can review it in detail.",
+            "zh": "该系统会将该信息存档，以便各代理机构能对其详细审阅。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 存档材料，档案；档案室，档案馆（archive 的复数）",
+      "v. 把……存档，把……归档（archive 的第三人称单数）"
+    ]
+  },
+  "harvesters": {
+    "w": "harvesters",
+    "p": "ˈhɑːrvɪstər",
+    "uk": "ˈhɑːvɪstə(r); ˈhɑːvəstə",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A harvester is a machine which cuts and often collects crops such as wheat, corn, or vegetables.",
+        "zh": "收割机",
+        "ex": []
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "You can refer to a person who cuts, picks, or gathers crops as a harvester.",
+        "zh": "收割者",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 收割机，收获机；收获者，收割者；（非农业或技术语境）采集器，收集装置"
+    ]
+  },
+  "lethality": {
+    "w": "lethality",
+    "p": "ˌliˈθælɪti",
+    "uk": "liːˈθælɪti",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 致命性，致死性，杀伤力；毁坏性"
+    ]
+  },
+  "fortification": {
+    "w": "fortification",
+    "p": "ˌfɔːrtɪfɪˈkeɪʃn; ˌfɔːrtəfəˈkeɪʃən",
+    "uk": "ˌfɔːtɪfɪˈkeɪʃn",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Fortifications are buildings, walls, or ditches that are built to protect a place and make it more difficult to attack.",
+        "zh": "防御工事",
+        "ex": [
+          {
+            "en": "The government has started building fortifications along its eastern border.",
+            "zh": "政府已经开展了沿东部边境建造防御工事的工程。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 碉堡，防御工事；强化，设防"
+    ]
+  },
+  "baltic": {
+    "w": "baltic",
+    "p": "ˈbɔːltɪk",
+    "uk": "ˈbɔːltɪk",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "denoting or relating to the Baltic Sea or the Baltic States 波罗的海的;",
+        "zh": "波罗的海诸国的",
+        "ex": []
+      },
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "a branch of the Indo-European family of languages consisting of Lithuanian, Latvian, and Old Prussian",
+        "zh": "波罗的语",
+        "ex": []
+      }
+    ],
+    "d": [
+      "adj. 波罗的海的；波罗的海诸国的",
+      "n. 波罗的海；（语言学）波罗的语族"
+    ]
+  },
+  "aggression": {
+    "w": "aggression",
+    "p": "əˈɡreʃn",
+    "uk": "əˈɡreʃn",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Aggression is a quality of anger and determination that makes you ready to attack other people.",
+        "zh": "攻击性",
+        "ex": [
+          {
+            "en": "Aggression is by no means a male-only trait.",
+            "zh": "攻击性决不是男性独有的特征。"
+          }
+        ]
+      },
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Aggression is violent and attacking behaviour.",
+        "zh": "攻击",
+        "ex": [
+          {
+            "en": "...the threat of massive military aggression.",
+            "zh": "…大规模军事攻击的威胁。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 好斗性，攻击性；侵略，侵犯，挑衅"
+    ]
   }
 }
