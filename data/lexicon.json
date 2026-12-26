@@ -258075,5 +258075,1360 @@
     "d": [
       "n. 好斗性，攻击性；侵略，侵犯，挑衅"
     ]
+  },
+  "flank": {
+    "w": "flank",
+    "p": "flæŋk",
+    "uk": "flæŋk",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An animal's flank is its side, between the ribs and the hip. (动物肋骨和臀部间的)",
+        "zh": "胁腹",
+        "ex": [
+          {
+            "en": "He put his hand on the dog's flank.",
+            "zh": "他把手放在狗的胁腹上。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A flank of an army or navy force is one side of it when it is organized for battle. (军队的)",
+        "zh": "侧翼",
+        "ex": [
+          {
+            "en": "The assault element, led by Captain Ramirez, opened up from their right flank.",
+            "zh": "拉米雷斯上尉率领的突击队从他们的右翼开火。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The side of anything large can be referred to as its flank. (大型物体的)",
+        "zh": "侧面",
+        "ex": [
+          {
+            "en": "They continued along the flank of the mountain.",
+            "zh": "他们沿着山的侧面继续前进。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If something is flanked by things, it has them on both sides of it, or sometimes on one side of it.",
+        "zh": "两侧有",
+        "ex": [
+          {
+            "en": "The altar was flanked by two Christmas trees.",
+            "zh": "圣坛的两侧有两棵圣诞树。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 胁腹；（军队或球队的）翼侧，侧面；（大型物体的）一侧，一边",
+      "v. 侧面有；位于……的两侧；侧攻",
+      "【名】 （Flank）（法）弗朗克，（瑞典、匈）弗兰克（人名）"
+    ]
+  },
+  "strengthen’": {
+    "w": "strengthen’",
+    "miss": true
+  },
+  "alliance’s": {
+    "w": "alliance’s",
+    "miss": true
+  },
+  "wreaked": {
+    "w": "wreaked",
+    "p": "riːkt",
+    "uk": "riːkt",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "Something or someone that wreaks havoc or destruction causes a great amount of disorder or damage. 造成 (混乱或严重破坏)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Violent storms wreaked havoc on the French Riviera, leaving three people dead and dozens injured.",
+            "zh": "强风暴对法国里维埃拉造成严重破坏，致使3人死亡、数十人受伤。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 造成（巨大的破坏或伤害）；施行（报复）（wreak 的过去式和过去分词）"
+    ]
+  },
+  "coasts": {
+    "w": "coasts",
+    "p": "koʊsts",
+    "uk": "kəʊsts",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The coast is an area of land that is next to the sea.",
+        "zh": "海岸",
+        "ex": [
+          {
+            "en": "Campsites are usually situated along the coast, close to beaches.",
+            "zh": "宿营地通常都在海岸边，靠近沙滩的地方。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If a vehicle coasts somewhere, it continues to move there with the motor switched off, or without being pushed or pedalled. (车辆的)",
+        "zh": "惯性滑行",
+        "ex": [
+          {
+            "en": "He pushed in the clutch and coasted to a halt.",
+            "zh": "他踩下离合器，滑行了一会儿便停下来了。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （海洋）海岸；海滨（coast 的复数）",
+      "v. 靠惯性滑行；顺势前进（coast 的第三人称单数）"
+    ]
+  },
+  "clint": {
+    "w": "clint",
+    "p": "klɪnt",
+    "uk": "klɪnt",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "a section of a limestone pavement separated from adjacent sections by solution fissures",
+        "zh": "石灰岩参差面",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. （地质）石芽，石灰岩岩脊（指石灰岩参差面上被溶蚀裂隙分隔的高起岩块）"
+    ]
+  },
+  "dirty": {
+    "w": "dirty",
+    "p": "ˈdɜːrti",
+    "uk": "ˈdɜːti",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If something is dirty, it is marked or covered with stains, spots, or mud, and needs to be cleaned.",
+        "zh": "肮脏的",
+        "ex": [
+          {
+            "en": "She still did not like the woman who had dirty fingernails.",
+            "zh": "她仍然不喜欢那个手指甲很脏的女人。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you describe an action as dirty, you disapprove of it and consider it unfair, immoral, or dishonest.",
+        "zh": "卑鄙的",
+        "ex": [
+          {
+            "en": "The gunman had been hired by a rival Mafia family to do the dirty deed.",
+            "zh": "该杀手被敌对的黑手党家族雇来干这件卑鄙的勾当。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "Dirty is also an adverb.",
+        "zh": "卑鄙地",
+        "ex": [
+          {
+            "en": "Jim Browne is the kind of fellow who can fight dirty, but make you like it.",
+            "zh": "吉姆·布朗是那种可以卑鄙地和人争斗，却又能让你喜欢他的那种人。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you describe something such as a joke, a book, or someone's language as dirty, you mean that it refers to sex in a way that some people find offensive.",
+        "zh": "下流的",
+        "ex": [
+          {
+            "en": "He laughed at their dirty jokes and sang their raucous ballads.",
+            "zh": "他听了他们的黄色笑话而发笑，又唱着他们吵闹的民谣。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 肮脏的；下流的；卑鄙的，不诚实的；暗淡的；吸毒的",
+      "v. 弄脏，使变脏；变脏",
+      "adv. 很，非常；卑鄙地，不诚实地"
+    ]
+  },
+  "queries": {
+    "w": "queries",
+    "p": "ˈkwɪriz",
+    "uk": "ˈkwɪəriz",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A query is a question, especially one that you ask an organization, publication, or expert.",
+        "zh": "疑问",
+        "ex": [
+          {
+            "en": "If you have any queries about this insurance, please contact our call centre.",
+            "zh": "如果你对此项保险有任何疑问，请联系我们的呼叫中心。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you query something, you check it by asking about it because you are not sure if it is correct.",
+        "zh": "对…提出疑问",
+        "ex": [
+          {
+            "en": "It's got a number you can call to query your bill.",
+            "zh": "你可以拨打一个号码，对账单提出质疑。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To query means to ask a question.",
+        "zh": "询问",
+        "ex": [
+          {
+            "en": "\"Is there something else?\" Ray queried as Helen stopped speaking.",
+            "zh": "海伦话音刚落，雷便问道：“还有别的什么吗？”"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 问题，疑问，怀疑；（计）查询；问号（query 的复数形式）",
+      "v. 询问，质询；（计）查询（query 的第三人称单数形式）"
+    ]
+  },
+  "donation": {
+    "w": "donation",
+    "p": "doʊˈneɪʃn",
+    "uk": "dəʊˈneɪʃn",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A donation is something which someone gives to a charity or other organization.",
+        "zh": "捐赠物",
+        "ex": [
+          {
+            "en": "Employees make regular donations to charity.",
+            "zh": "员工们定期向慈善机构捐赠物品。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 捐赠物，捐赠，赠送"
+    ]
+  },
+  "nominative": {
+    "w": "nominative",
+    "p": "ˈnɑːmɪnətɪv; ˈnɑːmənətɪv",
+    "uk": "ˈnɒmɪnətɪv; ˈnɒmənətɪv",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "In the grammar of some languages, the nominative or the nominative case is the case used for a noun when it is the subject of a verb. Compare .",
+        "zh": "主格",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 主格",
+      "adj. 主格的；记名的；被提名的"
+    ]
+  },
+  "wayward": {
+    "w": "wayward",
+    "p": "ˈweɪwərd",
+    "uk": "ˈweɪwəd",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you describe a person or their behaviour as wayward, you mean that they behave in a selfish, bad, or unpredictable way, and are difficult to control.",
+        "zh": "任性的",
+        "ex": [
+          {
+            "en": "...wayward children with a history of severe emotional problems.",
+            "zh": "…曾出现过严重情感问题的任性的孩子们。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. （指人或其行为）任性的，刚愎的；（指路线、过程、运动等）不规则的，偏离常轨的"
+    ]
+  },
+  "determinism": {
+    "w": "determinism",
+    "p": "dɪˈtɜːrmɪnɪzəm",
+    "uk": "dɪˈtɜːmɪnɪzəm",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Determinism is the belief that all actions and events result from other actions, events, or situations, so people cannot in fact choose what to do.",
+        "zh": "决定论",
+        "ex": [
+          {
+            "en": "I don't believe in historical determinism.",
+            "zh": "我不相信历史决定论。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 决定论（认为一切事件和行动皆由先前原因或条件必然导致，通常被认为否定自由意志）；（科学技术）确定性（系统行为完全由其初始状态和输入决定的性质）"
+    ]
+  },
+  "seem": {
+    "w": "seem",
+    "p": "siːm",
+    "uk": "siːm",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-LINK",
+        "tip": "连系动词",
+        "en": "You use seem to say that someone or something gives the impression of having a particular quality, or of happening in the way you describe. 似乎;",
+        "zh": "看起来",
+        "ex": [
+          {
+            "en": "The explosions seemed quite close by.",
+            "zh": "爆炸似乎就在近旁。"
+          },
+          {
+            "en": "To everyone who knew them, they seemed an ideal couple.",
+            "zh": "在每个认识他们的人看来，他们似乎是一对佳偶。"
+          }
+        ]
+      },
+      {
+        "pos": "V-LINK",
+        "tip": "连系动词",
+        "en": "You use seem when you are describing your own feelings or thoughts, or describing something that has happened to you, in order to make your statement less forceful.",
+        "zh": "感觉好像",
+        "ex": [
+          {
+            "en": "I seem to have lost all my self-confidence.",
+            "zh": "我好像已经丧失了所有的自信。"
+          },
+          {
+            "en": "I seem to remember giving you very precise instructions.",
+            "zh": "我好像记得曾给过你非常明确的指示。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you say that you cannot seem or could not seem to do something, you mean that you have tried to do it and were unable to.",
+        "zh": "好像总是不能",
+        "ex": [
+          {
+            "en": "No matter how hard I try I cannot seem to catch up on all the bills.",
+            "zh": "不管我怎么努力，我好像总也无法付清所有的账单。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. （涉及推断）似乎，看来；（用于表示谨慎、礼貌或委婉）好像，可能",
+      "【名】 （Seem）（英）西姆（人名）"
+    ]
+  },
+  "alexander": {
+    "w": "alexander",
+    "p": "ˌæləɡˈzændər",
+    "uk": "ˌælɪɡˈzɑːndə(r)",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 亚历山大（男子名）；亚历山大大帝（马其顿国王，公元前 356—前 323）"
+    ]
+  },
+  "deliberate": {
+    "w": "deliberate",
+    "p": "dɪˈlɪbərət; dɪˈlɪbəreɪt",
+    "uk": "dɪˈlɪbərət; dɪˈlɪbəreɪt",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you do something that is deliberate, you planned or decided to do it beforehand, and so it happens on purpose rather than by chance.",
+        "zh": "故意的",
+        "ex": [
+          {
+            "en": "Witnesses say the firing was deliberate and sustained.",
+            "zh": "目击者说这次射击是蓄意的，而且还持续了一段时间。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "故意地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "It looks as if the blaze was started deliberately.",
+            "zh": "看来那场火是有人故意放的。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If a movement or action is deliberate, it is done slowly and carefully.",
+        "zh": "从容谨慎的",
+        "ex": [
+          {
+            "en": "...stepping with deliberate slowness up the steep paths.",
+            "zh": "…小心翼翼地缓步走上陡峭的小径。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "从容谨慎地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The Japanese have acted calmly and deliberately.",
+            "zh": "那些日本人表现得镇定且从容。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 故意的，蓄意的；从容的，小心翼翼的；深思熟虑的",
+      "v. 仔细考虑，认真商讨"
+    ]
+  },
+  "stubb": {
+    "w": "stubb",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. （芬兰、瑞典姓氏）斯图布"
+    ]
+  },
+  "peru": {
+    "w": "peru",
+    "p": "pəˈruː",
+    "uk": "pəˈruː",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 秘鲁（拉丁美洲国家名）"
+    ]
+  },
+  "relationship’": {
+    "w": "relationship’",
+    "miss": true
+  },
+  "yourself": {
+    "w": "yourself",
+    "p": "jɔːrˈself; jʊrˈself; jərˈself",
+    "uk": "jɔːˈself; jəˈself",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "PRON-REFL",
+        "tip": "反身代词",
+        "en": "A speaker or writer uses yourself to refer to the person that they are talking or writing to. Yourself is used when the object of a verb or preposition refers to the same person as the subject of the verb. 你自己; 你们自己 (用于某动作的宾语和主语是同一人时)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Have the courage to be honest with yourself and about yourself.",
+            "zh": "有勇气对自己诚实并对别人诚实。"
+          },
+          {
+            "en": "Your baby depends on you to look after yourself properly while you are pregnant.",
+            "zh": "你的宝宝靠你怀孕时好好照顾你自己。"
+          }
+        ]
+      },
+      {
+        "pos": "PRON-REFL-EMPH",
+        "tip": "强调反身代词",
+        "en": "You use yourself to emphasize the person that you are referring to. 你自己 (用以强调所指之人)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "You can't convince others if you yourself aren't convinced.",
+            "zh": "如果你没有使你自己信服你就不能使别人信服。"
+          }
+        ]
+      },
+      {
+        "pos": "PRON-REFL-EMPH",
+        "tip": "强调反身代词",
+        "en": "You use yourself instead of \"you\" for emphasis or in order to be more polite when \"you\" is the object of a verb or preposition. 你自己 (代替)(you)(作动词或介词的宾语以表示强调或更礼貌)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "A wealthy man like yourself is bound to make an enemy or two along the way.",
+            "zh": "像你自己这样的一个有钱人注定会在前进的路上树一两个敌人。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "pron. 你自己"
+    ]
+  },
+  "quiz": {
+    "w": "quiz",
+    "p": "kwɪz",
+    "uk": "kwɪz",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A quiz is a test, game, or competition in which someone tests your knowledge by asking you questions. 测试;",
+        "zh": "知识竞赛",
+        "ex": [
+          {
+            "en": "We'll have a quiz at the end of class.",
+            "zh": "下课前我们将进行一次测试。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you are quizzed by someone about something, they ask you questions about it.",
+        "zh": "询问",
+        "ex": [
+          {
+            "en": "He was quizzed about his income, debts and eligibility for financial aid.",
+            "zh": "他被询问了收入、债务以及经济补助资格等。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 问答比赛，智力竞赛；小测验；（尤指警方调查或正式调查中的）询问，审问；恶作剧，戏弄；戏弄他人者，恶作剧者；（性格、相貌）古怪的人",
+      "v. 询问，审问；测验（学生，班级）；（透过镜片）好奇地（或仔细地）打量；戏弄，取笑"
+    ]
+  },
+  "knowledge": {
+    "w": "knowledge",
+    "p": "ˈnɑːlɪdʒ",
+    "uk": "ˈnɒlɪdʒ",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Knowledge is information and understanding about a subject which a person has, or which all people have. 知识;",
+        "zh": "学识",
+        "ex": [
+          {
+            "en": "She disclaims any knowledge of her husband's business concerns.",
+            "zh": "她自称不知道丈夫生意上的顾虑。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you say that something is true to your knowledge or to the best of your knowledge, you mean that you believe it to be true but it is possible that you do not know all the facts.",
+        "zh": "据某人所知",
+        "ex": [
+          {
+            "en": "Alec never carried a gun to my knowledge.",
+            "zh": "亚历克据我所知从不带枪。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 知识，学问；知道，了解；计算机系统存储的信息；（与见解相对的）认知",
+      "【名】 （Knowledge）（南非）诺利奇（人名）"
+    ]
+  },
+  "splits": {
+    "w": "splits",
+    "p": "splɪts",
+    "uk": "splɪts",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "(in gymnastics, etc) the act of sinking to the floor to achieve a sitting position in which both legs are straight, pointing in opposite directions, and at right angles to the body (体操等中的)",
+        "zh": "劈叉",
+        "ex": []
+      }
+    ],
+    "d": [
+      "v. （split 的第三人称单数）裂开；劈开；（使）分裂；（使）分解；分享，分摊",
+      "n. （split 的复数）裂缝，裂口；分裂，分歧；（体操等中的）劈叉（the splits）；（金融）股票分割，股份拆细"
+    ]
+  },
+  "stymied": {
+    "w": "stymied",
+    "p": "ˈstaɪmid",
+    "uk": "ˈstaɪmid",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you are stymied by something, you find it very difficult to take action or to continue what you are doing.",
+        "zh": "妨碍",
+        "ex": [
+          {
+            "en": "Companies have been stymied by the length of time it takes to reach an agreement.",
+            "zh": "数个公司因耗费很长时间以达成协议而受到阻碍。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "vt. 阻挠，妨碍（stymie 的过去式和过去分词）",
+      "adj. 受阻的，停滞不前的，难住的（常作表语）"
+    ]
+  },
+  "talk": {
+    "w": "talk",
+    "p": "tɔːk",
+    "uk": "tɔːk",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "When you talk, you use spoken language to express your thoughts, ideas, or feelings.",
+        "zh": "说话",
+        "ex": [
+          {
+            "en": "He was too distressed to talk.",
+            "zh": "他伤心得说不出话来。"
+          },
+          {
+            "en": "The boys all began to talk at once.",
+            "zh": "男孩们都马上开始说话了。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Talk is also a noun.",
+        "zh": "说话",
+        "ex": [
+          {
+            "en": "That's not the kind of talk one usually hears from accountants.",
+            "zh": "那不是人们通常从会计人员那里听到的那种话。"
+          }
+        ]
+      },
+      {
+        "pos": "V-RECIP",
+        "tip": "相互动词",
+        "en": "If you talk to someone, you have a conversation with them. You can also say that two people talk.",
+        "zh": "交谈",
+        "ex": [
+          {
+            "en": "We talked and laughed a lot.",
+            "zh": "我们畅怀说笑。"
+          },
+          {
+            "en": "I talked to him yesterday.",
+            "zh": "我昨天和他谈过。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Talk is also a noun.",
+        "zh": "交谈",
+        "ex": [
+          {
+            "en": "We had a long talk about her father, Tony, who was a friend of mine.",
+            "zh": "关于她父亲托尼我们进行了一次长时间的交谈，托尼是我的一个朋友。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 说话，交谈，谈话；谈判，商讨；（就某一主题）演讲，作报告；讲（某种语言）；说服；有说服力；招认，泄露秘密；议论，说闲话；正在讨论；批评（某人）；（用信号、数字等）交流，传递信息；一直说到……为止；（书面）论述",
+      "n. 交谈，讨论；（政府、机构等之间的）正式会谈，谈判；（专题）报告，演讲；空谈；谣言；话题，说话方式；闲谈"
+    ]
+  },
+  "crash’": {
+    "w": "crash’",
+    "miss": true
+  },
+  "directive": {
+    "w": "directive",
+    "p": "dəˈrektɪv; daɪˈrektɪv",
+    "uk": "dəˈrektɪv; daɪˈrektɪv",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A directive is an official instruction that is given by someone in authority.",
+        "zh": "官方指示",
+        "ex": [
+          {
+            "en": "Thanks to a new directive, food labelling will be more specific.",
+            "zh": "由于官方的一项新指令，食品标签将会更明确具体。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 指令，指示；（计算机）编译指令、预处理指令；（欧盟法律）指令",
+      "adj. 指导的；管理的"
+    ]
+  },
+  "timeline": {
+    "w": "timeline",
+    "p": "ˈtaɪmlaɪn",
+    "uk": "ˈtaɪmlaɪn",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A timeline is a visual representation of a sequence of events, especially historical events. (尤指历史事件)",
+        "zh": "年表",
+        "ex": [
+          {
+            "en": "The timeline shows important events from the Earth's creation to the present day.",
+            "zh": "该年表列出了从地球诞生迄今的重要事件。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A timeline is the length of time that a project is expected to take.",
+        "zh": "限期",
+        "ex": [
+          {
+            "en": "Use your deadlines to establish the timeline for your research plan.",
+            "zh": "根据最后期限为你的研究计划设定时间表。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 时间轴，时间线；大事年表；（项目、计划的）时间表、期限；（多媒体编辑软件的）时间轴/时间线面板"
+    ]
+  },
+  "starliner": {
+    "w": "starliner",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. （科幻小说）星际航线（一种大型宇宙飞船）"
+    ]
+  },
+  "un-crewed": {
+    "w": "un-crewed",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj. 无人驾驶的；无船员的"
+    ]
+  },
+  "boeing’s": {
+    "w": "boeing’s",
+    "miss": true
+  },
+  "essence": {
+    "w": "essence",
+    "p": "ˈesns",
+    "uk": "ˈesns; ˈesəns",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "The essence of something is its basic and most important characteristic that gives it its individual identity.",
+        "zh": "本质",
+        "ex": [
+          {
+            "en": "The essence of consultation is to listen to, and take account of, the views of those consulted.",
+            "zh": "咨询的本质是倾听并把那些被咨询者的观点考虑进来。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you say that something is of the essence, you mean that it is absolutely necessary in order for a particular action to be successful.",
+        "zh": "至关重要",
+        "ex": [
+          {
+            "en": "Speed was of the essence in a project of this type.",
+            "zh": "速度在一个这种类型的项目中至关重要。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "You use in essence to emphasize that you are talking about the most important or central aspect of an idea, situation, or event.",
+        "zh": "本质上",
+        "ex": [
+          {
+            "en": "Though complicated in detail, local taxes are in essence simple.",
+            "zh": "虽然细节复杂，地方税本质上是简单的。"
+          }
+        ]
+      },
+      {
+        "pos": "N-MASS",
+        "tip": "集合名词",
+        "en": "Essence is a very concentrated liquid that is used for flavouring food or for its smell.",
+        "zh": "精油",
+        "ex": [
+          {
+            "en": "...a few drops of vanilla essence.",
+            "zh": "…几滴香草精油。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 本质，要素；香精，香料",
+      "【名】 （Essence）（英）埃森丝（人名）"
+    ]
+  },
+  "memorable": {
+    "w": "memorable",
+    "p": "ˈmemərəbl",
+    "uk": "ˈmemərəbl",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Something that is memorable is worth remembering or likely to be remembered, because it is special or very enjoyable. 值得记住的;",
+        "zh": "易记住的",
+        "ex": [
+          {
+            "en": "...the perfect setting for a nostalgic memorable day.",
+            "zh": "…作为怀念难忘的一天的最佳景场。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 难忘的，值得纪念的"
+    ]
+  },
+  "leigh's": {
+    "w": "leigh's",
+    "miss": true
+  },
+  "life’s": {
+    "w": "life’s",
+    "miss": true
+  },
+  "wrongful": {
+    "w": "wrongful",
+    "p": "ˈrɔːŋfl",
+    "uk": "ˈrɒŋfl",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A wrongful act is one that is illegal, immoral, or unjust. 违法的; 不道德的;",
+        "zh": "不公正的",
+        "ex": [
+          {
+            "en": "He is on hunger strike in protest at what he claims is his wrongful conviction for murder.",
+            "zh": "他正绝食抗议，声称对他谋杀罪的判决不公正。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "不公正地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The criminal justice system is in need of urgent reform to prevent more people being wrongfully imprisoned.",
+            "zh": "刑事司法体制急需改革,以防更多的人被不公正地监禁。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 不公正的，不正当的，不讲道理的；（法律）违法的，不合法的"
+    ]
+  },
+  "conviction": {
+    "w": "conviction",
+    "p": "kənˈvɪkʃn",
+    "uk": "kənˈvɪkʃn",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A conviction is a strong belief or opinion.",
+        "zh": "坚定的信念",
+        "ex": [
+          {
+            "en": "It is our firm conviction that a step forward has been taken.",
+            "zh": "我们坚信已经向前迈进了一步。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If someone has a conviction, they have been found guilty of a crime in a court of law.",
+        "zh": "判罪",
+        "ex": [
+          {
+            "en": "He will appeal against his conviction.",
+            "zh": "他将对判决进行上诉。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If you have conviction, you have great confidence in your beliefs or opinions.",
+        "zh": "坚信",
+        "ex": [
+          {
+            "en": "\"We shall, sir,\" said Thorne, with conviction.",
+            "zh": "索恩坚定地说：“先生，我们会的”。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 定罪，判罪；坚定的信仰，深信的观点；确信，深信"
+    ]
+  },
+  "philadelphia": {
+    "w": "philadelphia",
+    "p": "ˌfɪləˈdelfiə",
+    "uk": "ˌfɪləˈdelfiə",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 费城（美国宾夕法尼亚州东南部港市）"
+    ]
+  },
+  "psychological": {
+    "w": "psychological",
+    "p": "ˌsaɪkəˈlɑːdʒɪkəl",
+    "uk": "ˌsaɪkəˈlɒdʒɪkəl",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Psychological means concerned with a person's mind and thoughts.",
+        "zh": "心理的",
+        "ex": [
+          {
+            "en": "John received constant physical and psychological abuse from his father.",
+            "zh": "约翰受到来自他父亲的不断的身心摧残。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "心理上地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "It was very important psychologically for us to succeed.",
+            "zh": "取得成功，在心理上对我们非常重要。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Psychological means relating to psychology.",
+        "zh": "心理学的",
+        "ex": [
+          {
+            "en": "...psychological testing.",
+            "zh": "…心理学测试。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 心理的，精神的；心理学的，关于心理学的；由焦虑（或悲伤）引起的，存在于心理上的"
+    ]
+  },
+  "truth": {
+    "w": "truth",
+    "p": "truːθ",
+    "uk": "truːθ",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "The truth about something is all the facts about it, rather than things that are imagined or invented. 实情;",
+        "zh": "真相",
+        "ex": [
+          {
+            "en": "Is it possible to separate truth from fiction?",
+            "zh": "有可能区分事实和谎言吗？"
+          },
+          {
+            "en": "I must tell you the truth about this business.",
+            "zh": "我必须告诉你这桩交易的真相。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If you say that there is some truth in a statement or story, you mean that it is true, or at least partly true.",
+        "zh": "真实性",
+        "ex": [
+          {
+            "en": "There is no truth in this story.",
+            "zh": "这个故事不具备真实性。"
+          },
+          {
+            "en": "Is there any truth to the rumours?",
+            "zh": "这些谣传有事实根据吗？"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A truth is something that is believed to be true.",
+        "zh": "真理",
+        "ex": [
+          {
+            "en": "It is an almost universal truth that the more we are promoted in a job, the less we actually exercise the skills we initially used to perform it.",
+            "zh": "一个几乎普遍的真理是，工作上提升得越高，我们最初的那些工作技能实际上就用得越少。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "You say to tell you the truth or truth to tell in order to indicate that you are telling someone something in an open and honest way, without trying to hide anything.",
+        "zh": "跟你说实话",
+        "ex": [
+          {
+            "en": "To tell you the truth, I was afraid to see him.",
+            "zh": "跟你说实话，我怕见到他。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 事实，真相；真实性；真理，原理；的确，事实上"
+    ]
+  },
+  "amnesia": {
+    "w": "amnesia",
+    "p": "æmˈniːʒə",
+    "uk": "æmˈniːziə",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If someone is suffering from amnesia, they have lost their memory.",
+        "zh": "失忆症",
+        "ex": [
+          {
+            "en": "People suffering from amnesia don't forget their general knowledge of objects.",
+            "zh": "患有失忆症的人不会忘记他们对物品的常识。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 健忘症，失忆症，记忆缺失（医学上指因脑损伤、疾病或精神创伤等原因导致的部分或全部记忆丧失）；（社会、群体或国家对历史、文化等的）集体遗忘或记忆缺失"
+    ]
+  },
+  "lunar": {
+    "w": "lunar",
+    "p": "ˈluːnər",
+    "uk": "ˈluːnə(r)",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Lunar means relating to the moon.",
+        "zh": "月球的",
+        "ex": [
+          {
+            "en": "The vast volcanic slope was eerily reminiscent of a lunar landscape.",
+            "zh": "巨大的火山坡很奇怪地让人想起月球上的景观。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 月亮的，月球的；银的；阴历的；似月的，月牙形的",
+      "【名】 （lunar）（西）卢纳尔（人名）"
+    ]
+  },
+  "nasa’s": {
+    "w": "nasa’s",
+    "miss": true
+  },
+  "captivated": {
+    "w": "captivated",
+    "p": "ˈkæptɪveɪtɪd",
+    "uk": "ˈkæptɪveɪtɪd",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you are captivated by someone or something, you find them fascinating and attractive.",
+        "zh": "迷住",
+        "ex": [
+          {
+            "en": "I was captivated by her brilliant mind.",
+            "zh": "我为她的聪慧所迷。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 迷住，使着迷（captivate 的过去式和过去分词，常用被动结构 be captivated by）",
+      "adj. 着迷的，入迷的，被深深吸引的（常作表语，用于 be captivated by）"
+    ]
+  },
+  "altogether": {
+    "w": "altogether",
+    "p": "ˌɔːltəˈɡeðər",
+    "uk": "ˌɔːltəˈɡeðə(r)",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "You use altogether to emphasize that something has stopped, been done, or finished completely.",
+        "zh": "完全地",
+        "ex": [
+          {
+            "en": "When Artie stopped calling altogether, Julie found a new man.",
+            "zh": "当阿蒂彻底不再来拜访后，朱莉又找了个男人。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "You use altogether in front of an adjective or adverb to emphasize a quality that someone or something has.",
+        "zh": "全然地",
+        "ex": [
+          {
+            "en": "The choice of language is altogether different.",
+            "zh": "语言的选择全然不同。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "You use altogether to modify a negative statement and make it less forceful. (修饰否定陈述以减轻语气)",
+        "zh": "十分",
+        "ex": [
+          {
+            "en": "We were not altogether sure that the comet would miss the Earth.",
+            "zh": "我们不太确定这颗彗星是否会错过地球。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "You can use altogether to introduce a summary of what you have been saying.",
+        "zh": "总体上讲",
+        "ex": [
+          {
+            "en": "Altogether, it was a delightful town garden, peaceful and secluded.",
+            "zh": "总体来说，这是一个赏心悦目的城市花园，安静而幽僻。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adv. 完全地；总共；总之"
+    ]
+  },
+  "santa’s": {
+    "w": "santa’s",
+    "miss": true
+  },
+  "believing": {
+    "w": "believing",
+    "p": "bɪˈliːvɪŋ",
+    "uk": "bɪˈliːvɪŋ",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you believe that something is true, you think it is true, but you are not sure.",
+        "zh": "认为",
+        "ex": [
+          {
+            "en": "Experts believe that the coming drought will be extensive.",
+            "zh": "专家们认为即将到来的干旱将会是大面积的。"
+          },
+          {
+            "en": "We believe them to be hidden here in this apartment.",
+            "zh": "我们认为他们藏匿在这所公寓里。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you believe someone or if you believe what they say or write, you accept that they are telling the truth.",
+        "zh": "相信",
+        "ex": [
+          {
+            "en": "He did not sound as if he believed her.",
+            "zh": "听起来他似乎不相信她的话。"
+          },
+          {
+            "en": "Never believe anything a married man says about his wife.",
+            "zh": "永远别相信一个已婚男人说的关于自己妻子的话。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you believe in fairies, ghosts, or miracles, you are sure that they exist or happen. If you believe in a god, you are sure of the existence of that god.",
+        "zh": "相信…的存在",
+        "ex": [
+          {
+            "en": "I don't believe in ghosts.",
+            "zh": "我不相信有鬼。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you believe in a way of life or an idea, you are in favour of it because you think it is good or right.",
+        "zh": "赞成",
+        "ex": [
+          {
+            "en": "He believed in marital fidelity.",
+            "zh": "他赞成对婚姻忠实。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 相信；相信（某人）的话；认为……有可能；认定，料想；（后接 in，表示）相信……的存在；信任；赞成",
+      "n. 相信，确信，信念",
+      "adj. 有宗教信仰的，信教的"
+    ]
   }
 }
