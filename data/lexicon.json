@@ -260943,5 +260943,1443 @@
     "d": [
       "n. 漫游者，流浪者，巡游者；探测车，漫游车（用于天体表面探测）；（旧）海盗或海盗船"
     ]
+  },
+  "electronics": {
+    "w": "electronics",
+    "p": "ɪˌlekˈtrɑːnɪks",
+    "uk": "ɪˌlekˈtrɒnɪks",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Electronics is the technology of using transistors and silicon chips, especially in devices such as radios, televisions, and computers.",
+        "zh": "电子技术",
+        "ex": [
+          {
+            "en": "...Ohio's three main electronics companies.",
+            "zh": "…俄亥俄州三大电子技术公司。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 电子学；电子设备，电子器件"
+    ]
+  },
+  "cruise": {
+    "w": "cruise",
+    "p": "kruːz",
+    "uk": "kruːz",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A cruise is a holiday during which you travel on a ship or boat and visit a number of places.",
+        "zh": "海上航游",
+        "ex": [
+          {
+            "en": "He and his wife were planning to go on a world cruise.",
+            "zh": "他和妻子那时正计划进行一次环球海上航游。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you cruise an ocean, river, or canal, you travel around it or along it on a cruise. 巡航;",
+        "zh": "巡航于",
+        "ex": [
+          {
+            "en": "She wants to cruise the canals of France in a barge.",
+            "zh": "她想坐驳船游览法国的运河。"
+          },
+          {
+            "en": "...a holiday cruising around the Caribbean.",
+            "zh": "…环游加勒比海的度假航行。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If a car, ship, or aircraft cruises somewhere, it moves there at a steady comfortable speed. (车辆、船只、飞机等)",
+        "zh": "漫游",
+        "ex": [
+          {
+            "en": "A black and white police car cruised past.",
+            "zh": "一辆黑白相间的警车平稳驶过。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 巡游，乘船游览",
+      "v. 乘船游览；以平稳的速度行驶；缓慢巡行，兜风；轻而易举赢得，轻取；猎艳",
+      "【名】 （Cruise）（英、美、加）克鲁斯（人名）"
+    ]
+  },
+  "ballistic": {
+    "w": "ballistic",
+    "p": "bəˈlɪstɪk",
+    "uk": "bəˈlɪstɪk",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Ballistic means relating to ballistics.",
+        "zh": "弹道的",
+        "ex": [
+          {
+            "en": "...ballistic missiles.",
+            "zh": "...弹道导弹。"
+          },
+          {
+            "en": "Ballistic tests have matched the weapons with bullets taken from the bodies of victims.",
+            "zh": "弹道测试表明，这些武器和受害者体内取出的子弹相吻合。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If someone goes ballistic, they suddenly become very angry.",
+        "zh": "大发雷霆",
+        "ex": [
+          {
+            "en": "The singer went ballistic after one member of his band failed to show for a sound check.",
+            "zh": "这位歌手大发雷霆，因为他的一位乐队成员没有到场试音。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If something goes ballistic, it suddenly becomes very much greater or more powerful, often in a surprising or unwanted way. (常指意料之外的或不受欢迎的)暴涨;",
+        "zh": "大增",
+        "ex": [
+          {
+            "en": "August registrations have gone ballistic, accounting now for a quarter of the annual total.",
+            "zh": "八月份的登记数量大涨，现在占全年总量的四分之一。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 弹道的，射击的；（go ballistic）勃然大怒；（go ballistic）（数量等）突然暴涨"
+    ]
+  },
+  "regulatory": {
+    "w": "regulatory",
+    "p": "ˈreɡjələtɔːri",
+    "uk": "ˈreɡjələtəri",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj. 管理的，控制的，监管的"
+    ]
+  },
+  "plane": {
+    "w": "plane",
+    "p": "pleɪn",
+    "uk": "pleɪn",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A plane is a vehicle with wings and one or more engines that can fly through the air.",
+        "zh": "飞机",
+        "ex": [
+          {
+            "en": "He had plenty of time to catch his plane.",
+            "zh": "他有足够多的时间赶飞机。"
+          },
+          {
+            "en": "Her mother was killed in a plane crash.",
+            "zh": "她的母亲死于一次飞机失事。"
+          }
+        ]
+      },
+      {
+        "pos": "V",
+        "tip": "动词",
+        "en": "to fly without moving wings or using engines; glide 滑翔;",
+        "zh": "滑行",
+        "ex": []
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A plane is a flat, level surface that may be sloping at a particular angle. (可能有坡度的)",
+        "zh": "平面",
+        "ex": [
+          {
+            "en": "...a building with angled planes.",
+            "zh": "…一幢外观有一定坡度的建筑物。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "If a number of points are in the same plane, one line or one flat surface could pass through them all.",
+        "zh": "平面",
+        "ex": [
+          {
+            "en": "All the planets orbit the Sun in roughly the same plane, around its equator.",
+            "zh": "所有行星基本在同一个平面上围绕太阳赤道运转。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 飞机；（几何学中的）平面；（物体的）平面；（穿过或连接物体的）虚构平面；（存在、思想或发展）水平；木工刨，刨子；悬铃木；翼面",
+      "adj. 平的，平坦的；二维平面的，二维空间的",
+      "v. 滑翔；擦着水面疾驶；刨平；刨除；乘飞机旅行",
+      "【名】 （Plane）（塞、瑞典、法）普拉内（人名）"
+    ]
+  },
+  "airline’s": {
+    "w": "airline’s",
+    "miss": true
+  },
+  "fun’": {
+    "w": "fun’",
+    "miss": true
+  },
+  "well-being": {
+    "w": "well-being",
+    "p": "ˈwel biːɪŋ",
+    "uk": "ˈwel biːɪŋ",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Someone's well-being is their health and happiness.",
+        "zh": "健康快乐",
+        "ex": [
+          {
+            "en": "Singing can create a sense of well-being.",
+            "zh": "唱歌能产生一种幸福感。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 幸福，安康；（国家的）繁荣"
+    ]
+  },
+  "stuart": {
+    "w": "stuart",
+    "p": "ˈstuːərt",
+    "uk": "ˈstjuːət",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 斯图尔特（男子名，等于 Stewart）；英国斯图亚特王室"
+    ]
+  },
+  "parkash": {
+    "w": "parkash",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. （Parkash）人名；（印）帕卡什"
+    ]
+  },
+  "cosgrove": {
+    "w": "cosgrove",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. （Cosgrove）人名；（英、德）科斯格罗夫"
+    ]
+  },
+  "raj": {
+    "w": "raj",
+    "p": "rɑːdʒ",
+    "uk": "rɑːdʒ",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "The British Raj was the period of British rule in India which ended in 1947.",
+        "zh": "英国统治印度的时期",
+        "ex": [
+          {
+            "en": "...Indian living conditions under the Raj.",
+            "zh": "...在英国统治下印度人民的生活状况。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （印度）统治，支配，主权；（the Raj）英国统治印度时期；（Raj）人名，拉杰（印度、尼泊尔、斐济等，匈牙利作劳伊，塞尔维亚、瑞典作拉伊）"
+    ]
+  },
+  "harrington": {
+    "w": "harrington",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 哈林顿（姓；人名）",
+      "n. 哈灵顿（澳大利亚等国家的地名）"
+    ]
+  },
+  "primeval": {
+    "w": "primeval",
+    "p": "praɪˈmiːvl",
+    "uk": "praɪˈmiːvl",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj. 原始的，远古的；初期的（亦作 primaeval）"
+    ]
+  },
+  "condiments": {
+    "w": "condiments",
+    "p": "ˈkɒndɪmənts",
+    "uk": "ˈkɒndɪmənts",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A condiment is a substance such as salt, pepper, or mustard that you add to food when you eat it in order to improve the flavour.",
+        "zh": "调料",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 调味品，佐料（condiment 的复数）"
+    ]
+  },
+  "terms": {
+    "w": "terms",
+    "p": "tɜːrmz",
+    "uk": "tɜːmz",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you talk about something in terms of something or in particular terms, you are specifying which aspect of it you are discussing or from what point of view you are considering it.",
+        "zh": "从…角度来看",
+        "ex": [
+          {
+            "en": "Our goods compete in terms of product quality, reliability and above all variety.",
+            "zh": "我们的产品从质量、可靠性、尤其是多样性来看很有竞争力。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you say something in particular terms, you say it using a particular type or level of language or using language which clearly shows your attitude.",
+        "zh": "以某种语言",
+        "ex": [
+          {
+            "en": "The video explains in simple terms how the new tax works.",
+            "zh": "该录像以浅显易懂的语言解释了新税法的运作方式。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A term is a word or expression with a specific meaning, especially one which is used in relation to a particular subject.",
+        "zh": "术语",
+        "ex": [
+          {
+            "en": "Myocardial infarction is the medical term for a heart attack.",
+            "zh": "心肌梗塞是心脏病发作的医学术语。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you say that something is termed a particular thing, you mean that that is what people call it or that is their opinion of it.",
+        "zh": "把…称作",
+        "ex": [
+          {
+            "en": "He had been termed a temporary employee.",
+            "zh": "他曾被称为临时工。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 地位，关系；[法]条款；术语；措辞；价钱（term 的复数形式）",
+      "v. 把……称为（term 的三单形式）"
+    ]
+  },
+  "altruistic": {
+    "w": "altruistic",
+    "p": "ˌæltruˈɪstɪk",
+    "uk": "ˌæltruˈɪstɪk",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If your behaviour or motives are altruistic, you show concern for the happiness and welfare of other people rather than for yourself.",
+        "zh": "利他的",
+        "ex": []
+      }
+    ],
+    "d": [
+      "adj. 利他主义的，无私的"
+    ]
+  },
+  "engagement": {
+    "w": "engagement",
+    "p": "ɪnˈɡeɪdʒmənt",
+    "uk": "ɪnˈɡeɪdʒmənt",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An engagement is an arrangement that you have made to do something at a particular time.",
+        "zh": "约会",
+        "ex": [
+          {
+            "en": "He had an engagement at a restaurant at eight.",
+            "zh": "他8点钟在一家餐馆有一个约会。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An engagement is an agreement that two people have made with each other to get married.",
+        "zh": "订婚约定",
+        "ex": [
+          {
+            "en": "I've broken off my engagement to Arthur.",
+            "zh": "我已经解除了于阿瑟的订婚约定。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "You can refer to the period of time during which two people are engaged as their engagement.",
+        "zh": "订婚时期",
+        "ex": [
+          {
+            "en": "We spoke every night during our engagement.",
+            "zh": "我们订婚期间每晚都交谈。"
+          }
+        ]
+      },
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "A military engagement is an armed conflict between two enemies.",
+        "zh": "交战",
+        "ex": [
+          {
+            "en": "The constitution prohibits them from military engagement on foreign soil.",
+            "zh": "宪法禁止他们在外国领土上的军事交战。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 婚约，订婚；约会，约定；交战，战斗；演出任务；聘用，雇用；参加，从事；（与……的）密切关系，（对……的）了解；啮合"
+    ]
+  },
+  "relishing": {
+    "w": "relishing",
+    "p": "ˈrelɪʃɪŋ",
+    "uk": "ˈrelɪʃɪŋ",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you relish something, you get a lot of enjoyment from it. 喜爱; 乐于;",
+        "zh": "玩赏",
+        "ex": [
+          {
+            "en": "I relish the challenge of doing jobs that others turn down.",
+            "zh": "我喜欢接受挑战做别人拒绝做的工作。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Relish is also a noun. 喜爱;",
+        "zh": "爱好",
+        "ex": [
+          {
+            "en": "The three men ate with relish.",
+            "zh": "那3个人吃得津津有味。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v．享受，喜欢：从某事物中获得愉悦或满足。"
+    ]
+  },
+  "lotus": {
+    "w": "lotus",
+    "p": "ˈloʊtəs",
+    "uk": "ˈləʊtəs",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A lotus or a lotus flower is a type of water lily that grows in Africa and Asia.",
+        "zh": "莲花",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 莲属植物；莲（花）饰（在亚洲艺术和宗教中带有象征意义）；落拓枣，忘忧果（食后感到梦幻般的快乐轻松）",
+      "【名】 （Lotus）（英）洛特斯（人名）"
+    ]
+  },
+  "woods": {
+    "w": "woods",
+    "p": "wʊdz",
+    "uk": "wʊdz",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-MASS",
+        "tip": "集合名词",
+        "en": "Wood is the material that forms the trunks and branches of trees.",
+        "zh": "木头",
+        "ex": [
+          {
+            "en": "Their dishes were made of wood.",
+            "zh": "他们的盘子是用木头制成的。"
+          },
+          {
+            "en": "There was a smell of damp wood and machine oil.",
+            "zh": "有一股湿木头和机油的气味。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A wood or woods is a fairly large area of trees growing near each other.",
+        "zh": "树林",
+        "ex": [
+          {
+            "en": "After dinner Alice slipped away for a walk in the woods with Artie.",
+            "zh": "晚饭后，艾丽斯悄悄溜到树林里与阿迪散步。"
+          }
+        ]
+      },
+      {
+        "pos": "V",
+        "tip": "动词",
+        "en": "to plant a wood upon",
+        "zh": "在…上植树",
+        "ex": []
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If something or someone is not out of the woods yet, they are still having difficulties or problems.",
+        "zh": "尚未摆脱困境",
+        "ex": [
+          {
+            "en": "The nation's economy is not out of the woods yet.",
+            "zh": "该国的经济尚未摆脱困境。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （林）树林，森林；木头；（Woods）（美、加、英）伍兹（人名）",
+      "v. 供以木材；用树木覆盖（wood的第三人称单数）"
+    ]
+  },
+  "aaron": {
+    "w": "aaron",
+    "p": "ˈerən",
+    "uk": "ˈeərən",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "the first high priest of the Israelites, brother of Moses (Exodus 4:14) 亚伦;",
+        "zh": "以色列人的第一任主教，摩西的兄弟",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 亚伦（男子名）；亚伦（摩西之兄，犹太教的第一祭司长）"
+    ]
+  },
+  "devil": {
+    "w": "devil",
+    "p": "ˈdevl",
+    "uk": "ˈdevl",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-PROPER",
+        "tip": "专有名词",
+        "en": "In Judaism, Christianity, and Islam, the Devil is the most powerful evil spirit.",
+        "zh": "魔鬼",
+        "ex": []
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A devil is an evil spirit. (犹太教、基督教、伊斯兰教中的)",
+        "zh": "魔王",
+        "ex": [
+          {
+            "en": "...the idea of angels with wings and devils with horns and hoofs.",
+            "zh": "…天使长翅膀、魔鬼长角生蹄的观念。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 魔鬼；魔王，撒旦（the Devil）；家伙，人；恶棍；淘气鬼，冒失鬼；棘手的事，麻烦事；（出庭律师或其他专业人士的）助手；切碎机",
+      "v. 困扰，使担忧；抹辣味料烤（肉等）；（用扯碎机）扯碎（破布）；做律师（或作家等）的助手"
+    ]
+  },
+  "regret": {
+    "w": "regret",
+    "p": "rɪˈɡret",
+    "uk": "rɪˈɡret",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you regret something that you have done, you wish that you had not done it.",
+        "zh": "后悔",
+        "ex": [
+          {
+            "en": "I simply gave in to him, and I've regretted it ever since.",
+            "zh": "当时我轻易向他屈服了，到现在我一直后悔。"
+          },
+          {
+            "en": "Ellis seemed to be regretting that he had asked the question.",
+            "zh": "埃利斯当时似乎正后悔不该问那个问题。"
+          }
+        ]
+      },
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Regret is a feeling of sadness or disappointment, which is caused by something that has happened or something that you have done or not done. 遗憾; 惋惜;",
+        "zh": "后悔",
+        "ex": [
+          {
+            "en": "Larry said he had no regrets about retiring.",
+            "zh": "拉里曾说他对于退休没有任何遗憾。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "You can say that you regret something as a polite way of saying that you are sorry about it. You use expressions such as I regret to say or I regret to inform you to show that you are sorry about something.",
+        "zh": "对…感到遗憾",
+        "ex": [
+          {
+            "en": "\"I very much regret the injuries he sustained,\" he said.",
+            "zh": "他说：“我对他所遭受的伤害感到非常遗憾。”"
+          },
+          {
+            "en": "I regret that the United States has added its voice to such protests.",
+            "zh": "我很遗憾美国也附和了这样的抗议。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 懊悔，惋惜；（用于正式书面语）对......感到抱歉，对......感到遗憾；对（损失或缺乏）感到痛惜",
+      "n. 遗憾，惋惜；（因无法出席会议、聚会等的）致歉语"
+    ]
+  },
+  "taylor-johnson": {
+    "w": "taylor-johnson",
+    "miss": true
+  },
+  "eggers": {
+    "w": "eggers",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "any of various widely distributed moths of the family Lasiocampidae, such as Lasiocampa quercus (oak egger) of Europe, having brown bodies and wings",
+        "zh": "食叶蛾",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 艾格斯（人名）"
+    ]
+  },
+  "regular": {
+    "w": "regular",
+    "p": "ˈreɡjələr",
+    "uk": "ˈreɡjələ(r); ˈreɡjʊlə",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Regular events have equal amounts of time between them, so that they happen, for example, at the same time each day or each week.",
+        "zh": "定期的",
+        "ex": [
+          {
+            "en": "Get regular exercise.",
+            "zh": "定期进行锻炼。"
+          },
+          {
+            "en": "We're going to be meeting there on a regular basis.",
+            "zh": "我们将定期在那里见面。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "定期地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "He also writes regularly for \"International Management\" magazine.",
+            "zh": "他也定期为《国际管理》杂志写稿。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Regular events happen often.",
+        "zh": "经常的",
+        "ex": [
+          {
+            "en": "Although it may look unpleasant, this condition is harmless and usually clears up with regular shampooing.",
+            "zh": "这可能不好看，但这种情况是无害的并且经常的洗头通常可以消除它。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "经常地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Fox, badger, and weasel are regularly seen here.",
+            "zh": "这里经常看得到狐狸、獾和黄鼠狼。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 定期的，规律的；经常的，频繁的；惯常的，通常的；持久的，固定的；标准尺寸的，中号的；普通的，平凡的；常备军的，正规军的；（动词）规则的；（人）正常通便的，月经正常的；完全的，彻底的；均匀的，端正的；正规的，正当的；（冲浪等）左腿在前的",
+      "n. 常客，老主顾；主演，主力队员；正规军人，职业军人；普通产品，普通装；（区别于世俗教士的）修道者，教士",
+      "【名】  （Regular）（以）雷古拉尔（人名）"
+    ]
+  },
+  "favorite": {
+    "w": "favorite",
+    "p": "ˈfeɪvərɪt; ˈfeɪvrət; ˈfeɪvərət",
+    "uk": "ˈfeɪvərɪt; ˈfeɪvərət",
+    "s": 4,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj. （美国英语）最受喜爱的，最中意的（同 favourite）",
+      "n. 受喜爱的人（或事物），最爱；（比赛或竞赛中）最有希望的获胜者，热门；（计算机、互联网）收藏夹；收藏项（如网页书签）；（Favorite）（美）费沃里特（人名）",
+      "v. （计算机、互联网）把……添加到收藏夹，收藏（网页等）"
+    ]
+  },
+  "picks": {
+    "w": "picks",
+    "p": "pɪks",
+    "uk": "pɪks",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you pick a particular person or thing, you choose that one.",
+        "zh": "挑选",
+        "ex": [
+          {
+            "en": "Mr. Nowell had picked ten people to interview for six sales jobs in Dallas.",
+            "zh": "诺埃尔先生为在达拉斯的六个销售职位挑选了十人进行面试。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "You can refer to the best things or people in a particular group as the pick of that group. 精华;",
+        "zh": "精英",
+        "ex": [
+          {
+            "en": "The boys here are the pick of the high school's football players.",
+            "zh": "这儿的男孩都是该中学足球队的精英。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When you pick flowers, fruit, or leaves, you break them off the plant or tree and collect them.",
+        "zh": "采摘",
+        "ex": [
+          {
+            "en": "She used to pick flowers in the Adirondacks.",
+            "zh": "她以前常去阿迪朗达克山采花。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you pick something from a place, you remove it from there with your fingers or your hand.",
+        "zh": "拿走",
+        "ex": [
+          {
+            "en": "He picked the napkin from his lap and placed it alongside his plate.",
+            "zh": "他从腿上拿起餐巾，放在他的盘子旁边。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （pick 的复数）选择；被选中的人（或事物）；预测；镐，鹤嘴锄；凿；拨片，弹片；选秀权；精华；收获量",
+      "v. （pick 的第三人称单数）挑选；拾起；挖；采摘；偷窃；撬（锁）"
+    ]
+  },
+  "rank-and-file": {
+    "w": "rank-and-file",
+    "p": "ˌræŋk ən ˈfaɪl",
+    "uk": "ˌræŋk ən ˈfaɪl",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "The rank and file are the ordinary members of an organization or the ordinary workers in a company, as opposed to its leaders or managers.",
+        "zh": "普通成员",
+        "ex": [
+          {
+            "en": "There was widespread support for him among the rank and file.",
+            "zh": "在普通员工中他得到广泛的支持。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 士兵的；一般大众的；一般成员的"
+    ]
+  },
+  "communications": {
+    "w": "communications",
+    "p": "kəmˌjuːnɪˈkeɪʃənz",
+    "uk": "kəmˌjuːnɪˈkeɪʃənz",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "Communications are the systems and processes that are used to communicate or broadcast information, especially by means of electricity or radio waves.",
+        "zh": "通信",
+        "ex": [
+          {
+            "en": "...a communications satellite.",
+            "zh": "…一颗通信卫星。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A communication is a message.",
+        "zh": "信息",
+        "ex": [
+          {
+            "en": "The ambassador has brought with him a communication from the president.",
+            "zh": "该大使从总统那里带来了一则信息。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 通信，通讯，交通联系；信息，书信，电话（communication 的复数）；传播学"
+    ]
+  },
+  "pressured": {
+    "w": "pressured",
+    "p": "ˈpreʃərd",
+    "uk": "ˈpreʃəd",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Pressure is force that you produce when you press hard on something. (用力按压而产生的)",
+        "zh": "压力",
+        "ex": [
+          {
+            "en": "She kicked at the door with her foot, and the pressure was enough to open it.",
+            "zh": "她用脚踢门，其产生的压力足以把门打开。"
+          },
+          {
+            "en": "The pressure of his fingers had relaxed.",
+            "zh": "他手指的压力已经减弱了。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "The pressure in a place or container is the force produced by the quantity of gas or liquid in that place or container. (某地或某容器内的气体或液体产生的)",
+        "zh": "压力",
+        "ex": [
+          {
+            "en": "The window in the cockpit had blown in and the pressure dropped dramatically.",
+            "zh": "驾驶舱的窗子已向内破裂，气压骤然下降。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If there is pressure on a person, someone is trying to persuade or force them to do something. (因极力劝说或强迫某人做某事而造成的)",
+        "zh": "压力",
+        "ex": [
+          {
+            "en": "He may have put pressure on her to agree.",
+            "zh": "他可能已对她施压让她同意。"
+          },
+          {
+            "en": "A lot of dot-coms were under pressure from their investors.",
+            "zh": "很多网络公司那时都在承受着来自其投资者的压力。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If you are experiencing pressure, you feel that you must do a lot of tasks or make a lot of decisions in very little time, or that people expect a lot from you. (因任务紧、决策时间短或别人的期望多而感到的)",
+        "zh": "压力",
+        "ex": [
+          {
+            "en": "Can you work under pressure?",
+            "zh": "你能在压力下工作吗？"
+          },
+          {
+            "en": "Even if I had the talent to play tennis I couldn't stand the pressure.",
+            "zh": "即使我有打网球的天资，我也承受不了那种压力。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 受压的，感受到压力的，压力大的",
+      "v. 迫使，对…施加压力（pressure 的过去式和过去分词）"
+    ]
+  },
+  "devising": {
+    "w": "devising",
+    "p": "dɪˈvaɪzɪŋ",
+    "uk": "dɪˈvaɪzɪŋ",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you devise a plan, system, or machine, you have the idea for it and design it. 构思;",
+        "zh": "设计",
+        "ex": [
+          {
+            "en": "We devised a scheme to help him.",
+            "zh": "我们想出了一个计划来帮助他。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. devise 的现在分词：构思，设计，发明",
+      "n. 设计、发明、构想的行为或过程"
+    ]
+  },
+  "adopt": {
+    "w": "adopt",
+    "p": "əˈdɑːpt",
+    "uk": "əˈdɒpt",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you adopt a new attitude, plan, or way of behaving, you begin to have it. 采纳;",
+        "zh": "采用",
+        "ex": [
+          {
+            "en": "The United Nations General Assembly has adopted a resolution calling on all parties in the conflict to seek a political settlement.",
+            "zh": "联合国大会已采纳了一项呼吁所有冲突各方寻求政治解决的决议。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "采纳;",
+        "zh": "采用",
+        "ex": [
+          {
+            "en": "The group is working to promote the adoption of broadband wireless access over long distances.",
+            "zh": "该集团正在致力于推广远距离宽带无线访问的采用。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you adopt someone else's child, you take it into your own family and make it legally your son or daughter.",
+        "zh": "收养",
+        "ex": [
+          {
+            "en": "There are hundreds of people desperate to adopt a child.",
+            "zh": "有数以百计的人极其渴望收养小孩。"
+          }
+        ]
+      },
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "收养",
+        "zh": "",
+        "ex": [
+          {
+            "en": "They gave their babies up for adoption.",
+            "zh": "他们放弃了自己的婴儿让别人收养。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 收养；采取，采纳，接受；正式通过；选定（名字），承袭（风俗）；移居，定居；提名（某人）为候选人；保持（姿势）；（地方当局）承担（道路）维修保养责任"
+    ]
+  },
+  "constituents": {
+    "w": "constituents",
+    "p": "kənˈstɪtʃʊənt",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A constituent is someone who lives in a particular constituency, especially someone who is able to vote in an election.",
+        "zh": "选民",
+        "ex": [
+          {
+            "en": "He told his constituents that he would continue to represent them to the best of his ability.",
+            "zh": "他告诉他的选民们他会继续竭尽所能代表他们。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A constituent of a mixture, substance, or system is one of the things from which it is formed.",
+        "zh": "成分",
+        "ex": [
+          {
+            "en": "Caffeine is the active constituent of drinks such as tea and coffee.",
+            "zh": "咖啡因是茶和咖啡这类饮品的活性成分。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "The constituent parts of something are the things from which it is formed.",
+        "zh": "构成的",
+        "ex": [
+          {
+            "en": "...a plan to split the company into its constituent parts and sell them separately.",
+            "zh": "…一项把公司拆分为各构成部分然后分别出售的计划。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 成分，组分，构成要素（constituent 的复数）；选民，选区居民；（金融）成分股，指数成分股；（语言学）句法成分，语法成分"
+    ]
+  },
+  "foods": {
+    "w": "foods",
+    "p": "fuːdz",
+    "uk": "fuːdz",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-MASS",
+        "tip": "集合名词",
+        "en": "Food is what people and animals eat.",
+        "zh": "食物",
+        "ex": [
+          {
+            "en": "Enjoy your food.",
+            "zh": "用餐愉快。"
+          },
+          {
+            "en": "...frozen foods.",
+            "zh": "…冷冻食品。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you give someone food for thought, you make them think carefully about something.",
+        "zh": "发人深思的事",
+        "ex": [
+          {
+            "en": "Her speech offers much food for thought.",
+            "zh": "她的演讲有许多发人深思的内容。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 食物，食品（food 的复数，尤指不同种类的食物）"
+    ]
+  },
+  "size": {
+    "w": "size",
+    "p": "saɪz",
+    "uk": "saɪz",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "The size of something is how big or small it is. Something's size is determined by comparing it to other things, counting it, or measuring it. 大小;",
+        "zh": "规模",
+        "ex": [
+          {
+            "en": "In 1970 the average size of a French farm was 19 hectares.",
+            "zh": "1970年法国农场的平均面积是19公顷。"
+          },
+          {
+            "en": "...shelves containing books of various sizes.",
+            "zh": "…摆放着大大小小书籍的书架。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "The size of something is the fact that it is very large. 巨大;",
+        "zh": "庞大",
+        "ex": [
+          {
+            "en": "He knows the size of the task.",
+            "zh": "他知道任务很重。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A size is one of a series of graded measurements, especially for things such as clothes or shoes. 尺寸;",
+        "zh": "尺码",
+        "ex": [
+          {
+            "en": "My sister is the same height but only a size 12.",
+            "zh": "我妹妹的身高一样，但只穿12码的。"
+          }
+        ]
+      },
+      {
+        "pos": "V",
+        "tip": "动词",
+        "en": "to sort according to size",
+        "zh": "按大小排列",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 大小，尺寸；庞大，巨大；数量，规模；（尤指衣服、鞋子等的）尺寸，尺码；特定尺寸；相应尺码的人（或衣物）；（使纸张、布料坚挺且光亮的）浆料，（贴壁纸用的）涂料",
+      "v. 依大小分类（或排列）；按一定大小制作；改变......的大小； 给（衣服、纸张等）上浆，给......涂胶； 大致评价，估量；估算（或测量某物）大小；可比拟",
+      "adj. 一定大小（或尺码）的"
+    ]
+  },
+  "harmful": {
+    "w": "harmful",
+    "p": "ˈhɑːrmfl",
+    "uk": "ˈhɑːmfl",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Something that is harmful has a bad effect on something else, especially on a person's health. (尤指对健康)",
+        "zh": "有害的",
+        "ex": [
+          {
+            "en": "...the harmful effects of smoking.",
+            "zh": "…吸烟的危害。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 有害的，造成伤害的"
+    ]
+  },
+  "eat": {
+    "w": "eat",
+    "p": "iːt",
+    "uk": "iːt",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "When you eat something, you put it into your mouth, chew it, and swallow it.",
+        "zh": "吃",
+        "ex": [
+          {
+            "en": "She was eating a sandwich.",
+            "zh": "她正在吃一个三明治。"
+          },
+          {
+            "en": "I ate slowly and without speaking.",
+            "zh": "我慢慢地吃着，没讲话。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you eat sensibly or healthily, you eat food that is good for you.",
+        "zh": "饮食",
+        "ex": [
+          {
+            "en": "...a campaign to persuade people to eat more healthily.",
+            "zh": "…一场劝说人们健康饮食的运动。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you eat, you have a meal.",
+        "zh": "吃饭",
+        "ex": [
+          {
+            "en": "Let's go out to eat.",
+            "zh": "我们出去吃饭吧。"
+          },
+          {
+            "en": "We ate lunch together every day.",
+            "zh": "我们每天一起吃午餐。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If something is eating you, it is annoying or worrying you.",
+        "zh": "烦扰",
+        "ex": [
+          {
+            "en": "\"What the hell's eating you?\" he demanded.",
+            "zh": "“到底是什么在烦你？”他问道。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 吃，吃饭；侵蚀，损耗；烦扰（be eating）",
+      "n. 少量食物，点心"
+    ]
+  },
+  "labeling": {
+    "w": "labeling",
+    "p": "ˈleɪblɪŋ",
+    "uk": "ˈleɪblɪŋ",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A label is a piece of paper or plastic that is attached to an object in order to give information about it.",
+        "zh": "标签",
+        "ex": [
+          {
+            "en": "He peered at the label on the bottle.",
+            "zh": "他注视着瓶子上的标签。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If something is labelled, a label is attached to it giving information about it.",
+        "zh": "贴标签于",
+        "ex": [
+          {
+            "en": "It requires foreign frozen-food imports to be clearly labelled.",
+            "zh": "它要求外国进口冷冻食品要粘贴明确的标签。"
+          },
+          {
+            "en": "The produce was labelled \"Made in China.\"",
+            "zh": "该产品上贴有“中国制造”的标签。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you say that someone or something is labelled as a particular thing, you mean that people generally describe them that way and you think that this is unfair.",
+        "zh": "把…称为",
+        "ex": [
+          {
+            "en": "It won't be labelled in any way as a military expedition.",
+            "zh": "它无论如何也称不上是一次军事远征。"
+          },
+          {
+            "en": "It does not matter whether these duties are labelled \"duties\" or \"tasks\".",
+            "zh": "这些义务被称作“义务”还是“任务”都无关紧要。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 标签；贴标签；标记；（计算机）标号",
+      "v. 贴标签；分类，把…归类为，称…为（label 的现在分词）"
+    ]
+  },
+  "sizes": {
+    "w": "sizes",
+    "p": "ˈsaɪzɪz",
+    "uk": "ˈsaɪzɪz",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "The size of something is how big or small it is. Something's size is determined by comparing it to other things, counting it, or measuring it. 大小;",
+        "zh": "规模",
+        "ex": [
+          {
+            "en": "In 1970 the average size of a French farm was 19 hectares.",
+            "zh": "1970年法国农场的平均面积是19公顷。"
+          },
+          {
+            "en": "...shelves containing books of various sizes.",
+            "zh": "…摆放着大大小小书籍的书架。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "The size of something is the fact that it is very large. 巨大;",
+        "zh": "庞大",
+        "ex": [
+          {
+            "en": "He knows the size of the task.",
+            "zh": "他知道任务很重。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A size is one of a series of graded measurements, especially for things such as clothes or shoes. 尺寸;",
+        "zh": "尺码",
+        "ex": [
+          {
+            "en": "My sister is the same height but only a size 12.",
+            "zh": "我妹妹的身高一样，但只穿12码的。"
+          }
+        ]
+      },
+      {
+        "pos": "V",
+        "tip": "动词",
+        "en": "to sort according to size",
+        "zh": "按大小排列",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 大小，尺寸，规模；尺码，号码（size 的复数形式）",
+      "v. size 的第三人称单数形式：按大小排列；给…上浆（或上涂料）"
+    ]
   }
 }
