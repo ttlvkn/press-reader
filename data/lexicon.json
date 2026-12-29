@@ -262381,5 +262381,1049 @@
       "n. 大小，尺寸，规模；尺码，号码（size 的复数形式）",
       "v. size 的第三人称单数形式：按大小排列；给…上浆（或上涂料）"
     ]
+  },
+  "bom": {
+    "w": "bom",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "abbr. 物料清单（Bill of Materiel）",
+      "n. （Bom）人名；（法、葡、瑞典、芬）博姆"
+    ]
+  },
+  "heat": {
+    "w": "heat",
+    "p": "hiːt",
+    "uk": "hiːt",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When you heat something, you raise its temperature, for example, by using a flame or a special piece of equipment.",
+        "zh": "加热",
+        "ex": [
+          {
+            "en": "Meanwhile, heat the tomatoes and oil in a pan.",
+            "zh": "与此同时，将西红柿和油放在平底锅里加热。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Heat is warmth or the quality of being hot.",
+        "zh": "热",
+        "ex": [
+          {
+            "en": "The seas store heat and release it gradually during cold periods.",
+            "zh": "海洋储存热量，并在寒冷季节里逐渐将其释放。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "The heat is very hot weather.",
+        "zh": "高温天气",
+        "ex": [
+          {
+            "en": "As an asthmatic, he cannot cope with the heat and humidity.",
+            "zh": "身为气喘病患者，他受不了炎热与潮湿。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "The heat of something is the temperature of something that is warm or that is being heated.",
+        "zh": "热度",
+        "ex": [
+          {
+            "en": "Adjust the heat of the barbecue by opening and closing the air vents.",
+            "zh": "通过开关气阀来调节烧烤架的热度。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 热能，热量；炎热，高温；（做饭的）热源，热度；辣味；愤怒，激动；压力，逼迫；暖气；预赛；（尤指在熔炉中熔炼金属时的）单次熔炼",
+      "v. 激起，使激动；加热，使变暖"
+    ]
+  },
+  "ease": {
+    "w": "ease",
+    "p": "iːz",
+    "uk": "iːz",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you do something with ease, you do it easily, without difficulty or effort.",
+        "zh": "轻易地",
+        "ex": [
+          {
+            "en": "Anne was intelligent and capable of passing her exams with ease.",
+            "zh": "安妮很聪明，能够轻易地通过考试。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If you talk about the ease of a particular activity, you are referring to the way that it has been made easier to do, or to the fact that it is already easy to do.",
+        "zh": "简便",
+        "ex": [
+          {
+            "en": "For ease of reference, only the relevant extracts of the regulations are included.",
+            "zh": "为便于参阅，只收录了相关条例的摘录。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Ease is the state of being very comfortable and able to live as you want, without any worries or problems. 舒适;",
+        "zh": "悠闲",
+        "ex": [
+          {
+            "en": "She lived a life of ease.",
+            "zh": "她过着悠闲自在的生活。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If something unpleasant eases or if you ease it, it is reduced in degree, speed, or intensity. 减轻;",
+        "zh": "减缓",
+        "ex": [
+          {
+            "en": "Tensions had eased.",
+            "zh": "紧张缓解了。"
+          },
+          {
+            "en": "I gave him some brandy to ease the pain.",
+            "zh": "我给了他一些白兰地以减轻疼痛。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 容易；舒适，自在",
+      "v. 减轻，缓和，放松；缓缓移动；使容易；降低；使离职；熟悉"
+    ]
+  },
+  "waits": {
+    "w": "waits",
+    "p": "weɪts",
+    "uk": "weɪts",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "When you wait for something or someone, you spend some time doing very little, because you cannot act until that thing happens or that person arrives.",
+        "zh": "等候",
+        "ex": [
+          {
+            "en": "I walk to a street corner and wait for the school bus.",
+            "zh": "我走到一个街道拐角处等校车。"
+          },
+          {
+            "en": "I waited to see how she responded.",
+            "zh": "我等着看她如何反应。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "等候",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The waiting became almost unbearable.",
+            "zh": "等待变得几乎令人难以忍受了。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A wait is a period of time in which you do very little, before something happens or before you can do something.",
+        "zh": "等待的时间",
+        "ex": [
+          {
+            "en": "...the four-hour wait for the organizers to declare the result.",
+            "zh": "…组织者们宣布结果前4个小时的等待。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If something is waiting for you, it is ready for you to use, have, or do. 等 (你) 使用; 等 (你)",
+        "zh": "去做",
+        "ex": [
+          {
+            "en": "There'll be a car waiting for you.",
+            "zh": "将会有辆车等着你。"
+          },
+          {
+            "en": "When we came home we had a meal waiting for us.",
+            "zh": "我们回到家时，有一顿饭正等着我们去享用。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 等候，等待；盼望，期待；推迟，延缓（wait 的第三人称单数）",
+      "n. 等待；等候的时间（wait 的复数）"
+    ]
+  },
+  "finland": {
+    "w": "finland",
+    "p": "ˈfɪnlənd",
+    "uk": "ˈfɪnlənd",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 芬兰（欧洲国家，首都赫尔辛基，全称芬兰共和国）"
+    ]
+  },
+  "port": {
+    "w": "port",
+    "p": "pɔːrt",
+    "uk": "pɔːt",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A port is a town by the sea or on a river that has a harbour.",
+        "zh": "港口城市",
+        "ex": [
+          {
+            "en": "...the Mediterranean port of Marseilles.",
+            "zh": "…地中海港口城市马赛。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A port is a harbour area where ships load and unload goods or passengers.",
+        "zh": "港口",
+        "ex": [
+          {
+            "en": "...the bridges that link the port area to the rest of the city.",
+            "zh": "…连接港口和城市的其余地区的各桥梁。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A port on a computer is a place where you can attach another piece of equipment such as a printer.",
+        "zh": "端口",
+        "ex": [
+          {
+            "en": "The devices, attached to a PC through standard ports, print bar codes onto envelopes.",
+            "zh": "这些设备通过标准端口和电脑相连，将条形码打印到信封上。"
+          }
+        ]
+      },
+      {
+        "pos": "V",
+        "tip": "动词",
+        "en": "to change (programs) from one system to another 改变(系统程序)",
+        "zh": "",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 港口，避风港；口岸，港口城市；（计算机）端口，接口；波尔图葡萄酒（产自葡萄牙）（=port wine）；（船、飞机等的）舷门，舷窗；射击孔，枪眼（=gun port）；通道，排气口；城门，城门洞；（计算机）移植（软件）；姿势，姿态；（军）斜持枪位置；旅行箱，旅行包",
+      "v. 转移，移植（软件）；使（船，舵）向左转；（军）斜持枪",
+      "【名】 （Port）（英）波特，（法）波尔，（德、俄、匈、捷）波尔特（人名）"
+    ]
+  },
+  "anti-aircraft": {
+    "w": "anti-aircraft",
+    "p": "ˌænti ˈerkræft",
+    "uk": "ˌænti ˈeəkrɑːft",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "of or relating to defence against aircraft attack",
+        "zh": "防空用的",
+        "ex": [
+          {
+            "en": "anti-aircraft batteries",
+            "zh": ""
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 防空用的",
+      "n. 防空兵器；防空部队（等于 antiaircraft）"
+    ]
+  },
+  "malfunction’": {
+    "w": "malfunction’",
+    "miss": true
+  },
+  "logic": {
+    "w": "logic",
+    "p": "ˈlɑːdʒɪk",
+    "uk": "ˈlɒdʒɪk",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Logic is a method of reasoning that involves a series of statements, each of which must be true if the statement before it is true. 逻辑 (学)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Apart from criminal investigation techniques, students learn forensic medicine, philosophy and logic.",
+            "zh": "除犯罪调查技术外，学生们还学习法医学、哲学和逻辑学。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "The logic of a conclusion or an argument is its quality of being correct and reasonable. (结论或观点的)",
+        "zh": "逻辑",
+        "ex": [
+          {
+            "en": "I don't follow the logic of your argument.",
+            "zh": "我不理解你观点的逻辑。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "A particular kind of logic is the way of thinking and reasoning about things that is characteristic of a particular type of person or particular field of activity. (某种人或某行为领域的)",
+        "zh": "逻辑",
+        "ex": [
+          {
+            "en": "The plan was based on sound commercial logic.",
+            "zh": "这个计划建立在合理的商业逻辑之上。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 逻辑，（做某事的）道理；推理方法，逻辑学；（事实或事件的）规律，相互联系；（计算机或电器的）逻辑操作"
+    ]
+  },
+  "latin": {
+    "w": "latin",
+    "p": "ˈlætn",
+    "uk": "ˈlætɪn",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Latin is the language which the ancient Romans used to speak.",
+        "zh": "拉丁语",
+        "ex": []
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Latin countries are countries where Spanish, or perhaps Portuguese, Italian, or French, is spoken. You can also use Latin to refer to things and people that come from these countries. 拉丁语系的;",
+        "zh": "拉丁语国家的",
+        "ex": [
+          {
+            "en": "Cuba was one of the least Catholic of the Latin countries.",
+            "zh": "古巴是拉丁语国家中最不信仰天主教的国家之一。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. （常大写）拉丁语的，拉丁文的；拉丁人的；拉丁字母的；拉丁语系的；拉丁美洲的",
+      "n. （常大写）拉丁语，拉丁文；拉丁人（尤指拉丁美洲人）；古拉丁人"
+    ]
+  },
+  "forays": {
+    "w": "forays",
+    "p": "",
+    "uk": "",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If you make a foray into a new or unfamiliar type of activity, you start to become involved in it.",
+        "zh": "涉足",
+        "ex": [
+          {
+            "en": "Emporio Armani, the Italian fashion house, has made a discreet foray into furnishings.",
+            "zh": "意大利时装公司恩波利·阿玛尼已谨慎地涉足室内装饰业。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "You can refer to a short trip that you make as a foray if it seems to involve excitement or risk, for example, because it is to an unfamiliar place or because you are looking for a particular thing. (带有刺激性或冒险性的)",
+        "zh": "短程旅行",
+        "ex": [
+          {
+            "en": "Most guests make at least one foray into the town.",
+            "zh": "大多数客人至少去过一次城里。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If a group of soldiers make a foray into enemy territory, they make a quick attack there, and then return to their own territory.",
+        "zh": "突袭",
+        "ex": [
+          {
+            "en": "These base camps were used by the PKK guerrillas to make forays into Turkey.",
+            "zh": "这些基地营被库尔德工人党游击队用来对土耳其进行突袭。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n．突袭，短暂的尝试：一次短暂的尝试或进入一个新的领域或活动。",
+      "v．突袭，进行短暂尝试：进行一次短暂的尝试或进入一个新的领域或活动。"
+    ]
+  },
+  "animating": {
+    "w": "animating",
+    "p": "ˈænɪmeɪtɪŋ",
+    "uk": "ˈænɪmeɪtɪŋ",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Something that is animate has life, in contrast to things like stones and machines which do not.",
+        "zh": "有生命的",
+        "ex": [
+          {
+            "en": "Natural philosophy involved the study of all aspects of the material world, animate and inanimate.",
+            "zh": "自然哲学涉及到了对包括有生命体与无生命体的物质世界的全面研究。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To animate something means to make it lively or more cheerful.",
+        "zh": "使有生气",
+        "ex": [
+          {
+            "en": "There was precious little about the cricket to animate the crowd.",
+            "zh": "这场板球比赛极少有让观众兴奋的地方。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 有生气的；启发的，令人鼓舞的",
+      "v. 赋予生命；使有生气、活跃；制作动画（animate 的现在分词）"
+    ]
+  },
+  "sophisticated": {
+    "w": "sophisticated",
+    "p": "səˈfɪstɪkeɪtɪd",
+    "uk": "səˈfɪstɪkeɪtɪd",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A sophisticated machine, device, or method is more advanced or complex than others. 高级的;",
+        "zh": "复杂的",
+        "ex": [
+          {
+            "en": "Honeybees use one of the most sophisticated communication systems of any insect.",
+            "zh": "蜜蜂所使用的交流系统是昆虫中最复杂的之一。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Someone who is sophisticated is comfortable in social situations and knows about culture, fashion, and other matters that are considered socially important. 老练的;",
+        "zh": "久经世故的",
+        "ex": [
+          {
+            "en": "Claude was a charming, sophisticated companion.",
+            "zh": "克劳德是个有魅力、见多识广的伙伴。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A sophisticated person is intelligent and knows a lot, so that they are able to understand complicated situations.",
+        "zh": "干练的",
+        "ex": [
+          {
+            "en": "These people are very sophisticated observers of the foreign policy scene.",
+            "zh": "这些人是外交政策领域干练的观察家。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 见多识广的，老练的，见过世面的；复杂巧妙的，先进的，精密的；水平高的，在行的；时尚的，精致的",
+      "v. 使老于世故；使（设备、技术等）更复杂先进；（老练地）讲话（或推理）（sophisticate 的过去式和过去分词形式）"
+    ]
+  },
+  "restrict": {
+    "w": "restrict",
+    "p": "rɪˈstrɪkt",
+    "uk": "rɪˈstrɪkt",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you restrict something, you put a limit on it in order to reduce it or prevent it from becoming too great.",
+        "zh": "限制",
+        "ex": [
+          {
+            "en": "There is talk of raising the admission requirements to restrict the number of students on campus.",
+            "zh": "有提高录取条件来限制校园里学生数量的说法。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "限制",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Since the costs of science were rising faster than inflation, some restriction on funding was necessary.",
+            "zh": "既然科学成本上涨快于通货膨胀，资助上的一些限制是必要的。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To restrict the movement or actions of someone or something means to prevent them from moving or acting freely.",
+        "zh": "限制",
+        "ex": [
+          {
+            "en": "The government imprisoned dissidents, forbade travel, and restricted the press.",
+            "zh": "政府关押了持不同政见者，禁止了出游，限制了新闻自由。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "限制",
+        "zh": "",
+        "ex": [
+          {
+            "en": "...the justification for this restriction of individual liberty.",
+            "zh": "…对限制个人自由的辩护。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 限制，控制（大小、数量、范围）；限制（活动或行为），妨碍；约束，管束；（以法规）限制；封锁（消息）"
+    ]
+  },
+  "revival": {
+    "w": "revival",
+    "p": "rɪˈvaɪvl",
+    "uk": "rɪˈvaɪvl",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "When there is a revival of something, it becomes active or popular again. 再流行;",
+        "zh": "复兴",
+        "ex": [
+          {
+            "en": "This return to realism has produced a revival of interest in a number of artists.",
+            "zh": "这次向现实主义的回归引起了对许多艺术家兴趣的复苏。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A revival is a new production of a play, an opera, or a ballet.",
+        "zh": "新版演出",
+        "ex": [
+          {
+            "en": "...John Clement's revival of Chekhov's \"The Seagull.\"",
+            "zh": "…约翰•克莱门的新版特契诃夫的《海鸥》。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "A revival meeting is a public religious event that is intended to make people more interested in Christianity. 奋兴 (布道会)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "He toured the country organizing revival meetings.",
+            "zh": "他巡游全国，组织奋兴布道会。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 复兴，复苏；再流行；（旧剧的）重新上演；（复兴基督教信仰的）奋兴布道会；（体力或活力的）重振"
+    ]
+  },
+  "cvs": {
+    "w": "cvs",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ABBREVIATION for",
+        "tip": "",
+        "en": "(in Britain) Council of Voluntary Service (英国)",
+        "zh": "义务服务委员会",
+        "ex": []
+      }
+    ],
+    "d": [
+      "abbr. 计算机并行版本系统（Concurrent Version System）；绒毛膜绒毛样检（Chorionic Villus Sampling）"
+    ]
+  },
+  "bot-generated": {
+    "w": "bot-generated",
+    "miss": true
+  },
+  "facet": {
+    "w": "facet",
+    "p": "ˈfæsɪt",
+    "uk": "ˈfæsɪt; ˈfæsət",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A facet of something is a single part or aspect of it.",
+        "zh": "方面",
+        "ex": [
+          {
+            "en": "The caste system shapes nearly every facet of Indian life.",
+            "zh": "种姓制度几乎决定了印度生活的各个方面。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The facets of a diamond or other precious stone are the flat surfaces that have been cut on its outside. (钻石等的)",
+        "zh": "刻面",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 部分，方面；（宝石的）琢面，刻面；（构成昆虫或甲壳动物复眼的）小眼面",
+      "v. 在……上琢面"
+    ]
+  },
+  "havana": {
+    "w": "havana",
+    "p": "həˈvænə",
+    "uk": "həˈvænə",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 哈瓦那（古巴城市）；哈瓦那雪茄烟"
+    ]
+  },
+  "praised": {
+    "w": "praised",
+    "p": "preɪzd",
+    "uk": "preɪzd",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you praise someone or something, you express approval for their achievements or qualities.",
+        "zh": "称赞",
+        "ex": [
+          {
+            "en": "The American president praised Turkey for its courage.",
+            "zh": "美国总统称赞了土耳其的勇气。"
+          },
+          {
+            "en": "Many others praised Sanford for taking a strong stand.",
+            "zh": "还有许多人称赞桑福德立场坚定。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Praise is what you say or write about someone when you are praising them.",
+        "zh": "赞美",
+        "ex": [
+          {
+            "en": "All the ladies are full of praise for the staff and service they received.",
+            "zh": "所有女士对工作人员和她们得到的服务赞不绝口。"
+          },
+          {
+            "en": "I have nothing but praise for the police.",
+            "zh": "我对警察只有赞扬。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 称赞，表扬（praise 的过去式和过去分词）",
+      "adj. 被称赞的，受表扬的"
+    ]
+  },
+  "condemnations": {
+    "w": "condemnations",
+    "p": "",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Condemnation is the act of saying that something or someone is very bad and unacceptable. 谴责;",
+        "zh": "责备",
+        "ex": [
+          {
+            "en": "There was widespread condemnation of Saturday's killings.",
+            "zh": "人们对星期六的几起杀人事件给予谴责。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n．",
+      "1. 谴责，指责：对某人或某事的强烈不满和反对。",
+      "2. 定罪，判刑：法律上对某人的罪行的判定和处罚。"
+    ]
+  },
+  "bold": {
+    "w": "bold",
+    "p": "boʊld",
+    "uk": "bəʊld",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Someone who is bold is not afraid to do things that involve risk or danger. 无畏的;",
+        "zh": "大胆的",
+        "ex": [
+          {
+            "en": "Amrita becomes a bold, daring rebel.",
+            "zh": "阿莫瑞塔成了一位英勇无畏的反叛者。"
+          },
+          {
+            "en": "In 1960 this was a bold move.",
+            "zh": "在1960年，这是一个大胆的举动。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "无畏地;",
+        "zh": "大胆地",
+        "ex": [
+          {
+            "en": "You must act boldly and confidently.",
+            "zh": "你必须表现得大胆、自信。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Someone who is bold is not shy or embarrassed in the company of other people.",
+        "zh": "大胆的",
+        "ex": [
+          {
+            "en": "I don't feel I'm being bold, because it's always been natural for me to just speak out about whatever disturbs me.",
+            "zh": "我并不认为自己莽撞，因为无论什么事令我不安我就说出来，对我这一直以来是很自然的事。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "大胆地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "\"You should do it,\" the girl said, boldly.",
+            "zh": "这个女孩大胆地说道：“你应该这么做。”"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 大胆自信的，敢于冒险的；冒失的，鲁莽的；明显的，轮廓突出的；粗体的，黑体的；陡峭的",
+      "n. 黑体，粗体",
+      "【名】 （Bold）（英、德、罗、捷、瑞典）博尔德（人名）"
+    ]
+  },
+  "bets": {
+    "w": "bets",
+    "p": "bets",
+    "uk": "bets",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you bet on the result of a horse race, football game, or other event, you give someone a sum of money which they give you back with extra money if the result is what you predicted, or which they keep if it is not. 对…下注;",
+        "zh": "下赌注",
+        "ex": [
+          {
+            "en": "Jockeys are forbidden to bet on the outcome of races.",
+            "zh": "职业赛马骑师们被禁止对比赛结果下注。"
+          },
+          {
+            "en": "I bet $20 on a horse called Premonition.",
+            "zh": "我在那匹名叫“预言”的赛马身上下了$20的赌注。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Bet is also a noun.",
+        "zh": "下注",
+        "ex": [
+          {
+            "en": "Do you always have a bet on the Kentucky Derby?",
+            "zh": "你总是在肯塔基赛马大会上赌马吗？"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "赌注",
+        "zh": "",
+        "ex": [
+          {
+            "en": "...his thousand-dollar fine for illegal betting.",
+            "zh": "…他因非法赌博而受的千元罚款。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A bet is a sum of money which you give to someone when you bet.",
+        "zh": "赌金",
+        "ex": [
+          {
+            "en": "You can put a bet on almost anything these days.",
+            "zh": "如今，你几乎可以就任何事下赌注。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "abbr. 北京英语水平考试（Beijing English Testing System）",
+      "n. （Bets）人名；（俄）贝茨"
+    ]
+  },
+  "adair": {
+    "w": "adair",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 亚岱尔（男子名）；阿戴尔（美国城市名）"
+    ]
+  },
+  "favourite": {
+    "w": "favourite",
+    "p": "ˈfeɪvərɪt",
+    "uk": "ˈfeɪvərɪt",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Your favourite thing or person of a particular type is the one you like most.",
+        "zh": "最喜欢的",
+        "ex": [
+          {
+            "en": "He celebrated by opening a bottle of his favourite champagne.",
+            "zh": "他开了一瓶他最喜欢的香槟来庆祝。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Favourite is also a noun.",
+        "zh": "最喜欢的人或物",
+        "ex": [
+          {
+            "en": "The Metropole is my favourite. I love those huge, anonymous hotels.",
+            "zh": "京都酒店是我最喜欢的酒店。我喜爱那些没名气的大酒店。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you refer to something as an old favourite, you mean that it has been in existence for a long time and everyone knows it or likes it.",
+        "zh": "名牌老产品",
+        "ex": [
+          {
+            "en": "This recipe is an adaptation of an old favourite.",
+            "zh": "这个食谱是一个传统名食谱的改编。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The favourite in a race or contest is the competitor that is expected to win. In a team game, the team that is expected to win is referred to as the favourites.",
+        "zh": "夺冠热门",
+        "ex": [
+          {
+            "en": "The U.S. team is considered one of the favourites in next month's games.",
+            "zh": "美国队被认为是下月比赛的夺冠热门之一。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 特别受喜爱的",
+      "n. 特别喜爱的人（或事物）；最有希望获胜者；收藏夹，书签",
+      "v. 把……添加到收藏夹"
+    ]
+  },
+  "lesser-known": {
+    "w": "lesser-known",
+    "p": "ˌlesər ˈnoʊn",
+    "uk": "ˈlesə ˌnəʊn",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj. 较不知名的，鲜为人知的，较罕为人知的"
+    ]
+  },
+  "victim": {
+    "w": "victim",
+    "p": "ˈvɪktɪm",
+    "uk": "ˈvɪktɪm; ˈvɪktəm",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A victim is someone who has been hurt or killed.",
+        "zh": "受害者",
+        "ex": [
+          {
+            "en": "Statistically our chances of being the victims of violent crime are remote.",
+            "zh": "从统计上来看，我们成为暴力犯罪受害者的可能性是微乎其微的。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A victim is someone who has suffered as a result of someone else's actions or beliefs, or as a result of unpleasant circumstances.",
+        "zh": "牺牲品",
+        "ex": [
+          {
+            "en": "He was a victim of racial prejudice.",
+            "zh": "他是种族偏见的一个牺牲品。"
+          },
+          {
+            "en": "He described himself and Altman as victims rather than participants in the scandal.",
+            "zh": "他把自己和奥尔特曼描述成这一丑闻的受害者，而不是参与者。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 受害者，罹难者；（面对不幸事件或虐待时的）无助者，患病者；牺牲品，祭品；受骗者"
+    ]
+  },
+  "precision": {
+    "w": "precision",
+    "p": "prɪˈsɪʒn",
+    "uk": "prɪˈsɪʒn",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If you do something with precision, you do it exactly as it should be done.",
+        "zh": "准确性",
+        "ex": [
+          {
+            "en": "The choir sang with precision.",
+            "zh": "合唱团的演唱准确无误。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 精确（性），准确（性）；严谨，细致；（测量、计算或说明的）精确化（尤以数字表现）",
+      "adj. （设计）精密的，精确的；要求技术精确的，（行动）精确的"
+    ]
   }
 }
