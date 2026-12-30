@@ -263425,5 +263425,1487 @@
       "n. 精确（性），准确（性）；严谨，细致；（测量、计算或说明的）精确化（尤以数字表现）",
       "adj. （设计）精密的，精确的；要求技术精确的，（行动）精确的"
     ]
+  },
+  "swap": {
+    "w": "swap",
+    "p": "swɑːp",
+    "uk": "swɒp",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-RECIP",
+        "tip": "相互动词",
+        "en": "If you swap something with someone, you give it to them and receive a different thing in exchange.",
+        "zh": "交换",
+        "ex": [
+          {
+            "en": "Next week they will swap places and will repeat the switch weekly.",
+            "zh": "下周他们将互换位置，以后将每周换一次。"
+          },
+          {
+            "en": "I know a sculptor who swaps her pieces for drawings by a well-known artist.",
+            "zh": "我知道有个雕塑家用她自己的作品去换一位著名画家的画作。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Swap is also a noun.",
+        "zh": "交换",
+        "ex": [
+          {
+            "en": "Over the long term, a swap of some kind is clearly in the public interest.",
+            "zh": "从长远看，有点交换显然是为了公共利益。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you swap one thing for another, you remove the first thing and replace it with the second, or you stop doing the first thing and start doing the second.",
+        "zh": "调换",
+        "ex": [
+          {
+            "en": "Despite the heat, he'd swapped his overalls for a suit and tie.",
+            "zh": "尽管天气炎热，他还是把他的工装裤换成了西装和领带。"
+          },
+          {
+            "en": "He has swapped his hectic rock star's lifestyle for that of a country gentleman.",
+            "zh": "他已放弃紧张忙碌的摇滚明星的生活，改做乡村绅士。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 交换，交易； 用……替换，把……换成；交换（工作或岗位）； 交流（各自的经历、想法等）；停下（手头的事）改做",
+      "n. 交易，交换；交易物，交换物；交换工作；（财政）换期，互惠信贷"
+    ]
+  },
+  "prisoner": {
+    "w": "prisoner",
+    "p": "ˈprɪznər",
+    "uk": "ˈprɪznə(r)",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A prisoner is a person who is kept in a prison as a punishment for a crime that they have committed.",
+        "zh": "囚犯",
+        "ex": [
+          {
+            "en": "The committee is concerned about the large number of prisoners sharing cells.",
+            "zh": "该委员会很关心共用牢房的大量犯人。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A prisoner is a person who has been captured by an enemy, for example, in war.",
+        "zh": "俘虏",
+        "ex": [
+          {
+            "en": "...wartime hostages and concentration-camp prisoners.",
+            "zh": "…战时的人质们和集中营的战俘们。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 犯人，囚犯；俘虏，战俘；为……所困的人"
+    ]
+  },
+  "truce": {
+    "w": "truce",
+    "p": "truːs",
+    "uk": "truːs",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A truce is an agreement between two people or groups of people to stop fighting or arguing for a short time.",
+        "zh": "停战协议",
+        "ex": [
+          {
+            "en": "The fighting of recent days has given way to an uneasy truce between the two sides.",
+            "zh": "最近几天的交战已结束，双方好不容易达成了休战协议。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 停战协定，休战，停战期",
+      "v. 停战；以休战结束",
+      "【名】 （Truce）（英）特鲁斯（人名）"
+    ]
+  },
+  "ratio": {
+    "w": "ratio",
+    "p": "ˈreɪʃioʊ",
+    "uk": "ˈreɪʃiəʊ",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A ratio is a relationship between two things when it is expressed in numbers or amounts. For example, if there are ten boys and thirty girls in a room, the ratio of boys to girls is 1:3, or one to three.",
+        "zh": "比率",
+        "ex": [
+          {
+            "en": "The adult to child ratio is one to six.",
+            "zh": "成人与儿童之比是1比6。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 比率，比例"
+    ]
+  },
+  "predicts": {
+    "w": "predicts",
+    "p": "prɪˈdɪkts",
+    "uk": "prɪˈdɪkts",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you predict an event, you say that it will happen.",
+        "zh": "预言",
+        "ex": [
+          {
+            "en": "The latest opinion polls are predicting a very close contest.",
+            "zh": "最新的民意测验预言将是一场势均力敌的竞赛。"
+          },
+          {
+            "en": "He predicted that my hair would grow back \"in no time.\"",
+            "zh": "他预言我的头发会“马上”再长出来。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. （predict 的第三人称单数一般现在时形式）预测，预言：提前预知或预告某事将要发生；预示，表明：由迹象、数据或现象显示某事可能发生。"
+    ]
+  },
+  "pensioners": {
+    "w": "pensioners",
+    "p": "",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A pensioner is someone who receives a pension, especially a pension paid by the state to retired people. 养老金领取者;",
+        "zh": "抚恤金领取者",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 领退休金者（pensioner 的复数）"
+    ]
+  },
+  "pwc": {
+    "w": "pwc",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "abbr. 印刷线路卡（Printed Wiring Card）；太平洋沃克环流（Pacific Walker circulation）"
+    ]
+  },
+  "lowest": {
+    "w": "lowest",
+    "p": "ˈloʊɪst",
+    "uk": "ˈləʊɪst",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj. 最低的，最小的，最底下的（low 的最高级）；地位或等级最低的，最不重要的",
+      "adv. 最低地，最靠近地面地"
+    ]
+  },
+  "generative": {
+    "w": "generative",
+    "p": "ˈdʒenərətɪv",
+    "uk": "ˈdʒenərətɪv",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If something is generative, it is capable of producing something or causing it to develop. 有生产能力的;",
+        "zh": "令…生长的",
+        "ex": [
+          {
+            "en": "...the generative power of the sun.",
+            "zh": "...太阳催生万物的能力。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "In linguistics, generative is used to describe linguistic theories or models which are based on the idea that a single set of rules can explain how all the possible sentences of a language are formed. (语言学)",
+        "zh": "生成的",
+        "ex": []
+      }
+    ],
+    "d": [
+      "adj. 有生产力的，有生殖力的；（语言学）生成的"
+    ]
+  },
+  "graves": {
+    "w": "graves",
+    "p": "ɡreɪvz",
+    "uk": "ɡreɪvz",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "a white or red wine from the district around Bordeaux, France",
+        "zh": "格拉夫葡萄酒",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. grave 的复数；坟墓，墓穴；（废旧机器等的）堆积处；（Graves）格拉夫葡萄酒（法国波尔多格拉夫产区出产）；格雷夫斯，格拉费斯（Graves，英语姓氏）；（Graves' disease）（医学）格雷夫斯病，毒性弥漫性甲状腺肿"
+    ]
+  },
+  "kailum": {
+    "w": "kailum",
+    "miss": true
+  },
+  "prize-givers": {
+    "w": "prize-givers",
+    "miss": true
+  },
+  "reactions": {
+    "w": "reactions",
+    "p": "",
+    "uk": "",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Your reaction to something that has happened or something that you have experienced is what you feel, say, or do because of it.",
+        "zh": "反应",
+        "ex": [
+          {
+            "en": "Reaction to the visit is mixed.",
+            "zh": "对这次访问的反应不一。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A reaction against something is a way of behaving or doing something that is deliberately different from what has been done before.",
+        "zh": "反抗",
+        "ex": [
+          {
+            "en": "All new fashion starts out as a reaction against existing convention.",
+            "zh": "所有新时尚都是从反抗现存习俗开始的。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "If there is a reaction against something, it becomes unpopular.",
+        "zh": "抵触",
+        "ex": [
+          {
+            "en": "Premature moves in this respect might well provoke a reaction against the reform.",
+            "zh": "在这方面过早的行动可能会激起对改革的抵触。"
+          }
+        ]
+      },
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "Your reactions are your ability to move quickly in response to something, for example when you are in danger. 反应能力;",
+        "zh": "应变能力",
+        "ex": [
+          {
+            "en": "The sport requires very fast reactions.",
+            "zh": "这项运动要求很快的反应能力。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 反应，回应（reaction 的复数）；反应能力，应变能力（通常用复数）；（化学）化学反应；（医学）身体对药物、食物等产生的不良反应，过敏反应"
+    ]
+  },
+  "flamingos": {
+    "w": "flamingos",
+    "p": "fləˈmɪŋɡoʊz",
+    "uk": "fləˈmɪŋɡəʊz",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 火烈鸟，火鹤（flamingo 的复数）"
+    ]
+  },
+  "lgbtq": {
+    "w": "lgbtq",
+    "p": "ˌel dʒiː ˌbiː tiː ˈkjuː",
+    "uk": "ˌel dʒiː ˌbiː tiː ˈkjuː",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "女同性恋者（lesbians）、男同性恋者（gays）、双性恋者（bisexuals）、跨性别者（transgender）和酷儿（queer）的英文字母缩略词"
+    ]
+  },
+  "skin-bound": {
+    "w": "skin-bound",
+    "p": "skɪn baʊnd",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj. 皮肤硬缩的；患皮硬化病的"
+    ]
+  },
+  "curiosities": {
+    "w": "curiosities",
+    "p": "ˌkjʊriˈɑːsəti",
+    "uk": "ˌkjʊəriˈɒsəti",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Curiosity is a desire to know about something.",
+        "zh": "好奇心",
+        "ex": [
+          {
+            "en": "Ryle accepted more out of curiosity than anything else.",
+            "zh": "赖尔接受更多是出于好奇心而不是别的原因。"
+          },
+          {
+            "en": "...enthusiasm and genuine curiosity about the past.",
+            "zh": "…对过去的热情和真正的好奇。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A curiosity is something that is unusual, interesting, and fairly rare.",
+        "zh": "奇珍异宝",
+        "ex": [
+          {
+            "en": "There is much to see in the way of castles, curiosities, and museums.",
+            "zh": "那里有许多可看的城堡、奇珍异宝和博物馆。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 好奇心，求知欲；珍品，奇事"
+    ]
+  },
+  "faculty": {
+    "w": "faculty",
+    "p": "ˈfækəlti",
+    "uk": "ˈfækəlti",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Your faculties are your physical and mental abilities.",
+        "zh": "机能",
+        "ex": [
+          {
+            "en": "He was drunk and not in control of his faculties.",
+            "zh": "他喝醉了，控制不了他的各项机能。"
+          }
+        ]
+      },
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "A faculty is all the teaching staff of a university or college, or of one department.",
+        "zh": "全体教员",
+        "ex": [
+          {
+            "en": "The faculty agreed on a change in the requirements.",
+            "zh": "全体教员同意改变要求。"
+          },
+          {
+            "en": "How can faculty improve their teaching so as to encourage creativity?",
+            "zh": "全体教员怎样才能改进教学以便激发创造力？"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 机能；天赋，才能；（高等院校的）系，院； 全体教员；（某行业，尤指医学行业的）全体从业人员；（尤指来自教会当权者的）特许证，许可证"
+    ]
+  },
+  "mit": {
+    "w": "mit",
+    "p": "ˌem aɪ ˈtiː",
+    "uk": "ˌem aɪ ˈtiː",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ABBREVIATION for",
+        "tip": "",
+        "en": "Massachusetts Institute of Technology",
+        "zh": "麻省理工学院",
+        "ex": []
+      }
+    ],
+    "d": [
+      "abbr. 麻省理工学院（Massachusetts Institute of Technology）；制造完整性试验（Manufacturing Integrity Test）；主指令带，主程序带，主控带（Master Instruction Tape）",
+      "n. （Mit）人名；（柬）米；（泰）密"
+    ]
+  },
+  "rafael": {
+    "w": "rafael",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 拉斐尔（男子名，亦为圣经中的天使长名）"
+    ]
+  },
+  "rethink": {
+    "w": "rethink",
+    "p": "ˌriːˈθɪŋk",
+    "uk": "ˌriːˈθɪŋk",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you rethink something such as a problem, a plan, or a policy, you think about it again and change it.",
+        "zh": "重新考虑",
+        "ex": [
+          {
+            "en": "Both major political parties are having to rethink their policies.",
+            "zh": "两个主要政党都必须重新考虑他们的政策。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "If you have a rethink of a problem, a plan, or a policy, you think about it again and change it.",
+        "zh": "重新考虑",
+        "ex": [
+          {
+            "en": "There must be a rethink of government policy toward this vulnerable group.",
+            "zh": "对这一弱势群体的政府政策一定要进行重新思考。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 重新考虑，再想",
+      "n. （常作单数）重新考虑，反思；新想法"
+    ]
+  },
+  "reif": {
+    "w": "reif",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. （苏格兰、旧时用语）抢夺；（Reif）人名（英、德、俄、意、捷、匈，译作赖夫）"
+    ]
+  },
+  "stanford": {
+    "w": "stanford",
+    "p": "ˈstænfərd",
+    "uk": "ˈstænfəd",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 斯坦福（英语姓氏，也用作男子名）；斯坦福大学（美国加利福尼亚州的一所大学）；斯坦福（美国加利福尼亚州地名，斯坦福大学所在地）；利兰·斯坦福（美国铁路企业家、政治家，斯坦福大学的创建人）"
+    ]
+  },
+  "insistence": {
+    "w": "insistence",
+    "p": "ɪnˈsɪstəns",
+    "uk": "ɪnˈsɪstəns",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Someone's insistence on something is the fact that they insist that it should be done or insist that it is the case. 坚持;",
+        "zh": "坚决要求",
+        "ex": [
+          {
+            "en": "...her insistence on personal privacy.",
+            "zh": "…她对个人隐私权的坚持。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 坚决要求，坚持主张"
+    ]
+  },
+  "polling": {
+    "w": "polling",
+    "p": "ˈpoʊlɪŋ",
+    "uk": "ˈpəʊlɪŋ",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Polling is the act of voting in an election.",
+        "zh": "投票",
+        "ex": [
+          {
+            "en": "There has been a busy start to polling in today's local elections.",
+            "zh": "今天地方选举开始时投票就非常踊跃。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 投票；民意调查；（计算机／通信）轮询",
+      "v. 获得……票；对……进行民意调查（poll 的 ing 形式）"
+    ]
+  },
+  "unsustainably": {
+    "w": "unsustainably",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adv. 无法维持地；不能证实地；无法确定地"
+    ]
+  },
+  "depicted": {
+    "w": "depicted",
+    "p": "dɪˈpɪktɪd",
+    "uk": "dɪˈpɪktɪd",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To depict someone or something means to show or represent them in a work of art such as a drawing or painting.",
+        "zh": "描绘",
+        "ex": [
+          {
+            "en": "...a gallery of pictures depicting Lee's most famous battles.",
+            "zh": "…一批描绘李的最著名战役的图画。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 用（草图、设计或线条等）图像形式呈现的",
+      "v. 描述，描绘（depict 的过去式和过去分词）"
+    ]
+  },
+  "surrey": {
+    "w": "surrey",
+    "p": "ˈsɜːri",
+    "uk": "ˈsʌri",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "a light four-wheeled horse-drawn carriage having two or four seats",
+        "zh": "萨里式游览马车",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 轻型四轮游览马车；（Surrey）人名；（英、意）萨里；（德）祖赖；（Surrey）萨里（英格兰东南部一郡）；（Surrey）素里（加拿大不列颠哥伦比亚省西南部城市）"
+    ]
+  },
+  "riverbanks": {
+    "w": "riverbanks",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A riverbank is the land along the edge of a river.",
+        "zh": "河岸",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n．河岸：河流两侧的地带，通常由土壤、植被和岩石组成。"
+    ]
+  },
+  "rodent": {
+    "w": "rodent",
+    "p": "ˈroʊdnt",
+    "uk": "ˈrəʊdnt",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Rodents are small mammals which have sharp front teeth. Rats, mice, and squirrels are rodents.",
+        "zh": "啮齿动物",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 啮齿目动物（如老鼠等）",
+      "adj. 与啮齿动物有关的"
+    ]
+  },
+  "willows": {
+    "w": "willows",
+    "p": "",
+    "uk": "",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A willow or a willow tree is a type of tree with long branches and long narrow leaves that grows near water.",
+        "zh": "柳树",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 杨柳，柳树（willow 的复数）；柳木球棒（willow 的复数）"
+    ]
+  },
+  "hampshire": {
+    "w": "hampshire",
+    "p": "ˈhæmpʃər",
+    "uk": "ˈhæmpʃə(r)",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 汉普郡（英国南部之一郡）"
+    ]
+  },
+  "dilley": {
+    "w": "dilley",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 德克萨斯州的一个城市，位于美国南部。"
+    ]
+  },
+  "drops": {
+    "w": "drops",
+    "p": "drɑːps",
+    "uk": "drɒps",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If a level or amount drops or if someone or something drops it, it quickly becomes less. 使迅速下降;",
+        "zh": "迅速下降",
+        "ex": [
+          {
+            "en": "Temperatures can drop to freezing at night.",
+            "zh": "晚上气温能陡降到零度以下。"
+          },
+          {
+            "en": "His blood pressure had dropped severely.",
+            "zh": "他的血压严重地迅速下降。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Drop is also a noun.",
+        "zh": "迅速下降",
+        "ex": [
+          {
+            "en": "He was prepared to take a drop in wages.",
+            "zh": "他准备好了接受一次工资的快速下调。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you drop something, you accidentally let it fall.",
+        "zh": "失手掉下",
+        "ex": [
+          {
+            "en": "I dropped my glasses and broke them.",
+            "zh": "我不小心掉了眼镜，把它摔破了。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If something drops onto something else, it falls onto that thing. If something drops from somewhere, it falls from that place.",
+        "zh": "掉",
+        "ex": [
+          {
+            "en": "He felt hot tears dropping onto his fingers.",
+            "zh": "他感到热泪滴在他的手指上。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 滴，液滴，少量液体；（医药，常用复数）滴剂；滴状物；下落物；下降，下跌（drop 的复数）",
+      "v. 掉落，使掉下，投下；下降，降低；滴下；随口说出，随口漏出，无意中透露（drop 的第三人称单数）"
+    ]
+  },
+  "rejecting": {
+    "w": "rejecting",
+    "p": "rɪˈdʒektɪŋ",
+    "uk": "rɪˈdʒektɪŋ",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you reject something such as a proposal, a request, or an offer, you do not accept it or you do not agree to it. 拒绝;",
+        "zh": "不同意",
+        "ex": [
+          {
+            "en": "The government is expected to reject the idea of state subsidy for a new high-speed railway.",
+            "zh": "预期该政府不会同意向一条新建高速铁路提供国家补助的意见。"
+          }
+        ]
+      },
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "拒绝;",
+        "zh": "不同意",
+        "ex": [
+          {
+            "en": "The rejection of such initiatives by no means indicates that voters are unconcerned about the environment.",
+            "zh": "对这些提案的不同意决不意味着选民们不关心环境。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you reject a belief or a political system, you refuse to believe in it or to live by its rules.",
+        "zh": "摈弃",
+        "ex": [
+          {
+            "en": "...the children of Eastern European immigrants who had rejected their parents' political and religious beliefs.",
+            "zh": "…已经摈弃了其父母的政治和宗教信仰的东欧移民的子女们。"
+          }
+        ]
+      },
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "摈弃",
+        "zh": "",
+        "ex": [
+          {
+            "en": "His rejection of our values is far more complete than that of D. H. Lawrence.",
+            "zh": "他对于我们价值观的摈弃远比D. H.劳伦斯更彻底。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. reject 的现在分词和动名词：拒绝，不同意，摈弃；拒收，拒绝录用或录取；（医学）排斥（移植器官或组织）"
+    ]
+  },
+  "unapproved": {
+    "w": "unapproved",
+    "p": "ˌʌnəˈpruːvd",
+    "uk": "ˌʌnəˈpruːvd",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "not having been given approval or sanction 未经批准的;",
+        "zh": "未被允许的",
+        "ex": []
+      }
+    ],
+    "d": [
+      "adj. 未经批准的，未经同意的，未经承认的"
+    ]
+  },
+  "quincy": {
+    "w": "quincy",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 昆西（男子名）；昆西（美国马萨诸塞州东部城市）；第五"
+    ]
+  },
+  "object": {
+    "w": "object",
+    "p": "ˈɑːbdʒekt; əbˈdʒekt",
+    "uk": "ˈɒbdʒɪkt; əbˈdʒekt",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An object is anything that has a fixed shape or form, that you can touch or see, and that is not alive.",
+        "zh": "物体",
+        "ex": [
+          {
+            "en": "He squinted his eyes as though he were studying an object on the horizon.",
+            "zh": "他眯着眼睛，好像在研究地平线上的某个物体。"
+          },
+          {
+            "en": "...an object the shape of a coconut.",
+            "zh": "…一个椰子状的物体。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The object of what someone is doing is their aim or purpose.",
+        "zh": "目的",
+        "ex": [
+          {
+            "en": "The object of the exercise is to raise money for the charity.",
+            "zh": "此项活动的目的是为慈善筹款。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The object of a particular feeling or reaction is the person or thing it is directed toward or that causes it. (某情感或反应的)",
+        "zh": "对象",
+        "ex": [
+          {
+            "en": "The object of her hatred was 24-year-old model Ros French.",
+            "zh": "她憎恨的对象是24岁的模特罗斯·弗伦奇。"
+          },
+          {
+            "en": "The object of great interest at the temple was a large marble tower built in memory of Buddha.",
+            "zh": "那庙里使人极感兴趣的东西是一座为纪念佛陀而修建的大理石巨塔。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "In grammar, the object of a verb or a preposition is the word or phrase which completes the structure begun by the verb or preposition.",
+        "zh": "宾语",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 物体，实物；目的，目标；宾语；（引发某种情感或行为的）对象；客体；（计算机）对象",
+      "v. 反对；反对说，反对的理由是"
+    ]
+  },
+  "dominate": {
+    "w": "dominate",
+    "p": "ˈdɑːmɪneɪt",
+    "uk": "ˈdɒmɪneɪt; ˈdɒməneɪt",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "To dominate a situation means to be the most powerful or important person or thing in it.",
+        "zh": "占据支配地位",
+        "ex": [
+          {
+            "en": "The book is expected to dominate the best-seller lists.",
+            "zh": "这本书预期将占据畅销书榜首的位置。"
+          },
+          {
+            "en": "...countries where life is dominated by war.",
+            "zh": "…饱受战乱的国家。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "支配",
+        "zh": "",
+        "ex": [
+          {
+            "en": "...the domination of the market by a small number of organizations.",
+            "zh": "…少数机构对市场的支配。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If one country or person dominates another, they have power over them.",
+        "zh": "控制",
+        "ex": [
+          {
+            "en": "He denied that his country wants to dominate Europe.",
+            "zh": "他否认他的国家想称霸欧洲。"
+          },
+          {
+            "en": "Women are no longer dominated by the men in their relationships.",
+            "zh": "在两性的相互关系中，女性已不再受制于男性。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "统治",
+        "zh": "",
+        "ex": [
+          {
+            "en": "They had five centuries of domination by the Romans.",
+            "zh": "他们被罗马人统治了5个世纪。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 统治，支配；在……中占首要地位；俯视，高耸于；占绝对优势"
+    ]
+  },
+  "transcendent": {
+    "w": "transcendent",
+    "p": "trænˈsendənt",
+    "uk": "trænˈsendənt",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Something that is transcendent goes beyond normal limits or boundaries, because it is more significant than them.",
+        "zh": "超然的",
+        "ex": [
+          {
+            "en": "...the idea of a transcendent God who stood apart from mankind.",
+            "zh": "...超越于人类之上的上帝的观点。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 卓越的，超常的，出类拔萃的；超越经验或物质世界的，超验的，超然的",
+      "n. 卓越的人；超绝物"
+    ]
+  },
+  "adams": {
+    "w": "adams",
+    "p": "ˈædəmz",
+    "uk": "ˈædəmz",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "the first man, created by God: the progenitor of the human race (Genesis 2–3) 亚当;",
+        "zh": "传说上帝所造第一人",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 亚当斯（姓氏）"
+    ]
+  },
+  "missions": {
+    "w": "missions",
+    "p": "ˈmɪʃənz",
+    "uk": "",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A mission is an important task that people are given to do, especially one that involves travelling to another country. (尤指远赴他国的)",
+        "zh": "使命",
+        "ex": [
+          {
+            "en": "Salisbury sent him on a diplomatic mission to North America.",
+            "zh": "索尔兹伯里派他到北美执行一项外交使命。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A mission is a group of people who have been sent to a foreign country to carry out an official task.",
+        "zh": "驻外使团",
+        "ex": [
+          {
+            "en": "...a senior member of a diplomatic mission.",
+            "zh": "…外交使团中的一名高级成员。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A mission is a special journey made by a military aeroplane or spacecraft. (军用飞机或宇宙飞船的)",
+        "zh": "飞行任务",
+        "ex": [
+          {
+            "en": "...a bomber that crashed during a training mission in the west Texas mountains.",
+            "zh": "…在德克萨斯州西部山区执行训练任务时坠毁的一架轰炸机。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "If you say that you have a mission, you mean that you have a strong commitment and sense of duty to do or achieve something. 使命;",
+        "zh": "天职",
+        "ex": [
+          {
+            "en": "He viewed his mission in life as protecting the weak from the evil.",
+            "zh": "他把保护弱者不受坏人伤害看作自己一生的使命。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （尤指赴他国的）使命，重要任务；职责，天职；使团，代表团；飞行任务；军事任务；传教活动；传教机构（布道所、传教区）（mission 的复数）",
+      "v. 作艰苦的长途旅行（尤指去许多地方）；派遣；向……传教（mission 的第三人称单数）"
+    ]
+  },
+  "launching": {
+    "w": "launching",
+    "p": "ˈlɔːntʃɪŋ",
+    "uk": "ˈlɔːntʃɪŋ",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To launch a rocket, missile, or satellite means to send it into the air or into space.",
+        "zh": "发射",
+        "ex": [
+          {
+            "en": "NASA plans to launch a satellite to study cosmic rays.",
+            "zh": "美国国家航空航天局计划发射一颗卫星来研究宇宙射线。"
+          }
+        ]
+      },
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Launch is also a noun.",
+        "zh": "发射",
+        "ex": [
+          {
+            "en": "This morning's launch of the space shuttle Columbia has been delayed.",
+            "zh": "定于今天上午哥伦比亚号航天飞机的发射已经被推迟了。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To launch a ship or a boat means to put it into water, often for the first time after it has been built. 使 (新船等)",
+        "zh": "下水",
+        "ex": [
+          {
+            "en": "There was no time to launch the lifeboats because the ferry capsized with such alarming speed.",
+            "zh": "因为渡船倾斜的速度如此之快，根本没有时间把救生艇放下水。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Launch is also a noun.",
+        "zh": "下水",
+        "ex": [
+          {
+            "en": "The launch of a ship was a big occasion.",
+            "zh": "船下水曾是一件大事。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 发射；下水；发起，创设，推出",
+      "v. launch 的现在分词/动名词：发射；发动；开始从事"
+    ]
+  },
+  "crewed": {
+    "w": "crewed",
+    "p": "kruːd",
+    "uk": "kruːd",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT-COLL",
+        "tip": "集体可数名词",
+        "en": "The crew of a ship, an aircraft, or a spacecraft is the people who work on and operate it. 全体船员;",
+        "zh": "全体机务人员",
+        "ex": [
+          {
+            "en": "The mission for the crew of the space shuttle is essentially over.",
+            "zh": "航天飞机全体机务人员的使命基本完成。"
+          },
+          {
+            "en": "Despite their size, these vessels carry small crews, usually of around twenty men.",
+            "zh": "虽然个头大，这些轮船载船员却很少，一般只有二十人左右。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A crew is a group of people with special technical skills who work together on a task or project.",
+        "zh": "一组工作人员",
+        "ex": [
+          {
+            "en": "...a two-man film crew making a documentary.",
+            "zh": "…一个制作纪录片的两人摄制组。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you crew a boat, you work on it as part of the crew. 当船员;",
+        "zh": "充当…的船员",
+        "ex": [
+          {
+            "en": "This neighbour crewed on a ferryboat.",
+            "zh": "这位邻居在一艘渡船上当船员。"
+          },
+          {
+            "en": "There were to be five teams of three crewing the boat.",
+            "zh": "将有5个3人组做这艘船的船员。"
+          }
+        ]
+      },
+      {
+        "pos": "V",
+        "tip": "动词",
+        "en": "crow",
+        "zh": "的过去式",
+        "ex": []
+      }
+    ],
+    "d": [
+      "adj. 有人驾驶的，有船员的，载人的：常作定语，指航天器、船只等由人员操作或操控。",
+      "v. crew 的过去式和过去分词：充当船员；为（船只、飞机等）配备船员。"
+    ]
+  },
+  "artemis": {
+    "w": "artemis",
+    "p": "ˈɑːrdəməs",
+    "uk": "ˈɑːtɪmɪs",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "the virgin goddess of the hunt and the moon: the twin sister of Apollo 阿耳忒弥斯; 掌管狩猎和月亮的处女女神，阿波罗的孪生姐妹 (Roman counterpart DianaAlso called Cynthia)",
+        "zh": "",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 阿尔忒弥斯（希腊神话中手持弓与箭的狩猎女神，十二主神之一）；（美、英、希、俄、荷、澳、土）阿尔忒弥斯（人名）"
+    ]
+  },
+  "knowing": {
+    "w": "knowing",
+    "p": "ˈnoʊɪŋ",
+    "uk": "ˈnəʊɪŋ",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A knowing gesture or remark is one that shows that you understand something, for example the way that someone is feeling or what they really mean, even though it has not been mentioned directly.",
+        "zh": "会意的",
+        "ex": [
+          {
+            "en": "Ron gave her a knowing smile.",
+            "zh": "罗恩向她报以一个会意的微笑。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "会意地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "He smiled knowingly.",
+            "zh": "他会意地笑了。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 会意的，心照不宣的；（尤指过分或过早地）世故的，精明的；明知的，故意的；有知识的，认知的",
+      "n. 明知，知晓，认知"
+    ]
+  },
+  "collecting": {
+    "w": "collecting",
+    "p": "kəˈlektɪŋ",
+    "uk": "kəˈlektɪŋ",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A collecting tin or box is the same as a . collecting tin或box皆同collection box",
+        "zh": "",
+        "ex": []
+      }
+    ],
+    "d": [
+      "v. 收集；聚集；收藏（collect 的现在分词和动名词）"
+    ]
+  },
+  "pieces": {
+    "w": "pieces",
+    "p": "ˈpiːsɪz",
+    "uk": "ˈpiːsɪz",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A piece of something is an amount of it that has been broken off, torn off, or cut off. (从某物上拆下、撕下或切下的) 块; 片;",
+        "zh": "段",
+        "ex": [
+          {
+            "en": "...a piece of cake.",
+            "zh": "…一块蛋糕。"
+          },
+          {
+            "en": "Cut the ham into pieces.",
+            "zh": "把火腿切成片。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A piece of an object is one of the individual parts or sections that it is made of, especially a part that can be removed.",
+        "zh": "部件",
+        "ex": [
+          {
+            "en": "...assembling objects out of standard pieces.",
+            "zh": "…用标准部件组装物品。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A piece of land is an area of land. (一) 块 (土地)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "People struggle to get the best piece of land.",
+            "zh": "人们竞相争夺最好的一块土地。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "You can use piece of with many uncount nouns to refer to an individual thing of a particular kind. For example, you can refer to some advice as a piece of advice.",
+        "zh": "与不可数名词搭配，表示某种事物的个体",
+        "ex": [
+          {
+            "en": "When I produced this piece of work, my lecturers were very critical.",
+            "zh": "当我创作这件作品的时候，我的老师们批评甚多。"
+          },
+          {
+            "en": "...an interesting piece of information.",
+            "zh": "…一条有趣的信息。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. piece 的复数形式：（从某物上拆下、撕下或切下的）块，片，段；部件；表示某种事物的个体（与不可数名词搭配）；文章；作品（尤指乐曲、艺术品等）；硬币；棋子",
+      "v. piece 的第三人称单数形式：拼合，拼凑；修补"
+    ]
+  },
+  "rush": {
+    "w": "rush",
+    "p": "rʌʃ",
+    "uk": "rʌʃ",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you rush somewhere, you go there quickly.",
+        "zh": "迅速地走",
+        "ex": [
+          {
+            "en": "A schoolgirl rushed into a burning apartment to save a man's life.",
+            "zh": "一名女学童冲进一栋着火的公寓去救一个男子的命。"
+          },
+          {
+            "en": "I've got to rush. Got a meeting in a few minutes.",
+            "zh": "我得赶快走。几分钟后有一个会。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If people rush to do something, they do it as soon as they can, because they are very eager to do it. 急着 (做)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Russian banks rushed to buy as many dollars as they could.",
+            "zh": "俄罗斯各银行急着尽可能多地买入美元。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "A rush is a situation in which you need to go somewhere or do something very quickly.",
+        "zh": "匆忙",
+        "ex": [
+          {
+            "en": "The men left in a rush.",
+            "zh": "这些男人在匆忙中离开了。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "If there is a rush for something, many people suddenly try to get it or do it.",
+        "zh": "争抢",
+        "ex": [
+          {
+            "en": "Record shops are expecting a huge rush for the single.",
+            "zh": "各唱片店正期待着这张单曲唱片的一个大抢购。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 冲，奔；把（某人或某物）迅速送往；赶紧做，仓促做；催促，使赶紧；（水、液体等）快速流动；（因感到尴尬）某人的脸/面颊涨红；向……猛冲，猛攻；（大学生联谊会通过举办聚会等）招纳，招收（新会员）；办理手续加入（大学生联谊会）；（美橄）突袭（对方队员，尤指枢纽前卫）；（美式橄榄中）跑动带（球）；仓促生产并分发，匆匆出售（rush something out）",
+      "n. （尤指一群人的）冲，奔；（空气、水等）湍流；匆忙，赶紧；（人流或交通的）高峰时间（the rush）；（很多人）争做，急需；迸发的情绪，情绪迸发；（因吸食毒品或因兴奋事物产生的）一阵激动；工作样片（rushes）；灯心草（常用来编筐）；（美橄）突袭对方队员（尤指枢纽前卫）；（美式橄榄球中的）跑动带球；（大学生联谊会的）招新活动；（美国大学生联谊会的）纳新活动（时间）",
+      "【名】 （Rush）（英）拉什（人名）"
+    ]
+  },
+  "adventure": {
+    "w": "adventure",
+    "p": "ədˈventʃər",
+    "uk": "ədˈventʃə(r)",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If someone has an adventure, they become involved in an unusual, exciting, and somewhat dangerous trip or series of events.",
+        "zh": "冒险经历",
+        "ex": [
+          {
+            "en": "I set off for a new adventure in Alaska on the first day of the new year.",
+            "zh": "我在新年第一天出发去阿拉斯加进行一次新的冒险。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Adventure is excitement and willingness to do new, unusual, or somewhat dangerous things.",
+        "zh": "冒险精神",
+        "ex": [
+          {
+            "en": "Their cultural backgrounds gave them a spirit of adventure.",
+            "zh": "他们的文化背景赋予了他们一种冒险精神。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n.  冒险（经历），奇遇；冒险的刺激，冒险欲；生意",
+      "v. 冒险；大胆说出；去（某地）探险"
+    ]
   }
 }
