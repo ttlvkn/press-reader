@@ -264907,5 +264907,1431 @@
       "n.  冒险（经历），奇遇；冒险的刺激，冒险欲；生意",
       "v. 冒险；大胆说出；去（某地）探险"
     ]
+  },
+  "seize": {
+    "w": "seize",
+    "p": "siːz",
+    "uk": "siːz",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you seize something, you take hold of it quickly, firmly, and forcefully.",
+        "zh": "抓住",
+        "ex": [
+          {
+            "en": "\"Leigh,\" he said seizing my arm to hold me back.",
+            "zh": "“莉，”他说着便抓住我的胳膊把我拉了回来。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When a group of people seize a place or seize control of it, they take control of it quickly and suddenly, using force. 攻占;",
+        "zh": "夺取",
+        "ex": [
+          {
+            "en": "Troops have seized the airport and railway terminals.",
+            "zh": "军队已经占领了机场和铁路终点站。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If a government or other authority seize someone's property, they take it from them, often by force. 没收;",
+        "zh": "查封",
+        "ex": [
+          {
+            "en": "Police were reported to have seized all copies of this morning's edition of the newspaper.",
+            "zh": "据报道警方已没收了该报纸今早所有的出刊。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When someone is seized, they are arrested or captured. 逮捕;",
+        "zh": "俘获",
+        "ex": [
+          {
+            "en": "UN officials say two military observers were seized by the Khmer Rouge yesterday.",
+            "zh": "联合国官员称，昨天有两名军事观察员被红色高棉组织俘获。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 抓住，捉住；（用武力）夺取，占领；逮捕，捉拿；没收，扣押；把握（机会等）；（感觉、疼痛）侵袭，控制；吸引（注意力），唤起（想象力）；理解，掌握；意识到，得知（be seized of）；（有活动部件的机器，机器的活动部件）咬住，卡住；依法占有（be seized of）；具有（财产）的终身保有权（be seized of）"
+    ]
+  },
+  "fraudulent": {
+    "w": "fraudulent",
+    "p": "ˈfrɔːdʒələnt",
+    "uk": "ˈfrɔːdʒələnt; ˈfrɔːdjʊlənt; ˈfrɔːdjələnt",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A fraudulent activity is deliberately deceitful, dishonest, or untrue.",
+        "zh": "欺骗性的",
+        "ex": [
+          {
+            "en": "...fraudulent claims about being a nurse.",
+            "zh": "…谎称自己是护士。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "欺骗性地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "All 5,000 of the homes were fraudulently obtained.",
+            "zh": "5000所房子全都是骗取的。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 欺诈的，诈骗的"
+    ]
+  },
+  "potentially": {
+    "w": "potentially",
+    "p": "pəˈtenʃəli",
+    "uk": "pəˈtenʃəli",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adv. 可能地，潜在地"
+    ]
+  },
+  "checking": {
+    "w": "checking",
+    "p": "ˈtʃekɪŋ",
+    "uk": "ˈtʃekɪŋ",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you check something such as a piece of information or a document, you make sure that it is correct or satisfactory. 检查;",
+        "zh": "核实",
+        "ex": [
+          {
+            "en": "Check the accuracy of everything in your résumé.",
+            "zh": "核查你简历中每一项的准确性。"
+          },
+          {
+            "en": "I think there is an age limit, but I'd have to check.",
+            "zh": "我觉得是有年龄限制的，但我得去核实一下。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Check is also a noun. 检查;",
+        "zh": "核实",
+        "ex": [
+          {
+            "en": "He is being constantly monitored with regular checks on his blood pressure.",
+            "zh": "他一直受到持续地监测，接受定期的血压检测。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you check on someone or something, you make sure they are in a safe or satisfactory condition.",
+        "zh": "察看",
+        "ex": [
+          {
+            "en": "Stephen checked on her several times during the night.",
+            "zh": "斯蒂芬夜间察看了她几次。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you check something that is written on a piece of paper, you put a mark, like a V with the right side extended, next to it to show that something is correct or has been selected or dealt with.",
+        "zh": "打勾",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 检查，核查，校验；（计算机、通信等）校验；checking account：支票账户，活期存款账户；（电子、通信）抑制，遏制；（涂料、力学）龟裂，裂纹；（冰球等）阻截",
+      "v. check 的现在分词和动名词形式"
+    ]
+  },
+  "equifax": {
+    "w": "equifax",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "艾奎法克斯（公司名）"
+    ]
+  },
+  "mudslides": {
+    "w": "mudslides",
+    "p": "ˈmʌdslaɪdz",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 泥石流（mudslide 的复数）"
+    ]
+  },
+  "devastate": {
+    "w": "devastate",
+    "p": "ˈdevəsteɪt",
+    "uk": "ˈdevəsteɪt",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If something devastates an area or a place, it damages it very badly or destroys it totally. 严重破坏;",
+        "zh": "彻底摧毁",
+        "ex": [
+          {
+            "en": "The tsunami devastated parts of Indonesia and other countries in the region.",
+            "zh": "这次海啸严重破坏了印度尼西亚和该区域其他国家的部分地区。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 毁坏，破坏；使极度震惊，使伤心欲绝"
+    ]
+  },
+  "droughts": {
+    "w": "droughts",
+    "p": "draʊts",
+    "uk": "draʊts",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "A drought is a long period of time during which no rain falls.",
+        "zh": "干旱",
+        "ex": [
+          {
+            "en": "...a country where drought and famines have killed up to two million people during the last eighteen years.",
+            "zh": "…过去18年来干旱和饥荒致死达两百万人的一个国家。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 干旱，旱灾灾情（drought 的复数）；长期匮乏或持续低迷的时期"
+    ]
+  },
+  "leaked": {
+    "w": "leaked",
+    "p": "liːkt",
+    "uk": "liːkt",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If a container leaks, there is a hole or crack in it which lets a substance such as liquid or gas escape. You can also say that a container leaks a substance such as liquid or gas. 渗漏 (液体或气体); (容器)",
+        "zh": "渗漏",
+        "ex": [
+          {
+            "en": "The roof leaked.",
+            "zh": "屋顶漏了。"
+          },
+          {
+            "en": "The pool's fibreglass sides had cracked and the water had leaked out.",
+            "zh": "池子的玻璃纤维侧面裂了，水已经渗了出来。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Leak is also a noun.",
+        "zh": "渗漏",
+        "ex": [
+          {
+            "en": "It's thought a gas leak may have caused the blast.",
+            "zh": "人们认为可能是煤气泄漏引起了爆炸。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A leak is a crack, hole, or other gap that a substance such as a liquid or gas can pass through. 裂缝;",
+        "zh": "漏洞",
+        "ex": [
+          {
+            "en": "...a leak in the radiator.",
+            "zh": "…散热器上的裂缝。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If a secret document or piece of information leaks or is leaked, someone lets the public know about it.",
+        "zh": "泄露",
+        "ex": [
+          {
+            "en": "Mr. Ashton accused police of leaking information to the press.",
+            "zh": "艾什顿先生指控警察向媒体泄露了消息。"
+          },
+          {
+            "en": "We don't know how the transcript leaked.",
+            "zh": "我们不知道抄本是怎样泄露的。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 泄露的，曝光的",
+      "v. 漏，渗漏；渗入，漏出；泄露，透露（leak 的过去式和过去分词）"
+    ]
+  },
+  "sell-off": {
+    "w": "sell-off",
+    "p": "ˈsel ɔːf",
+    "uk": "ˈsel ɒf",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The sell-off of something, for example, an industry owned by the state or a company's shares, is the selling of it. (国有企业、公司股份等的)",
+        "zh": "出售",
+        "ex": [
+          {
+            "en": "The privatization of the electricity industry was the biggest sell-off of them all.",
+            "zh": "电力行业的私有化是这类出售中最大的一宗。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 低价出售，变卖（国有企业、公司股份、资产等）；（证券、商品等的）抛售"
+    ]
+  },
+  "luca": {
+    "w": "luca",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 卢卡（Lucca 的别名，意大利中北部的城市）；（意，罗马，葡）卢卡（男子名）；《夏日友晴天》（迪士尼·皮克斯电影）"
+    ]
+  },
+  "meo": {
+    "w": "meo",
+    "p": "miˈoʊ",
+    "uk": "mɪˈəʊ",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "abbr. 中轨道（Medium Earth Orbit）；保养工程规则（Maintenance Engineering Order）",
+      "n. （Meo）人名；（意、法、英）梅奥"
+    ]
+  },
+  "crazies’": {
+    "w": "crazies’",
+    "miss": true
+  },
+  "kering": {
+    "w": "kering",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 开云（全球高端精品集团）"
+    ]
+  },
+  "triggered": {
+    "w": "triggered",
+    "p": "ˈtrɪɡərd",
+    "uk": "ˈtrɪɡəd",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The trigger of a gun is a small lever which you pull to fire it.",
+        "zh": "扳机",
+        "ex": [
+          {
+            "en": "A man pointed a gun at them and pulled the trigger.",
+            "zh": "一个男人用枪指着他们，扣动了扳机。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The trigger of a bomb is the device which causes it to explode. (炸弹的)",
+        "zh": "引爆装置",
+        "ex": [
+          {
+            "en": "...trigger devices for nuclear weapons.",
+            "zh": "…核武器的引爆装置。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To trigger a bomb or system means to cause it to work. 引爆;",
+        "zh": "触发",
+        "ex": [
+          {
+            "en": "The thieves must have deliberately triggered the alarm and hidden inside the house.",
+            "zh": "那些小偷一定是故意触发了报警器，然后藏在屋子里。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If something triggers an event or situation, it causes it to begin to happen or exist.",
+        "zh": "引起",
+        "ex": [
+          {
+            "en": "...the incident which triggered the outbreak of the First World War.",
+            "zh": "…引起第一次世界大战爆发的事件。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 触发的，起动的；（尤指在被迫回忆起过去发生的可怕事件时）情绪反应强烈的，情绪被触发的；有扳机的",
+      "v. 引发，激发；起动，触发；引爆（炸弹）（trigger 的过去式和过去分词）"
+    ]
+  },
+  "video": {
+    "w": "video",
+    "p": "ˈvɪdioʊ",
+    "uk": "ˈvɪdiəʊ",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A video is a movie or television programme recorded on tape for people to watch on a television set.",
+        "zh": "录像带",
+        "ex": [
+          {
+            "en": "...sports and exercise videos.",
+            "zh": "…体育和运动录像带。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Video is the system of recording movies and events on tape so that people can watch them on a television set.",
+        "zh": "录像",
+        "ex": [
+          {
+            "en": "She has watched the race on video.",
+            "zh": "她已观看了比赛的录像。"
+          },
+          {
+            "en": "...manufacturers of audio and video equipment.",
+            "zh": "…录音和录像设备制造商。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A video is a machine that you can use to record television programmes and play videotapes on a television set.",
+        "zh": "录像机",
+        "ex": [
+          {
+            "en": "Panasonic's Programme Director lets you program your video so easily!",
+            "zh": "松下的程序设置指南让你如此轻松地设置自己的卡式录像机！"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you video a television programme or event, you record it on tape using video recorder or video camera, so that you can watch it later.",
+        "zh": "录制",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. （某个事件或场合的）录像；（指方法）录影；录像带；音乐录影；录像机；视频播放软件",
+      "adj. 电视的，视频的；图像的，画面的",
+      "v. 录下（电视节目）；（用摄像机）拍摄"
+    ]
+  },
+  "delegates": {
+    "w": "delegates",
+    "p": "ˈdelɪɡeɪts",
+    "uk": "ˈdelɪɡeɪts",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A delegate is a person who is chosen to vote or make decisions on behalf of a group of other people, especially at a conference or a meeting.",
+        "zh": "代表",
+        "ex": [
+          {
+            "en": "The Canadian delegate offered no reply.",
+            "zh": "那位加拿大代表没给答复。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you delegate duties, responsibilities, or power to someone, you give them those duties, those responsibilities, or that power so that they can act on your behalf. 委托;",
+        "zh": "授权",
+        "ex": [
+          {
+            "en": "He talks of travelling less, and delegating more authority to his deputies.",
+            "zh": "他说要减少旅行，还有要授予他的副手们更多的权力。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "委托;",
+        "zh": "授权",
+        "ex": [
+          {
+            "en": "A key factor in running a business is the delegation of responsibility.",
+            "zh": "经商的一个关键因素是责任委托。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you are delegated to do something, you are given the duty of acting on someone else's behalf by making decisions, voting, or doing some particular work.",
+        "zh": "委派",
+        "ex": [
+          {
+            "en": "Officials have now been delegated to start work on a draft settlement.",
+            "zh": "官员们现已被委派开始准备一份拟定协议。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 代表（delegate 的复数）；（计算机）委托（一种封装方法引用的类型）",
+      "v. 选举……为代表；委托（职责、权力等），授权，委派（delegate 的第三人称单数）"
+    ]
+  },
+  "principle": {
+    "w": "principle",
+    "p": "ˈprɪnsəpl",
+    "uk": "ˈprɪnsəpl",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "A principle is a general belief about the way you should behave, which influences your behaviour.",
+        "zh": "原则",
+        "ex": [
+          {
+            "en": "Buck never allowed himself to be bullied into doing anything that went against his principles.",
+            "zh": "巴克从来不让自己被迫做任何违背自己原则的事。"
+          },
+          {
+            "en": "It's not just a matter of principle.",
+            "zh": "这不仅仅是个原则问题。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The principles of a particular theory or philosophy are its basic rules or laws. (理论或哲学)",
+        "zh": "原理",
+        "ex": [
+          {
+            "en": "...a violation of the basic principles of Marxism.",
+            "zh": "…对马克思主义基本原理的一种违背。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Scientific principles are general scientific laws which explain how something happens or works. (科学)",
+        "zh": "原理",
+        "ex": [
+          {
+            "en": "These people lack all understanding of scientific principles.",
+            "zh": "这些人缺乏对科学原理的全面理解。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you agree with something in principle, you agree in general terms to the idea of it, although you do not yet know the details or know if it will be possible.",
+        "zh": "原则上",
+        "ex": [
+          {
+            "en": "I agree with it in principle but I doubt if it will happen in practice.",
+            "zh": "我原则上是同意它的，但我怀疑在实践中它是否会发生。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （行为）准则，（道德）原则；道义，正直；基本原则，基本法则；（机器等或自然界的）原理，定律；（宗教或政治的）主义，信条；起源，本原；本质，实质；（化）成分，要素"
+    ]
+  },
+  "disagreed": {
+    "w": "disagreed",
+    "p": "ˌdɪsəˈɡriːd",
+    "uk": "ˌdɪsəˈɡriːd",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-RECIP",
+        "tip": "相互动词",
+        "en": "If you disagree with someone or disagree with what they say, you do not accept that what they say is true or correct. You can also say that two people disagree. 不同意;",
+        "zh": "有分歧",
+        "ex": [
+          {
+            "en": "You must continue to see them no matter how much you may disagree with them.",
+            "zh": "不管你与他们有多大分歧，都必须一如既往地去看他们。"
+          },
+          {
+            "en": "They can communicate even when they strongly disagree.",
+            "zh": "他们即使是在有较大分歧时也能相互交流。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you disagree with a particular action or proposal, you disapprove of it and believe that it is wrong.",
+        "zh": "不赞成",
+        "ex": [
+          {
+            "en": "I respect the president but I disagree with his decision.",
+            "zh": "我尊重总统，但我不赞成他的决定。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. disagree 的过去式和过去分词；不同意，持异议，有分歧；（事物、说法、数据等）不一致，不相同"
+    ]
+  },
+  "reasoning": {
+    "w": "reasoning",
+    "p": "ˈriːzənɪŋ",
+    "uk": "ˈriːzənɪŋ",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Reasoning is the process by which you reach a conclusion after thinking about all the facts. 推理;",
+        "zh": "论证",
+        "ex": [
+          {
+            "en": "...the reasoning behind the decision.",
+            "zh": "…该决定背后的论证。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 推理，推论；推断力，逻辑推理能力",
+      "v. 推理，逻辑思考；推论出，推断出（reason sth. out）；对（某人）以理相劝，劝告（reason with）（reason 的现在分词）"
+    ]
+  },
+  "time's": {
+    "w": "time's",
+    "miss": true
+  },
+  "mindfully": {
+    "w": "mindfully",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adv. 谨慎地，注意地；有意识地，正念地"
+    ]
+  },
+  "supervision": {
+    "w": "supervision",
+    "p": "ˌsuːpərˈvɪʒn; ˌsuːpərˈvɪʒən",
+    "uk": "ˌsuːpəˈvɪʒn",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Supervision is the supervising of people, activities, or places.",
+        "zh": "监督",
+        "ex": [
+          {
+            "en": "A toddler requires close supervision and firm control at all times.",
+            "zh": "刚学走路的孩子需要时刻认真照看，牢牢管住。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 监督，管理"
+    ]
+  },
+  "nag": {
+    "w": "nag",
+    "p": "næɡ",
+    "uk": "næɡ",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If someone nags you, or if they nag, they keep asking you to do something you have not done yet or do not want to do.",
+        "zh": "唠叨催促",
+        "ex": [
+          {
+            "en": "The more Sarah nagged her, the more stubborn Cissie became.",
+            "zh": "萨拉越是对她唠叨不休，茜茜就越是固执。"
+          },
+          {
+            "en": "My girlfriend nagged me to cut my hair.",
+            "zh": "我女朋友唠叨着催我去理发。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A nag is someone who nags.",
+        "zh": "唠叨催促的人",
+        "ex": [
+          {
+            "en": "Aunt Molly is a nag about regular meals.",
+            "zh": "莫莉姨妈是个对一日三餐絮絮叨叨的人。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "唠叨催促",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Her endless nagging drove him away from home.",
+            "zh": "她无休止的唠叨催促迫使他离开了家。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If something such as a doubt or worry nags at you, or nags you, it keeps worrying you.",
+        "zh": "烦扰",
+        "ex": [
+          {
+            "en": "He could be wrong about her. The feeling nagged at him.",
+            "zh": "他可能错怪她了。这种感觉烦扰着他。"
+          },
+          {
+            "en": "...the anxiety that had nagged Amy all through lunch.",
+            "zh": "…烦扰了埃米整个午餐时间的焦虑情绪。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 爱唠叨的人，挑剔的人；老马，疲惫的马；竞赛马；（Nag）人名：纳吉（乍得）、纳（缅甸）、纳格（印度）",
+      "v. 不断地唠叨，唠叨催促，不断要求；（疑虑、担忧等）烦扰，困扰，使烦恼"
+    ]
+  },
+  "annoyed": {
+    "w": "annoyed",
+    "p": "əˈnɔɪd",
+    "uk": "əˈnɔɪd",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you are annoyed, you are fairly angry about something.",
+        "zh": "恼怒的",
+        "ex": [
+          {
+            "en": "She is hurt and annoyed that the authorities have banned her from working with children.",
+            "zh": "她因当局禁止她做儿童工作而伤心恼怒。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 恼怒的，烦恼的",
+      "v. 使恼怒，使烦恼；打扰，骚扰（annoy 的过去式和过去分词形式）"
+    ]
+  },
+  "encouragement": {
+    "w": "encouragement",
+    "p": "ɪnˈkɜːrɪdʒmənt",
+    "uk": "ɪnˈkʌrɪdʒmənt",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Encouragement is the activity of encouraging someone, or something that is said or done in order to encourage them. 鼓励;",
+        "zh": "起鼓励作用的事物",
+        "ex": [
+          {
+            "en": "Friends gave me a great deal of encouragement.",
+            "zh": "朋友们给了我极大的鼓励。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 鼓励"
+    ]
+  },
+  "seeming": {
+    "w": "seeming",
+    "p": "ˈsiːmɪŋ",
+    "uk": "ˈsiːmɪŋ",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Seeming means appearing to be the case, but not necessarily the case. For example, if you talk about someone's seeming ability to do something, you mean that they appear to be able to do it, but you are not certain. 表面上的;",
+        "zh": "貌似的",
+        "ex": [
+          {
+            "en": "Wall Street analysts have been highly critical of the company's seeming inability to control costs.",
+            "zh": "华尔街的分析家们对该公司似乎无力控制成本一事一直批评甚多。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 表面上的，貌似的，似是而非的",
+      "n. （尤指被认为有欺骗性或不同于现实时的）外表，表象"
+    ]
+  },
+  "clocks": {
+    "w": "clocks",
+    "p": "klɑːks",
+    "uk": "klɒks",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A clock is an instrument that shows what time of day it is.",
+        "zh": "钟",
+        "ex": [
+          {
+            "en": "He was conscious of a clock ticking.",
+            "zh": "他意识到了时间正在消逝。"
+          },
+          {
+            "en": "...a digital clock.",
+            "zh": "…一个数字时钟。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A time clock in a factory or office is a device that is used to record the hours that people work. Each worker puts a special card into the device when they arrive and leave, and the times are recorded on the card.",
+        "zh": "考勤刷卡机",
+        "ex": [
+          {
+            "en": "Government workers were made to punch time clocks morning, noon and night.",
+            "zh": "政府工作人员被要求早晨、中午和晚上要在考勤机上打卡。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "an ornamental design either woven in or embroidered on the side of a stocking (长袜的)",
+        "zh": "花边设计",
+        "ex": []
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "To clock a particular time or speed in a race means to reach that time or speed.",
+        "zh": "以…的速度竞赛",
+        "ex": [
+          {
+            "en": "Elliott clocked the fastest time this year for the 800 metres.",
+            "zh": "埃利奥特跑出了今年800米的最快速度。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 钟表，时钟（clock 的复数）",
+      "v. 为……计时；记录（时间、速度）（clock 的第三人称单数）"
+    ]
+  },
+  "atomic": {
+    "w": "atomic",
+    "p": "əˈtɑːmɪk",
+    "uk": "əˈtɒmɪk",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Atomic means relating to power that is produced from the energy released by splitting atoms.",
+        "zh": "原子能的",
+        "ex": [
+          {
+            "en": "...atomic energy.",
+            "zh": "…原子能。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Atomic means relating to the atoms of substances.",
+        "zh": "原子的",
+        "ex": [
+          {
+            "en": "...the atomic number of an element.",
+            "zh": "…一种元素的原子序数。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 原子的，与原子有关的；原子能的，核能的"
+    ]
+  },
+  "super-accurate": {
+    "w": "super-accurate",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj．超级精确的：非常精确、准确的，表示某物或某人的精确度远高于一般水平。"
+    ]
+  },
+  "optical": {
+    "w": "optical",
+    "p": "ˈɑːptɪkl",
+    "uk": "ˈɒptɪkl",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Optical devices, processes, and effects involve or relate to vision, light, or images. 视力的;",
+        "zh": "光学的",
+        "ex": [
+          {
+            "en": "...optical telescopes.",
+            "zh": "…光学望远镜。"
+          },
+          {
+            "en": "...an optical scanner.",
+            "zh": "…一台光学扫描仪。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 视力的，视觉的；有助于视力的，光学的；光读取的，光存贮的；（装置）光电的",
+      "n. （一副）眼镜（opticals）"
+    ]
+  },
+  "favourites": {
+    "w": "favourites",
+    "p": "",
+    "uk": "",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Your favourite thing or person of a particular type is the one you like most.",
+        "zh": "最喜欢的",
+        "ex": [
+          {
+            "en": "He celebrated by opening a bottle of his favourite champagne.",
+            "zh": "他开了一瓶他最喜欢的香槟来庆祝。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Favourite is also a noun.",
+        "zh": "最喜欢的人或物",
+        "ex": [
+          {
+            "en": "The Metropole is my favourite. I love those huge, anonymous hotels.",
+            "zh": "京都酒店是我最喜欢的酒店。我喜爱那些没名气的大酒店。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you refer to something as an old favourite, you mean that it has been in existence for a long time and everyone knows it or likes it.",
+        "zh": "名牌老产品",
+        "ex": [
+          {
+            "en": "This recipe is an adaptation of an old favourite.",
+            "zh": "这个食谱是一个传统名食谱的改编。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The favourite in a race or contest is the competitor that is expected to win. In a team game, the team that is expected to win is referred to as the favourites.",
+        "zh": "夺冠热门",
+        "ex": [
+          {
+            "en": "The U.S. team is considered one of the favourites in next month's games.",
+            "zh": "美国队被认为是下月比赛的夺冠热门之一。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 收藏（favourite 复数）；收藏夹；特别喜爱的人或物"
+    ]
+  },
+  "lists": {
+    "w": "lists",
+    "p": "lɪsts",
+    "uk": "lɪsts",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "the enclosed field of combat at a tournament",
+        "zh": "竞技场",
+        "ex": []
+      },
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "the barriers enclosing the field at a tournament",
+        "zh": "竞技场围栏",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. （历史）竞技场，比武场；（比武场的）围栏；目录，名单，清单（list 的复数）",
+      "v. 列出，列举，登记（list 的第三人称单数）；（多指船等）倾侧，倾斜"
+    ]
+  },
+  "holidays": {
+    "w": "holidays",
+    "p": "ˈhɑːlədeɪz",
+    "uk": "ˈhɒlədeɪz; ˈhɒlədiz",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A holiday is a day when people do not go to work or school because of a religious or national celebration.",
+        "zh": "公众假日",
+        "ex": [
+          {
+            "en": "New Year's Day is a public holiday.",
+            "zh": "元旦是公休日。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A holiday is a period of time during which you relax and enjoy yourself away from home. People sometimes refer to their holiday as their holidays. (外出度过的)",
+        "zh": "假期",
+        "ex": [
+          {
+            "en": "During his summer holiday he visited Russia.",
+            "zh": "暑假期间他游览了俄罗斯。"
+          }
+        ]
+      },
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "The holidays are the time when children do not have to go to school. (学校的)",
+        "zh": "假期",
+        "ex": []
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If you have a particular number of days' or weeks' holiday, you do not have to go to work for that number of days or weeks. (工作)",
+        "zh": "假期",
+        "ex": [
+          {
+            "en": "The French get five to six weeks' holiday a year.",
+            "zh": "法国人一年有5到6周的假期。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adv. 每逢假日，在假日",
+      "v. 度假，在外度假（holiday 的第三人称单数）",
+      "n. 假日，节假日，公休日（holiday 的复数形式）；假期，休假，度假（尤英式，常作复数）；the holidays 节日季，圣诞新年假期（祝福语 Happy Holidays 意为“节日快乐”）"
+    ]
+  },
+  "overwhelmed": {
+    "w": "overwhelmed",
+    "p": "ˌoʊvərˈwelmd",
+    "uk": "ˌəʊvəˈwelmd",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you are overwhelmed by a feeling or event, it affects you very strongly, and you do not know how to deal with it. (强烈地影响而)",
+        "zh": "使不知所措",
+        "ex": [
+          {
+            "en": "He was overwhelmed by a longing for times past.",
+            "zh": "他陷入了一种对过去的渴望而不能自拔。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "(强烈地影响而使)",
+        "zh": "不知所措的",
+        "ex": [
+          {
+            "en": "Sightseers may be a little overwhelmed by the crowds and noise.",
+            "zh": "观光者可能被人群和噪声搞得有点不知所措。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If a group of people overwhelm a place or another group, they gain complete control or victory over them. 彻底制服;",
+        "zh": "击败",
+        "ex": [
+          {
+            "en": "It was clear that one massive Allied offensive would overwhelm the weakened enemy.",
+            "zh": "显然同盟国一次大规模的进攻就会彻底击败已被削弱的敌军。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 被压倒的，被淹没的；（强烈地影响而使） 不知所措的",
+      "v.  （情感）难以禁受；使应接不暇；淹没，漫过（overwhelm 的过去式和过去分词）"
+    ]
+  },
+  "occupied": {
+    "w": "occupied",
+    "p": "ˈɑːkjupaɪd",
+    "uk": "ˈɒkjupaɪd",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "The people who occupy a building or a place are the people who live or work there. 占用 (某建筑、某地)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "There were over 40 tenants, all occupying one wing of the building.",
+            "zh": "有40多位房客，都住在该大楼的一翼。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T PASSIVE",
+        "tip": "被动及物动词",
+        "en": "If a room or something such as a seat is occupied, someone is using it, so that it is not available for anyone else. 占用 (座位等)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The hospital bed is occupied by his wife.",
+            "zh": "那张病床由他妻子占用。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If a group of people or an army occupies a place or country, they move into it, using force in order to gain control of it.",
+        "zh": "占领",
+        "ex": [
+          {
+            "en": "U.S. forces now occupy a part of the country.",
+            "zh": "美国军队现在占领着该国的一部分地区。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone or something occupies a particular place in a system, process, or plan, they have that place. 占有 (某位置)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Many men still occupy more positions of power than women.",
+            "zh": "许多男性仍比女性占有更多的权力职位。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 忙于……的，从事……的；（床、椅子、房间等）已被占用的；（地方）被占领的，遭侵占的",
+      "v. 占用，居住；占（空间或一段时间）；（用武力）占领，侵占（occupy 的过去式和过去分词形式）"
+    ]
+  },
+  "releases": {
+    "w": "releases",
+    "p": "rɪˈliːsɪz",
+    "uk": "rɪˈliːsɪz",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If a person or animal is released from somewhere where they have been locked up or cared for, they are set free or allowed to go.",
+        "zh": "放走",
+        "ex": [
+          {
+            "en": "He was released from custody the next day.",
+            "zh": "他第二天被从拘留中释放。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "When someone is released, you refer to their release.",
+        "zh": "释放",
+        "ex": [
+          {
+            "en": "He called for the immediate release of all political prisoners.",
+            "zh": "他要求立即释放所有的政治犯。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone or something releases you from a duty, task, or feeling, they free you from it.",
+        "zh": "解除",
+        "ex": [
+          {
+            "en": "Divorce releases both the husband and wife from all marital obligations to each other.",
+            "zh": "离婚解除了夫妻相互之间的所有婚姻义务。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Release is also a noun.",
+        "zh": "解除",
+        "ex": [
+          {
+            "en": "Our therapeutic style offers release from stored tensions, traumas, and grief.",
+            "zh": "我们的治疗方式意在解除蓄积的压力、创伤和悲痛。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 释放，获释；排放，泄漏；排放物；发布物，发行物（如新闻稿、唱片、电影、软件版本等）；释放装置（release 的复数）",
+      "vt. 释放，放走；放开，松开；排放，使（气体、热量、物质等）逸出；公布，发布；发行，上映；发泄，宣泄（release 的第三人称单数）"
+    ]
+  },
+  "year-end": {
+    "w": "year-end",
+    "p": "ˌjɪr ˈend",
+    "uk": "ˌjɜːr ˈend; ˌjɪər ˈend",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj. 年终的",
+      "n. 年终"
+    ]
+  },
+  "wrap": {
+    "w": "wrap",
+    "p": "ræp",
+    "uk": "ræp",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When you wrap something, you fold paper or cloth tightly around it to cover it completely, for example, in order to protect it or so that you can give it to someone as a present.",
+        "zh": "包",
+        "ex": [
+          {
+            "en": "Harry had carefully bought and wrapped presents for Mark to give the children.",
+            "zh": "哈里已精心为马克买好、包好那些给孩子们的礼物。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASAL VERB",
+        "tip": "动词词组",
+        "en": "Wrap up means the same as .",
+        "zh": "包",
+        "ex": [
+          {
+            "en": "Diana is taking the opportunity to wrap up the family presents.",
+            "zh": "戴安娜正在利用这个机会包装给家人的礼物。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When you wrap something such as a piece of paper or cloth around another thing, you put it around it.",
+        "zh": "用…包裹",
+        "ex": [
+          {
+            "en": "She wrapped a handkerchief around her bleeding palm in an effort to protect it.",
+            "zh": "她用手帕包扎她那流血的手掌来保护它。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you keep something under wraps, you keep it secret, often until you are ready to announce it at some time in the future.",
+        "zh": "保密",
+        "ex": [
+          {
+            "en": "The bids were submitted in May and were kept under wraps until October.",
+            "zh": "标书是5月递交的，直到10月都秘而不宣。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 包，裹，包装；用（手臂、指头或腿）围紧，用……绕住；绕……走；完成拍摄，杀青 ；使（车辆）撞上（固定物体）；（使文字）换行",
+      "n. 披肩，围巾； 包裹（或包装）材料；宽松外套，浴衣；面卷饼（一种三明治，由薄面包包着肉、蔬菜等）；拍摄（或录音）结束，停机；（全身覆盖湿布或海草等进行的）皮肤护理；（喻）秘密；一小包白粉（毒品）"
+    ]
+  },
+  "guardian’s": {
+    "w": "guardian’s",
+    "miss": true
+  },
+  "unlocked": {
+    "w": "unlocked",
+    "p": "ˌʌnˈlɑːkt",
+    "uk": "ˌʌnˈlɒkt",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "not locked",
+        "zh": "未上锁的",
+        "ex": [
+          {
+            "en": "all those unlocked cars",
+            "zh": ""
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 没有锁的，未上锁的；（手机等设备）不锁定运营商的，解锁的",
+      "v. 开锁；泄露；释放（unlock 的过去式和过去分词）；解锁（功能、成就等）"
+    ]
+  },
+  "accreditor": {
+    "w": "accreditor",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 授信人"
+    ]
   }
 }
