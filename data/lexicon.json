@@ -266333,5 +266333,1422 @@
     "d": [
       "n. 授信人"
     ]
+  },
+  "self-defense": {
+    "w": "self-defense",
+    "p": "ˌself dɪˈfens",
+    "uk": "ˌself dɪˈfens",
+    "s": 1,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 自卫；正当防卫；自卫权"
+    ]
+  },
+  "manvelyan": {
+    "w": "manvelyan",
+    "miss": true
+  },
+  "static": {
+    "w": "static",
+    "p": "ˈstætɪk",
+    "uk": "ˈstætɪk",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Something that is static does not move or change. 静止的;",
+        "zh": "不变的",
+        "ex": [
+          {
+            "en": "The number of young people obtaining qualifications has remained static or decreased.",
+            "zh": "获得各种资格证书的年轻人的数量一直保持不变或者已经减少。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Static or static electricity is electricity which can be caused by things rubbing against each other and which collects on things such as your body or metal objects.",
+        "zh": "静电",
+        "ex": [
+          {
+            "en": "When the weather turns cold and dry, my clothes develop a static problem.",
+            "zh": "天气变冷变干时，我的衣服就会产生静电问题。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "If there is static on the radio or television, you hear a series of loud noises which spoils the sound. (广播或电视的)",
+        "zh": "静电噪音",
+        "ex": [
+          {
+            "en": "After only a minute an authoritative voice came through the static on the radio.",
+            "zh": "过了仅一分钟后，透过广播的静电噪音传出了一个威严的声音。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 静止的，停滞的；静电的；静力的；（计算机）（储存器，储存）静态的；（计算机）（程序，变量）静态的；（物理）（物体）静止的，不动的",
+      "n. 静电；（广播、电视里的）静电噪声，静电干扰；不停的抱怨，指责；静力学"
+    ]
+  },
+  "modest": {
+    "w": "modest",
+    "p": "ˈmɑːdɪst",
+    "uk": "ˈmɒdɪst; ˈmɒdəst",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A modest house or other building is not large or expensive.",
+        "zh": "适度的",
+        "ex": [
+          {
+            "en": "They had spent the night at a modest hotel.",
+            "zh": "他们在一家普通的旅馆过夜。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "You use modest to describe something such as an amount, rate, or improvement which is fairly small. (数量、比率或改进幅度等)",
+        "zh": "较小的",
+        "ex": [
+          {
+            "en": "Unemployment rose to the still modest rate of 0.7%.",
+            "zh": "失业率升高到0.7%这个还算低的水平。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "较小地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The nation's balance of payments improved modestly last month.",
+            "zh": "这个国家上个月的国际收支有了较小的改善。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you say that someone is modest, you approve of them because they do not talk much about their abilities or achievements.",
+        "zh": "谦虚的",
+        "ex": [
+          {
+            "en": "He's modest, as well as being a great player.",
+            "zh": "他是一个谦虚而且出色的运动员。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 不太多的，适中的；谦虚的，谦逊的；保守的，端庄的；不错的；（服装）不显身材的；羞怯的，腼腆的",
+      "【名】 （Modest）（罗）莫代斯特，（德）莫德斯特，（俄）莫杰斯特（人名）"
+    ]
+  },
+  "virtually": {
+    "w": "virtually",
+    "p": "ˈvɜːrtʃuəli",
+    "uk": "ˈvɜːtʃuəli",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "You can use virtually to indicate that something is so nearly true that for most purposes it can be regarded as true.",
+        "zh": "事实上",
+        "ex": [
+          {
+            "en": "Virtually all cooking was done over coal-fired ranges.",
+            "zh": "事实上所有的烹饪都是在烧煤的炉灶上完成的。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adv. 事实上，几乎；虚拟地，模拟地"
+    ]
+  },
+  "territorial": {
+    "w": "territorial",
+    "p": "ˌterəˈtɔːriəl",
+    "uk": "ˌterəˈtɔːriəl; ˌterɪˈtɔːriəl",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Territorial means concerned with the ownership of a particular area of land or water.",
+        "zh": "领土的",
+        "ex": [
+          {
+            "en": "It is the only republic which has no territorial disputes with the others.",
+            "zh": "它是惟一一个和其他国家没有领土争端的共和国。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you describe an animal or its behaviour as territorial, you mean that it has an area which it regards as its own, and which it defends when other animals try to enter it. (动物)",
+        "zh": "有地盘意识的",
+        "ex": [
+          {
+            "en": "Two cats or more in one house will also exhibit territorial behaviour.",
+            "zh": "两只或更多的猫在同一所房子里，也会表现出领地意识行为。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 领土的，领海的；（人类或动物）有地盘意识的，领地性的；地区的，地方的；(美国）准州的，（加拿大）地方的",
+      "n. （英国）本土防卫义勇军士兵（或军官）"
+    ]
+  },
+  "kiosks": {
+    "w": "kiosks",
+    "p": "",
+    "uk": "",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A kiosk is a small structure with an open window at which people can buy things like newspapers, pay an attendant at a parking lot, or get information about something. (出售报刊、停车收费或问讯的)",
+        "zh": "亭子",
+        "ex": [
+          {
+            "en": "I was getting cigarettes at the kiosk.",
+            "zh": "我正在书报亭买烟。"
+          },
+          {
+            "en": "...an information kiosk.",
+            "zh": "…一个问讯亭。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. kiosk 的复数；带敞开窗口的售货亭、报摊或问讯亭；（尤英式）公共电话亭；自助服务终端，自助查询机"
+    ]
+  },
+  "upgrade": {
+    "w": "upgrade",
+    "p": "ˌʌpˈɡreɪd; ˈʌpɡreɪd",
+    "uk": "ˌʌpˈɡreɪd; ˈʌpɡreɪd",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If equipment or services are upgraded, they are improved or made more efficient.",
+        "zh": "使升级",
+        "ex": [
+          {
+            "en": "Helicopters have been upgraded and modernized.",
+            "zh": "直升机已经升级并且装上现代化设备。"
+          },
+          {
+            "en": "Medical facilities are being reorganized and upgraded.",
+            "zh": "医疗设施正在进行重组和升级。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Upgrade is also a noun.",
+        "zh": "升级",
+        "ex": [
+          {
+            "en": "...equipment which needs expensive upgrades.",
+            "zh": "…需要进行昂贵升级的设备。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone is upgraded, their job or status is changed so that they become more important or receive more money.",
+        "zh": "提升",
+        "ex": [
+          {
+            "en": "He was upgraded to security guard.",
+            "zh": "他被提升为保安。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you upgrade or are upgraded, you change something such as your plane ticket or your hotel room to one that is more expensive. 使升舱; 使 (旅馆房间等) 升级; 升舱;",
+        "zh": "升级",
+        "ex": [
+          {
+            "en": "His family was upgraded from economy to business class.",
+            "zh": "他的家人从经济舱升到了商务舱。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. （使）（计算机、机器或软件）升级；提高（设施、服务等的）档次，改善；（使）升级到更高待遇，（使）升舱；使（雇员）升职；使（某事物）升格",
+      "n. 改善，提高档次；（计算机的）升级；上坡",
+      "adj. 往上的",
+      "adv. 往上"
+    ]
+  },
+  "pledges": {
+    "w": "pledges",
+    "p": "ˈpledʒɪz",
+    "uk": "ˈpledʒɪz",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "When someone makes a pledge, they make a serious promise that they will do something.",
+        "zh": "誓言",
+        "ex": [
+          {
+            "en": "The meeting ended with a pledge to step up cooperation between the six states of the region.",
+            "zh": "会议以加快该地区6个州之间合作的承诺结束。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When someone pledges to do something, they promise in a serious way to do it. When they pledge something, they promise to give it. 保证 (做某事); 保证给予 (某物)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The Communists have pledged to support the opposition's motion.",
+            "zh": "共产党员们已经承诺支持反对党的动议。"
+          },
+          {
+            "en": "Philip pledges support and offers to help in any way that he can.",
+            "zh": "菲利普承诺给予支持并提供力所能及的帮助。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you pledge a sum of money to an organization or activity, you promise to pay that amount of money to it at a particular time or over a particular period. 承诺支付 (一笔款)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The French president is pledging $150 million in French aid next year.",
+            "zh": "法国总统承诺来年将拨款1.5亿美元用于法国援助。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Pledge is also a noun.",
+        "zh": "承诺拨款",
+        "ex": [
+          {
+            "en": "...a pledge of forty two million dollars a month.",
+            "zh": "…一个每月拨款4200万美元的承诺。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 承诺，保证，正式承诺（pledge 的复数）；（法律/金融）抵押品，质押物（pledge 的复数）",
+      "v. 发誓，保证，正式承诺（pledge 的第三人称单数现在时）；（法律/金融）抵押，质押（pledge 的第三人称单数现在时）"
+    ]
+  },
+  "preserve": {
+    "w": "preserve",
+    "p": "prɪˈzɜːrv",
+    "uk": "prɪˈzɜːv",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you preserve a situation or condition, you make sure that it remains as it is, and does not change or end.",
+        "zh": "维护",
+        "ex": [
+          {
+            "en": "We will do everything to preserve peace.",
+            "zh": "我们将竭尽全力维护和平。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "维护",
+        "zh": "",
+        "ex": [
+          {
+            "en": "...the preservation of the status quo.",
+            "zh": "…现状的维护。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you preserve something, you take action to save it or protect it from damage or decay.",
+        "zh": "保护",
+        "ex": [
+          {
+            "en": "We need to preserve the forest.",
+            "zh": "我们需要保护森林。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "保护",
+        "zh": "",
+        "ex": [
+          {
+            "en": "...the preservation of buildings of architectural or historic interest.",
+            "zh": "…对具有建筑学或历史意义的建筑物的保护。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 保护，维护；保持，维持；腌制，保存（食物）；禁止他人捕猎",
+      "n. 果酱，腌菜；（某人或某个团体的）专属领域，独有活动；动物保护区，外人禁入的猎地"
+    ]
+  },
+  "telecoms": {
+    "w": "telecoms",
+    "p": "ˈteləkɑːmz",
+    "uk": "ˈtelɪkɒmz",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Telecom is short for .",
+        "zh": "电信",
+        "ex": [
+          {
+            "en": "The entire telecom sector has been suffering from a lack of sales.",
+            "zh": "整个电信部门一直在经受销售不景气之苦。"
+          },
+          {
+            "en": "The telecom industry in Australia is very small in comparison with the rest of the world.",
+            "zh": "澳大利亚电信业与世界其他地区电信业相比规模很小。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 电信（telecom 的复数形式）；电信业；电信学"
+    ]
+  },
+  "rely": {
+    "w": "rely",
+    "p": "rɪˈlaɪ",
+    "uk": "rɪˈlaɪ",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you rely on someone or something, you need them and depend on them in order to live or work properly. 依赖;",
+        "zh": "依靠",
+        "ex": [
+          {
+            "en": "They relied heavily on the advice of their professional advisers.",
+            "zh": "他们非常依赖专业顾问的建议。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you can rely on someone to work well or to behave as you want them to, you can trust them to do this. 信任;",
+        "zh": "信赖",
+        "ex": [
+          {
+            "en": "I know I can rely on you to sort it out.",
+            "zh": "我知道我可以信赖你来处理此事。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 相信，信赖；依靠，依赖"
+    ]
+  },
+  "installation": {
+    "w": "installation",
+    "p": "ˌɪnstəˈleɪʃn",
+    "uk": "ˌɪnstəˈleɪʃn",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "An installation is a place that contains equipment and machinery that are being used for a particular purpose.",
+        "zh": "设备处",
+        "ex": [
+          {
+            "en": "The building was turned into a secret military installation.",
+            "zh": "该楼被改建成一个秘密军事设施处。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 安装，设置；装置，设备；（工业或军事）设施；就职，就职仪式；现代雕塑装置（除物体外用声、光等元素）"
+    ]
+  },
+  "breaks": {
+    "w": "breaks",
+    "p": "breɪks",
+    "uk": "breɪks",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "When an object breaks or when you break it, it suddenly separates into two or more pieces, often because it has been hit or dropped. 打碎;",
+        "zh": "破碎",
+        "ex": [
+          {
+            "en": "He fell through the window, breaking the glass.",
+            "zh": "他打破玻璃，从窗口摔了出去。"
+          },
+          {
+            "en": "The plate broke.",
+            "zh": "盘子碎了。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you break a part of your body such as your leg, your arm, or your nose, or if a bone breaks, you are injured because a bone cracks or splits. 弄折 (骨头);",
+        "zh": "骨折",
+        "ex": [
+          {
+            "en": "She broke a leg in a skiing accident.",
+            "zh": "她在一次滑雪事故中摔断了一条腿。"
+          },
+          {
+            "en": "Old bones break easily.",
+            "zh": "老骨头容易骨折。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Break is also a noun.",
+        "zh": "骨折",
+        "ex": [
+          {
+            "en": "It has caused a bad break to Gabriella's leg.",
+            "zh": "这导致了加布里埃拉的一条腿严重骨折。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If a surface, cover, or seal breaks or if something breaks it, a hole or tear is made in it, so that a substance can pass through. 拆裂;",
+        "zh": "开裂",
+        "ex": [
+          {
+            "en": "Once you've broken the seal of a bottle there's no way you can put it back together again.",
+            "zh": "一旦你撕开瓶子的封口,就没法将它重新合上。"
+          },
+          {
+            "en": "The bandage must be put on when the blister breaks.",
+            "zh": "水疱破口后必须包扎上绷带。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. break 的复数；休息，间歇，中断；机遇，好运，运气；税收减免；地形突变；岩层中之小断层；（Breaks）人名，英译布雷克斯",
+      "v. break 的第三人称单数；打碎；折断；损坏，破坏；中断；打破；违反"
+    ]
+  },
+  "renewables": {
+    "w": "renewables",
+    "p": "rɪˈnuːəblz",
+    "uk": "rɪˈnjuːəblz",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "sources of alternative energy, such as wind and wave power 非传统性能量源;",
+        "zh": "如风能和波能",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 可再生能源，非传统性能量源（renewable 的复数）"
+    ]
+  },
+  "landscape": {
+    "w": "landscape",
+    "p": "ˈlændskeɪp",
+    "uk": "ˈlændskeɪp",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "The landscape is everything you can see when you look across an area of land, including hills, rivers, buildings, trees, and plants.",
+        "zh": "风景",
+        "ex": [
+          {
+            "en": "...Arizona's desert landscape.",
+            "zh": "…亚利桑那州的沙漠风光。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A landscape is all the features that are important in a particular situation.",
+        "zh": "局面",
+        "ex": [
+          {
+            "en": "June's events completely altered the political landscape.",
+            "zh": "6月的事件完全改变了政治局面。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A landscape is a painting which shows a scene in the countryside.",
+        "zh": "乡村风景画",
+        "ex": [
+          {
+            "en": "Kenna's latest series of landscapes is on show at the Zelda Cheatle Gallery.",
+            "zh": "肯纳的乡村风景画系列正在塞尔达·奇特尔画廊展出。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If an area of land is landscaped, it is changed to make it more attractive, for example, by adding streams or ponds and planting trees and bushes.",
+        "zh": "对…做景观美化",
+        "ex": [
+          {
+            "en": "The gravel pits have been landscaped and planted to make them attractive to wildfowl.",
+            "zh": "这些乱石坑已经被美化，种了树来吸引野生鸟类。"
+          },
+          {
+            "en": "They had landscaped their property with trees, shrubs, and lawns.",
+            "zh": "他们种了树、灌木和草坪来美化家园。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （陆上，尤指乡村的）风景，景色；形势，情形；（陆上或乡村）风景画；横向打印格式",
+      "v. 对……做景观美化，美化……的环境；从事景观美化工作",
+      "adj. 横向列印的"
+    ]
+  },
+  "supercycle": {
+    "w": "supercycle",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 超周期，超旋回"
+    ]
+  },
+  "miguel": {
+    "w": "miguel",
+    "p": "mɪˈɡel",
+    "uk": "mɪˈɡel",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 米格尔（男子名）"
+    ]
+  },
+  "cuban": {
+    "w": "cuban",
+    "p": "ˈkjuːbən",
+    "uk": "ˈkjuːbən",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Cuban means belonging or relating to Cuba, or to its people or culture. 古巴的; 古巴人的;",
+        "zh": "古巴文化的",
+        "ex": []
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A Cuban is a Cuban citizen, or a person of Cuban origin.",
+        "zh": "古巴人",
+        "ex": []
+      }
+    ],
+    "d": [
+      "adj. （Cuban）古巴的，古巴人的，古巴文化的",
+      "n. （Cuban）古巴人；库班（人名或姓氏）"
+    ]
+  },
+  "az-canel": {
+    "w": "az-canel",
+    "miss": true
+  },
+  "steamrollered": {
+    "w": "steamrollered",
+    "p": "ˈstiːmroʊlərd",
+    "uk": "ˈstiːmrəʊləd",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A steamroller is a large, heavy vehicle with wide, solid metal wheels, which is used to make the surface of a road flat. In the past steamrollers were powered by steam. (蒸汽)",
+        "zh": "压路机",
+        "ex": []
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you steamroller someone who disagrees with you or opposes you, you defeat them or you force them to do what you want by using your power or by putting a lot of pressure on them. 迫使;",
+        "zh": "逼迫",
+        "ex": [
+          {
+            "en": "They could simply steamroller all opposition.",
+            "zh": "他们可以直接镇压所有反抗。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v．压倒性地击败，碾压：以压倒性的优势击败对手或强行推动某事。"
+    ]
+  },
+  "endeavor": {
+    "w": "endeavor",
+    "p": "ɪnˈdevər",
+    "uk": "ɪnˈdevə(r)",
+    "s": 2,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 努力，尽力，尝试；（尤指需要努力或勇气的）活动，事业（英式拼作 endeavour）",
+      "v. 努力，尽力（通常后接不定式）（英式拼作 endeavour）"
+    ]
+  },
+  "gemini": {
+    "w": "gemini",
+    "p": "ˈdʒemɪnaɪ; ˈdʒemɪni",
+    "uk": "ˈdʒemɪnaɪ; ˈdʒemɪni",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Gemini is one of the twelve signs of the zodiac. Its symbol is a pair of twins. People who are born approximately between May 21st and June 20th come under this sign.",
+        "zh": "双子座",
+        "ex": []
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A Gemini is a person whose sign of the zodiac is Gemini.",
+        "zh": "双子座的人",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. （天）双子星座；双子座航天器；双子宫（黄道第3宫）；出生于双子宫时段（即在5月23日至6月21日之间）的人"
+    ]
+  },
+  "hasty": {
+    "w": "hasty",
+    "p": "ˈheɪsti",
+    "uk": "ˈheɪsti",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A hasty movement, action, or statement is sudden, and often done in reaction to something that has just happened.",
+        "zh": "匆忙的",
+        "ex": [
+          {
+            "en": "Donald had overturned a chair in his hasty departure.",
+            "zh": "唐纳德仓促离开时撞翻了一把椅子。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "匆忙地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The council was hastily convened after his father said he was resigning.",
+            "zh": "在他父亲宣布他将辞职后，理事会被匆忙召集起来。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you describe a person or their behaviour as hasty, you mean that they are acting too quickly, without thinking carefully, for example because they are angry.",
+        "zh": "草率的",
+        "ex": [
+          {
+            "en": "A number of the United States' allies had urged him not to make a hasty decision.",
+            "zh": "美国的一些盟友都力劝其不要作出草率的决定。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "草率地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "I decided that nothing should be done hastily, that things had to be sorted out carefully.",
+            "zh": "我决定不草率的采取任何行动，先得认真地理清头绪。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 匆忙的，仓促的；草率的，轻率的；易怒的",
+      "【名】 （Hasty）（英）黑斯蒂（人名）"
+    ]
+  },
+  "extraterrestrial": {
+    "w": "extraterrestrial",
+    "p": "ˌekstrətəˈrestriəl",
+    "uk": "ˌekstrətəˈrestriəl",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Extraterrestrial means happening, existing, or coming from somewhere beyond the planet Earth.",
+        "zh": "地球外的",
+        "ex": [
+          {
+            "en": "NASA has started a 10-year search for extraterrestrial intelligence.",
+            "zh": "美国航空航天局已经启动了一个为期10年的寻找外星生物的项目。"
+          },
+          {
+            "en": "...extraterrestrial rocks.",
+            "zh": "...外星岩石。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Extraterrestrials are living creatures that some people think exist or may exist in another part of the universe.",
+        "zh": "外星人",
+        "ex": []
+      }
+    ],
+    "d": [
+      "adj. 地球外的，地外的",
+      "n. 外星人，天外来客"
+    ]
+  },
+  "scanning": {
+    "w": "scanning",
+    "p": "ˈskænɪŋ",
+    "uk": "ˈskænɪŋ",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "When you scan written material, you look through it quickly in order to find important or interesting information.",
+        "zh": "浏览",
+        "ex": [
+          {
+            "en": "She scanned the advertisement pages of the newspapers.",
+            "zh": "她浏览了报纸的广告页。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "Scan is also a noun.",
+        "zh": "浏览",
+        "ex": [
+          {
+            "en": "I just had a quick scan through your book again.",
+            "zh": "我刚刚把你的书又作了一次浏览。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "When you scan a place or group of people, you look at it carefully, usually because you are looking for something or someone.",
+        "zh": "仔细察看",
+        "ex": [
+          {
+            "en": "The officer scanned the room.",
+            "zh": "警察仔细察看了那个房间。"
+          },
+          {
+            "en": "She was nervous and kept scanning the crowd for Paul.",
+            "zh": "她很紧张，一直在人群中寻找保罗。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If people scan something such as luggage, they examine it using a machine that can show or find things inside it that cannot be seen from the outside. (用机器) 扫描 (行李等)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Their approach is to scan every checked-in bag with a bomb detector.",
+            "zh": "他们的做法是用炸弹探测器扫描每一个办理了登机手续的箱包。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 扫描；（计）搜索，观测；扫掠；（阅读技巧）浏览，寻读，略读",
+      "v. 扫描（scan 的现在分词）；浏览",
+      "adj. 扫描的；观测的；搜索的；扫掠的"
+    ]
+  },
+  "relied": {
+    "w": "relied",
+    "p": "rɪˈlaɪd",
+    "uk": "rɪˈlaɪd",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you rely on someone or something, you need them and depend on them in order to live or work properly. 依赖;",
+        "zh": "依靠",
+        "ex": [
+          {
+            "en": "They relied heavily on the advice of their professional advisers.",
+            "zh": "他们非常依赖专业顾问的建议。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you can rely on someone to work well or to behave as you want them to, you can trust them to do this. 信任;",
+        "zh": "信赖",
+        "ex": [
+          {
+            "en": "I know I can rely on you to sort it out.",
+            "zh": "我知道我可以信赖你来处理此事。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 相信，信赖；依靠，依赖（rely 的过去式和过去分词，常与 on/upon 连用）"
+    ]
+  },
+  "depression": {
+    "w": "depression",
+    "p": "dɪˈpreʃn",
+    "uk": "dɪˈpreʃn",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "Depression is a mental state in which you are sad and feel that you cannot enjoy anything, because your situation is so difficult and unpleasant.",
+        "zh": "抑郁",
+        "ex": [
+          {
+            "en": "Mr. Thomas was suffering from depression.",
+            "zh": "托马斯先生当时正受抑郁症折磨。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A depression is a time when there is very little economic activity, which causes a lot of unemployment and poverty.",
+        "zh": "萧条期",
+        "ex": [
+          {
+            "en": "He never forgot the hardships he witnessed during the Great Depression of the 1930s.",
+            "zh": "他从未忘记20世纪30年代经济大萧条时期他所目睹的艰辛。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A depression in a surface is an area which is lower than the parts surrounding it.",
+        "zh": "洼地",
+        "ex": [
+          {
+            "en": "...an area pockmarked by rain-filled depressions.",
+            "zh": "…一个到处都是积满雨水的洼坑的地带。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A depression is a mass of air that has a low pressure and that often causes rain.",
+        "zh": "低气压",
+        "ex": [
+          {
+            "en": "To the northwest lies a depression with clouds and rain.",
+            "zh": "西北方向有一个云雨密布的低气压。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 抑郁，沮丧；萧条（期），不景气；低气压；凹陷，浅坑；俯角，俯视角"
+    ]
+  },
+  "sessions": {
+    "w": "sessions",
+    "p": "ˈseʃənz",
+    "uk": "ˈseʃənz",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "the sittings or a sitting of justice in court",
+        "zh": "开庭",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 会议；会期（session 的复数）"
+    ]
+  },
+  "strength": {
+    "w": "strength",
+    "p": "streŋθ; streŋkθ",
+    "uk": "streŋkθ; streŋθ",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Your strength is the physical energy that you have, which gives you the ability to perform various actions, such as lifting or moving things.",
+        "zh": "力量",
+        "ex": [
+          {
+            "en": "She has always been encouraged to swim to build up the strength of her muscles.",
+            "zh": "她总是被鼓励去游泳以增强肌肉力量。"
+          },
+          {
+            "en": "He threw it forward with all his strength.",
+            "zh": "他使尽全部的力气把它向前扔出。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Someone's strength in a difficult situation is their confidence or courage. (困境中的)",
+        "zh": "勇气",
+        "ex": [
+          {
+            "en": "Something gave me the strength to overcome the difficulty.",
+            "zh": "有件事给了我克服困难的勇气。"
+          },
+          {
+            "en": "He copes incredibly well. His strength is an inspiration to me in my life.",
+            "zh": "他处理得非常好。他的勇气对我的人生是一种鼓舞。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "The strength of an object or material is its ability to be treated roughly, or to carry heavy weights, without being damaged or destroyed.",
+        "zh": "强度",
+        "ex": [
+          {
+            "en": "He checked the strength of the cables.",
+            "zh": "他检查了缆绳的强度。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "The strength of a person, organization, or country is the power or influence that they have.",
+        "zh": "实力",
+        "ex": [
+          {
+            "en": "America values its economic leadership, and the political and military strength that goes with it.",
+            "zh": "美国重视它的经济领导地位以及与其相配的政治和军事实力。"
+          },
+          {
+            "en": "The alliance, in its first show of strength, drew a hundred thousand-strong crowd to a rally.",
+            "zh": "该联盟在首次实力展示时吸引了多达10万的人群来参加集会。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 体力，力量；实力，影响力；长处，优势；意志力，毅力；（情感或意见的）强烈程度；（物体或物质的）强度；（食物、药等的）浓度，（酒的）烈度；（风等的）速度，力度；人数，人力；（货币的）价值，坚挺程度；球队的板凳深度，替补队员的水平；力量源泉；（手中所持好牌数目和花色的）牌力"
+    ]
+  },
+  "short": {
+    "w": "short",
+    "p": "ʃɔːrt",
+    "uk": "ʃɔːt",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If something is short or lasts for a short time, it does not last very long.",
+        "zh": "短暂的",
+        "ex": [
+          {
+            "en": "The announcement was made a short time ago.",
+            "zh": "这个通告是在不久前刚发布的。"
+          },
+          {
+            "en": "Kemp gave a short laugh.",
+            "zh": "肯普笑了一下。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A short speech, letter, or book does not have many words or pages in it.",
+        "zh": "简短的",
+        "ex": [
+          {
+            "en": "They were performing a short extract from Shakespeare's Two Gentlemen of Verona.",
+            "zh": "他们正在表演莎士比亚戏剧《两位维罗纳绅士》中一个简短的片段。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Someone who is short is not as tall as most people are.",
+        "zh": "矮的",
+        "ex": [
+          {
+            "en": "I'm tall and thin and he's short and fat.",
+            "zh": "我又高又瘦，他又矮又胖。"
+          },
+          {
+            "en": "...a short, elderly woman with grey hair.",
+            "zh": "…一个头发灰白的矮小老妇人。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Something that is short measures only a small amount from one end to the other.",
+        "zh": "短的",
+        "ex": [
+          {
+            "en": "The restaurant is only a short distance away.",
+            "zh": "那个饭店就在不远处。"
+          },
+          {
+            "en": "A short flight of steps led to a grand doorway.",
+            "zh": "一段短短的楼梯通向一个宽敞的门道。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 短暂的，短期的；（长度或距离）短的；个子矮的；简短的，短篇的；短缺的，稀少的；不够（长、高或远）的；缩写的；呼吸困难的；唐突的，无礼的；短音的；短球的；（板球）靠近击球手位置的；概率大的；（糕点）松脆的；（黏土）黏性差的；简直，无异于",
+      "n. 少量烈酒；电影短片；短裤（shorts）；男用短内裤（shorts）；短音；细麸粉（shorts）；短路；卖空的人；短期证券（shorts）",
+      "adv. 达不到标准（或预期）地；突然，短暂；使变短地；短距离地",
+      "v. （使）短路；（股票）卖空"
+    ]
+  },
+  "weights": {
+    "w": "weights",
+    "p": "weɪts",
+    "uk": "weɪts",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "The weight of a person or thing is how heavy they are, measured in units such as kilograms, pounds, or tons.",
+        "zh": "重量",
+        "ex": [
+          {
+            "en": "What is your height and weight?",
+            "zh": "你的身高和体重是多少？"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If someone loses weight, they become lighter. If they gain weight or put on weight, they become heavier. 体重减轻;",
+        "zh": "体重增加",
+        "ex": [
+          {
+            "en": "I'm lucky really as I never put on weight.",
+            "zh": "我真的很幸运，体重从未增加过。"
+          },
+          {
+            "en": "The boy appeared anxious, had lost weight and was not sleeping well.",
+            "zh": "那个男孩显得很焦虑，体重减轻了，觉也睡不好。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "A person's or thing's weight is the fact that they are very heavy.",
+        "zh": "分量重",
+        "ex": [
+          {
+            "en": "His weight was harming his health.",
+            "zh": "他沉重的体重正危害着他的健康。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "If you move your weight, you change position so that most of the pressure of your body is on a particular part of your body. (身体的)",
+        "zh": "重心",
+        "ex": [
+          {
+            "en": "He shifted his weight from one foot to the other.",
+            "zh": "他将身体的重心从一只脚挪到另一只脚上。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 重量（weight 的复数）；哑铃、杠铃片等力量训练器械；砝码（weight 的复数）；重物（尤指需举起或搬动的）；权重（在统计、金融、计算机等模型中按重要性分配的系数或比例）；度量衡（weights and measures）",
+      "v. 加重量于（weight 的第三人称单数形式）"
+    ]
+  },
+  "soldiers": {
+    "w": "soldiers",
+    "p": "ˈsoʊldʒərz",
+    "uk": "ˈsəʊldʒəz",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A soldier is a member of an army, especially a person who is not an officer.",
+        "zh": "士兵",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 士兵，军人（soldier 的复数）",
+      "v. 当兵；在军队中服役（soldier 的第三人称单数形式）"
+    ]
+  },
+  "promising": {
+    "w": "promising",
+    "p": "ˈprɑːmɪsɪŋ",
+    "uk": "ˈprɒmɪsɪŋ; ˈprɒməsɪŋ",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Someone or something that is promising seems likely to be very good or successful. 有望成功的;",
+        "zh": "前景很好的",
+        "ex": [
+          {
+            "en": "A school has honoured one of its brightest and most promising former students.",
+            "zh": "一所学校给其培养过的最聪明、最有前途的学生中的一位颁了奖。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 有希望的，有前途的",
+      "v. 承诺，答应；使很可能，预示（promise 的现在分词形式）"
+    ]
+  },
+  "low": {
+    "w": "low",
+    "p": "loʊ",
+    "uk": "ləʊ",
+    "s": 5,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Something that is low measures only a short distance from the bottom to the top, or from the ground to the top.",
+        "zh": "低矮的",
+        "ex": [
+          {
+            "en": "...the low garden wall that separated the front garden from next door.",
+            "zh": "…低矮的花园围墙隔开了前花园与邻院。"
+          },
+          {
+            "en": "The country, with its low, rolling hills was beautiful.",
+            "zh": "这一地区山势低缓，连绵起伏，非常美丽。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If something is low, it is close to the ground, to sea level, or to the bottom of something. 接近地面的; 接近海平面的;",
+        "zh": "接近底部的",
+        "ex": [
+          {
+            "en": "He bumped his head on the low beams.",
+            "zh": "他的头撞到了低矮的横梁上。"
+          },
+          {
+            "en": "It was late afternoon and the sun was low in the sky.",
+            "zh": "当时是傍晚时分，太阳低低地挂在天上。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "When a river is low, it contains less water than usual.",
+        "zh": "水位浅的",
+        "ex": [
+          {
+            "en": "...pumps that guarantee a constant depth of water even when the supplying river is low.",
+            "zh": "…那些即使在供应水源的河流水位很低时仍能保持水位的水泵。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "You can use low to indicate that something is small in amount or that it is at the bottom of a particular scale. You can use phrases such as in the low 80s to indicate that a number or level is less than 85 but not as little as 80. 数量少的;",
+        "zh": "数值偏低的",
+        "ex": [
+          {
+            "en": "Casualties remained remarkably low.",
+            "zh": "伤亡人数依然很少。"
+          },
+          {
+            "en": "They are still having to live on very low incomes.",
+            "zh": "他们仍然不得不靠微薄的收入为生。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 低的，矮的；在底部的；领口开得低的；（纬度）低的，近赤道的；低于通常（或平均）数量（或水平、价值）的；（声、热或光）低的，暗的；（地位、阶层上）低微的，低等的；消沉的，精神不振的；（质量或标准）低的；（艺术，文化）低俗的；不诚实的，下流的；（观点）贬低的，轻蔑的； （供应品）将耗尽的，短缺的；（元音）舌位低的",
+      "adv. 在（或向）低位置；低于通常（或期望）的水平；低声地，小声地",
+      "n. 低点；（人生的）低谷；低气压区",
+      "v. （牛）哞哞叫"
+    ]
+  },
+  "technology’s": {
+    "w": "technology’s",
+    "miss": true
+  },
+  "longevity": {
+    "w": "longevity",
+    "p": "lɔːnˈdʒevəti; lɑːŋˈdʒevəti",
+    "uk": "lɒnˈdʒevəti; lɒnˈdʒevɪti",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Longevity is long life.",
+        "zh": "长寿",
+        "ex": [
+          {
+            "en": "Human longevity runs in families.",
+            "zh": "人类长寿是有遗传的。"
+          },
+          {
+            "en": "The main characteristic of the strike has been its longevity.",
+            "zh": "这次罢工的主要特点是持续时间长。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 寿命；长寿，持久；持续时间，耐用期限；长期存在，长期供职"
+    ]
   }
 }
