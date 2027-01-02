@@ -267750,5 +267750,1495 @@
     "d": [
       "n. 寿命；长寿，持久；持续时间，耐用期限；长期存在，长期供职"
     ]
+  },
+  "brazen": {
+    "w": "brazen",
+    "p": "ˈbreɪzn",
+    "uk": "ˈbreɪzn",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you describe a person or their behaviour as brazen, you mean that they are very bold and do not care what other people think about them or their behaviour.",
+        "zh": "无所顾忌的",
+        "ex": [
+          {
+            "en": "They're quite brazen about their bisexuality, it doesn't worry them.",
+            "zh": "他们对自己的双性恋无所顾忌, 这并不使他们担心。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "无所顾忌地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "He was brazenly running a $400,000-a-month drug operation from the prison.",
+            "zh": "他那时肆无忌惮地在监狱里经营着每个月$400000的毒品交易。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. （常含贬义）厚颜无耻的，无所顾忌的；黄铜制的；黄铜色的；似黄铜的；（声音）响而刺耳的",
+      "vt. （用于 brazen it out）厚着脸皮硬撑，硬着头皮撑过去",
+      "n. （Brazen）（美）巴森（人名）"
+    ]
+  },
+  "months’": {
+    "w": "months’",
+    "miss": true
+  },
+  "celebrations": {
+    "w": "celebrations",
+    "p": "ˌselɪˈbreɪʃn; ˌseləˈbreɪʃən",
+    "uk": "ˌselɪˈbreɪʃn",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A celebration is a special enjoyable event that people organize because something pleasant has happened or because it is someone's birthday or anniversary.",
+        "zh": "庆祝活动",
+        "ex": [
+          {
+            "en": "I can tell you, there was a celebration in our house that night.",
+            "zh": "跟你说吧，那天晚上我们在家里搞了个庆祝活动。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "The celebration of something is praise and appreciation which is given to it.",
+        "zh": "颂扬",
+        "ex": [
+          {
+            "en": "This was not a memorial service but a celebration of his life.",
+            "zh": "这仪式不是追悼会，而是对他的生平的颂扬。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 庆典，庆祝活动；庆祝，颂扬；宗教仪式的举行"
+    ]
+  },
+  "evacuations": {
+    "w": "evacuations",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n．疏散，撤离：从危险区域或紧急情况中撤离人员的过程。"
+    ]
+  },
+  "applauds": {
+    "w": "applauds",
+    "p": "əˈplɔːdz",
+    "uk": "əˈplɔːdz",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "When a group of people applaud, they clap their hands in order to show approval, for example, when they have enjoyed a play or concert.",
+        "zh": "鼓掌",
+        "ex": [
+          {
+            "en": "The audience laughed and applauded.",
+            "zh": "观众欢笑并且鼓掌。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "When an attitude or action is applauded, people praise it.",
+        "zh": "称赞",
+        "ex": [
+          {
+            "en": "He should be applauded for his courage.",
+            "zh": "他应该因其勇气而受到称赞。"
+          },
+          {
+            "en": "This last move can only be applauded.",
+            "zh": "这最后的举措不得不受到称赞。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v．",
+      "1. 鼓掌：表示赞同、欣赏或喜爱的一种行为。",
+      "2. 称赞，赞许：对某人的行为、成就或品质表示敬意和钦佩。"
+    ]
+  },
+  "recommends": {
+    "w": "recommends",
+    "p": "ˌrekəˈmendz",
+    "uk": "ˌrekəˈmendz",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone recommends a person or thing to you, they suggest that you would find that person or thing good or useful.",
+        "zh": "推荐",
+        "ex": [
+          {
+            "en": "I just spent a holiday there and would recommend it to anyone.",
+            "zh": "我刚在那儿度过一个假期，愿意向任何人推荐那里。"
+          },
+          {
+            "en": "\"You're a good worker,\" he told him. \"I'll recommend you for a promotion.\"",
+            "zh": "“你是名好员工，”他说。“我要推荐你升职。”"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "被推崇的",
+        "zh": "",
+        "ex": [
+          {
+            "en": "Though ten years old, this book is highly recommended.",
+            "zh": "尽管已出版10年了，这本书仍备受推崇。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you recommend that something is done, you suggest that it should be done.",
+        "zh": "建议",
+        "ex": [
+          {
+            "en": "The judge recommended that he serve 20 years in prison.",
+            "zh": "法官建议判他入狱服刑20年。"
+          },
+          {
+            "en": "We strongly recommend reporting the incident to the police.",
+            "zh": "我们强烈建议将此事报警。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If something or someone has a particular quality to recommend them, that quality makes them attractive or gives them an advantage over similar things or people. 使受欢迎;",
+        "zh": "使有优势",
+        "ex": [
+          {
+            "en": "La Cucina restaurant has much to recommend it.",
+            "zh": "拉库奇那餐馆有许多值得称道的地方。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. recommend 的第三人称单数现在时形式：推荐；建议；使有吸引力或使有优势"
+    ]
+  },
+  "responding": {
+    "w": "responding",
+    "p": "rɪˈspɑːndɪŋ",
+    "uk": "rɪˈspɒndɪŋ",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "When you respond to something that is done or said, you react to it by doing or saying something yourself.",
+        "zh": "回应",
+        "ex": [
+          {
+            "en": "They are likely to respond positively to the president's request for aid.",
+            "zh": "他们有可能积极地回应该总统的援助请求。"
+          },
+          {
+            "en": "The army responded with gunfire and tear gas.",
+            "zh": "军方以炮火和催泪弹回应。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "When you respond to a need, crisis, or challenge, you take the necessary or appropriate action.",
+        "zh": "应对",
+        "ex": [
+          {
+            "en": "This modest group size allows our teachers to respond to the needs of each student.",
+            "zh": "这个适中的小组规模使得我们的老师们可以应对每个学生的需要。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If a patient or their injury or illness is responding to treatment, the treatment is working and they are getting better.",
+        "zh": "作出反映",
+        "ex": [
+          {
+            "en": "I'm pleased to say that he is now doing well and responding to treatment.",
+            "zh": "我很高兴地说他现在正在顺利恢复，治疗是有效果的。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. 反应；作答（respond 的现在分词形式）",
+      "n. 反应，回应；（技术）响应",
+      "adj. 响应的；应答的；（法律）应诉的，答辩的"
+    ]
+  },
+  "crop": {
+    "w": "crop",
+    "p": "krɑːp",
+    "uk": "krɒp",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Crops are plants such as wheat and potatoes that are grown in large quantities for food.",
+        "zh": "庄稼",
+        "ex": [
+          {
+            "en": "Rice farmers here still plant and harvest their crops by hand.",
+            "zh": "这里的稻农仍然用手工种植和收割庄稼。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "The plants or fruits that are collected at harvest time are referred to as a crop.",
+        "zh": "收成",
+        "ex": [
+          {
+            "en": "Each year it produces a fine crop of fruit.",
+            "zh": "每年这里的水果收成都不错。"
+          },
+          {
+            "en": "The U.S. government says that this year's corn crop should be about 8 percent more than last year.",
+            "zh": "美国政府称今年的玉米产量应该比去年增长约8﹪。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A crop is a short hairstyle.",
+        "zh": "短发",
+        "ex": [
+          {
+            "en": "She had her long hair cut into a boyish crop.",
+            "zh": "她让人把她的长发剪成了像男孩子的短发。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "You can refer to a group of people or things that have appeared together as a crop of people or things. 一群 (人); 一堆 (物)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The present crop of books and documentaries about Marilyn Monroe exploit the thirtieth anniversary of her death.",
+            "zh": "现在这批有关玛丽莲·梦露的书籍和记录片是借她去世三十周年纪念之机而发行的。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 庄稼；（谷物或水果的）收成，产量；（同时涌现的）一批，一帮；平头，短发；（尤指头发）大量，丰富；短马鞭；（鸟的）嗉囊；（农场一年的）牲口总数；鞣制的整张兽皮",
+      "v. 剪短；剪裁（照片）；（牲畜）啃吃（草）；种植（庄稼）；收获"
+    ]
+  },
+  "vibe": {
+    "w": "vibe",
+    "p": "vaɪb",
+    "uk": "vaɪb",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Vibes are the good or bad atmosphere that you sense with a person or in a place. 感应;",
+        "zh": "气氛",
+        "ex": [
+          {
+            "en": "Sorry, Chris, but I have bad vibes about this guy.",
+            "zh": "对不起，克里斯，但我对这家伙感觉不太好。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 感应，氛围；电颤琴（vibes）",
+      "v. 传递……感觉或氛围；享受（音乐等）；和谐相处",
+      "【名】 （Vibe）（挪）维伯（人名）"
+    ]
+  },
+  "explanations": {
+    "w": "explanations",
+    "p": "ˌekspləˈneɪʃənz",
+    "uk": "ˌekspləˈneɪʃnz",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If you give an explanation of something that has happened, you give people reasons for it, especially in an attempt to justify it. 解释 (原因)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "She told the court she would give a full explanation of the prosecution's decision on Monday.",
+            "zh": "她告诉法庭她将在星期一就控方的决定做出详尽的解释。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If you say there is an explanation for something, you mean that there is a reason for it.",
+        "zh": "原因",
+        "ex": [
+          {
+            "en": "The deputy airport manager said there was no apparent explanation for the crash.",
+            "zh": "机场副经理称那次飞机坠毁没有明显的原因。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "If you give an explanation of something, you give details about it or describe it so that it can be understood.",
+        "zh": "详细说明",
+        "ex": [
+          {
+            "en": "He has given a very clear explanation of his remarks and the context in which they were made.",
+            "zh": "他对他的评论以及作出那些评论的情境已经作了非常清楚详细的说明。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 解释，说明（explanation 的复数）；理由，原因，辩解（常与 for 或 of 连用）"
+    ]
+  },
+  "non-tech-pilled": {
+    "w": "non-tech-pilled",
+    "miss": true
+  },
+  "coding’": {
+    "w": "coding’",
+    "miss": true
+  },
+  "acc’": {
+    "w": "acc’",
+    "miss": true
+  },
+  "dubai": {
+    "w": "dubai",
+    "p": "duːˈbaɪ",
+    "uk": "duːˈbaɪ",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 迪拜（阿拉伯联合酋长国的酋长国之一）；迪拜港（阿拉伯联合酋长国港市）"
+    ]
+  },
+  "plummet": {
+    "w": "plummet",
+    "p": "ˈplʌmɪt",
+    "uk": "ˈplʌmɪt; ˈplʌmət",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If an amount, rate, or price plummets, it decreases quickly by a large amount. (数量、比率、价格)",
+        "zh": "暴跌",
+        "ex": [
+          {
+            "en": "In Tokyo share prices have plummeted for the sixth successive day.",
+            "zh": "在东京，股价已经是连续第6天暴跌了。"
+          },
+          {
+            "en": "The president's popularity has plummeted to an all-time low in recent weeks.",
+            "zh": "总统的声望最近几周已骤然跌至前所未有的低点。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. （数量、价值等）暴跌；（尤指从高处）坠落",
+      "n. 铅锤，测深锤；骤降"
+    ]
+  },
+  "bookings": {
+    "w": "bookings",
+    "p": "ˈbʊkɪŋz",
+    "uk": "",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A booking is the arrangement that you make when you book something such as a hotel room, a table at a restaurant, or a theatre seat.",
+        "zh": "预订",
+        "ex": [
+          {
+            "en": "There was a mistake over his booking.",
+            "zh": "他的预订中有个错误。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 预订，预约；登记；（演艺）演出聘约，演出合同；预订票的出售；（商业）预订量，订单量（booking 的复数）"
+    ]
+  },
+  "untested": {
+    "w": "untested",
+    "p": "ˌʌnˈtestɪd",
+    "uk": "ˌʌnˈtestɪd",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If something or someone is untested, they have not yet been tried out or have not yet experienced a particular situation, so you do not know what they will be like. (物)未经实验的; (人)",
+        "zh": "未经考验的",
+        "ex": [
+          {
+            "en": "The Egyptian Army remained an untested force.",
+            "zh": "埃及军队未经过任何考验。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you describe something such as a drug or chemical as untested, you mean that it has not been subject to scientific tests to find out if it is safe to use. (药物)",
+        "zh": "未经实验的",
+        "ex": [
+          {
+            "en": "...the dangers of giving untested drugs to people.",
+            "zh": "...将未经实验的药物发给人的危险性。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 未经检验的；未经考验的；（试验）未试验的"
+    ]
+  },
+  "micro’": {
+    "w": "micro’",
+    "miss": true
+  },
+  "influencers": {
+    "w": "influencers",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 影响者，有影响力的人（influencer 的复数）；网红，社交媒体影响者"
+    ]
+  },
+  "loneliness": {
+    "w": "loneliness",
+    "p": "ˈloʊnlinəs",
+    "uk": "ˈləʊnlinəs",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Loneliness is the unhappiness that is felt by someone because they do not have any friends or do not have anyone to talk to.",
+        "zh": "孤独",
+        "ex": [
+          {
+            "en": "I have so many friends, but deep down, underneath, I have a fear of loneliness.",
+            "zh": "我有这么多朋友，但是内心深处我还是有一种对孤独的恐惧。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 孤独，寂寞"
+    ]
+  },
+  "deadpan": {
+    "w": "deadpan",
+    "p": "ˈdedpæn",
+    "uk": "ˈdedpæn",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "Deadpan humour is when you appear to be serious and are hiding the fact that you are joking or teasing someone.",
+        "zh": "面无表情的",
+        "ex": [
+          {
+            "en": "...her natural capacity for irony and deadpan humour.",
+            "zh": "... 她天生具有的嘲讽和冷面幽默才能。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 面无表情的，不动声色的，故作严肃的",
+      "adv. 面无表情地，不动声色地，故作严肃地",
+      "v. 面无表情地表达、表演或行动",
+      "n. 毫无表情的脸（或神态）；面无表情的人"
+    ]
+  },
+  "combine": {
+    "w": "combine",
+    "p": "kəmˈbaɪn; ˈkɑːmbaɪn",
+    "uk": "kəmˈbaɪn; ˈkɒmbaɪn",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-RECIP",
+        "tip": "相互动词",
+        "en": "If you combine two or more things or if they combine, they exist together. 使…结合;",
+        "zh": "结合",
+        "ex": [
+          {
+            "en": "The Church has something to say on how to combine freedom with responsibility.",
+            "zh": "教会要讲一讲如何使自由和责任相结合。"
+          },
+          {
+            "en": "Relief workers say it's worse than ever as disease and starvation combine to kill thousands.",
+            "zh": "援助人员说情况比以往任何时候都糟，因为疾病和饥饿致使数以千计的人死亡。"
+          }
+        ]
+      },
+      {
+        "pos": "V-RECIP",
+        "tip": "相互动词",
+        "en": "If you combine two or more things or if they combine, they join together to make a single thing. 使…合为一体;",
+        "zh": "合为一体",
+        "ex": [
+          {
+            "en": "David Jacobs was given the job of combining the data from these 19 studies into one giant study.",
+            "zh": "大卫·雅各布斯分到的工作是把这19项研究中的数据合为一项大型研究。"
+          },
+          {
+            "en": "Combine the flour with 3 tablespoons water to make a paste.",
+            "zh": "把面粉和3大汤匙的水混合起来做成一个面团。"
+          }
+        ]
+      },
+      {
+        "pos": "V-RECIP",
+        "tip": "相互动词",
+        "en": "If two or more groups or organizations combine or if someone combines them, they join to form a single group or organization. 使…合并;",
+        "zh": "合并",
+        "ex": [
+          {
+            "en": "...an announcement by Steetley and Tarmac of a joint venture that would combine their brick, tile, and concrete operations.",
+            "zh": "…一份由斯蒂特利和塔玛克公司发布的将要组建一个将他们的砖、瓦和混凝土生产业务合并起来的合资企业的通知。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone or something combines two qualities or features, they have both those qualities or features at the same time.",
+        "zh": "同时具有",
+        "ex": [
+          {
+            "en": "Their system seems to combine the two ideals of strong government and proportional representation.",
+            "zh": "他们的体制似乎同时具有强有力的政府与比例代表制这两种理想状况。"
+          },
+          {
+            "en": "...a clever, far-sighted lawyer who combines legal expertise with social concern.",
+            "zh": "…一位同时具有法律专业知识和社会责任感的聪明而有远见的律师。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. （使）结合，组合；（使）化合；合并，协力；兼有，兼备；兼做，兼办",
+      "n. 联盟，联合体；联合收割机"
+    ]
+  },
+  "distorted": {
+    "w": "distorted",
+    "p": "dɪˈstɔːrtɪd",
+    "uk": "dɪˈstɔːtɪd",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you distort a statement, fact, or idea, you report or represent it in an untrue way. 歪曲;",
+        "zh": "曲解",
+        "ex": [
+          {
+            "en": "The media distorts reality; it categorizes people as all good or all bad.",
+            "zh": "媒体歪曲事实，将人分为十足的好人和坏蛋。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "扭曲的",
+        "zh": "",
+        "ex": [
+          {
+            "en": "These figures give a distorted view of the significance for the local economy.",
+            "zh": "这些数据对当地经济的重要性给出了歪曲的看法。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If something you can see or hear is distorted or distorts, its appearance or sound is changed so that it seems unclear. 扭曲;",
+        "zh": "失真",
+        "ex": [
+          {
+            "en": "A painter may exaggerate or distort shapes and forms.",
+            "zh": "画家可能会夸大或扭曲形状与形式。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "扭曲的;",
+        "zh": "失真的",
+        "ex": [
+          {
+            "en": "Sound was becoming more and more distorted through the use of hearing aids.",
+            "zh": "由于使用助听器，声音变得越来越失真。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 变形的，扭曲的；（观点，想法）受到曲解的；（声音）失真的",
+      "v. 使变形，使变样；歪曲，曲解；使（电信号，声波）畸变，使失真（distort 的过去式和过去分词）"
+    ]
+  },
+  "edgy": {
+    "w": "edgy",
+    "p": "ˈedʒi",
+    "uk": "ˈedʒi",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If someone is edgy, they are nervous and anxious, and seem likely to lose control of themselves.",
+        "zh": "急躁不安的",
+        "ex": [
+          {
+            "en": "She was nervous and edgy, still chain-smoking.",
+            "zh": "她紧张，急躁不安，还在一支接一支地抽烟。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 紧张的，烦躁不安的，易怒的；前卫的，尖端的，先进的；（演奏、文字作品、影视、书籍等）尖锐的，强烈的，激动人心的；尖利的，有锐利边缘的"
+    ]
+  },
+  "basslines": {
+    "w": "basslines",
+    "p": "",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 贝斯线：音乐作品中的低音部分，通常由贝斯乐器（如贝斯吉他、电子贝斯等）演奏。"
+    ]
+  },
+  "juddering": {
+    "w": "juddering",
+    "p": "ˈdʒʌdərɪŋ",
+    "uk": "ˈdʒʌdərɪŋ",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V",
+        "tip": "动词",
+        "en": "to shake or vibrate",
+        "zh": "震颤",
+        "ex": []
+      },
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "abnormal vibration in a mechanical system, esp due to grabbing between friction surfaces, as in the clutch of a motor vehicle",
+        "zh": "机械系统的不正常抖动",
+        "ex": []
+      }
+    ],
+    "d": [
+      "v. （主要英式）颤动，抖动：指物体因不稳定或机械故障而产生的快速震动（judder 的现在分词）。",
+      "adj. （主要英式）剧烈抖动的；震颤的；猛然颠簸的。",
+      "n. （主要英式）颤动；抖动；震颤（judder 的动名词）；也指机械系统的不正常抖动。"
+    ]
+  },
+  "noise": {
+    "w": "noise",
+    "p": "nɔɪz",
+    "uk": "nɔɪz",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Noise is a loud or unpleasant sound.",
+        "zh": "噪音",
+        "ex": [
+          {
+            "en": "There was too much noise in the room and he needed peace.",
+            "zh": "房间里有太多噪音了，他需要安静。"
+          },
+          {
+            "en": "The noise of bombs and guns was incessant.",
+            "zh": "爆炸声和枪击声接连不断。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A noise is a sound that someone or something makes.",
+        "zh": "声音",
+        "ex": [
+          {
+            "en": "Gerald made a small noise in his throat.",
+            "zh": "杰拉尔德从他的嗓子里发出轻轻的一声。"
+          },
+          {
+            "en": "...birdsong and other animal noises.",
+            "zh": "…鸟鸣声和其他动物的叫声。"
+          }
+        ]
+      },
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "If someone makes noises of a particular kind about something, they say things that indicate their attitude to it in a rather indirect or vague way. (间接、含蓄地表达的)",
+        "zh": "观点",
+        "ex": [
+          {
+            "en": "The president took care to make encouraging noises about the future.",
+            "zh": "那位总统小心谨慎地表达了对未来的乐观。"
+          }
+        ]
+      },
+      {
+        "pos": "PHRASE",
+        "tip": "习语",
+        "en": "If you say that someone makes the right noises or makes all the right noises, you think that they are showing concern or enthusiasm about something because they feel they ought to rather than because they really want to.",
+        "zh": "故作热情地附和",
+        "ex": [
+          {
+            "en": "But at the annual party conference he always made the right noises.",
+            "zh": "但在年会上他总是故作热情地随声附和。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 噪音，嘈杂声；声音，响声；用言语暗示；（电流）杂音，干扰（信号）；垃圾信息",
+      "v. 议论，传开；喧闹",
+      "【名】 （Noise）（英）诺伊斯（人名）"
+    ]
+  },
+  "vocals": {
+    "w": "vocals",
+    "p": "ˈvoʊklz",
+    "uk": "ˈvəʊkəlz",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "In a pop song, the vocals are the singing, in contrast to the playing of instruments.",
+        "zh": "歌唱",
+        "ex": [
+          {
+            "en": "Johnson now sings backing vocals for Mica Paris.",
+            "zh": "约翰逊现在为迈卡·帕里斯伴唱。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. （歌曲、录音或演出中的）演唱部分，人声；声乐作品；声乐节目（vocal 的复数）"
+    ]
+  },
+  "racket": {
+    "w": "racket",
+    "p": "ˈrækɪt",
+    "uk": "ˈrækɪt; ˈrækət",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "A racket is a loud, unpleasant noise.",
+        "zh": "喧闹",
+        "ex": [
+          {
+            "en": "He makes such a racket I'm afraid he disturbs the neighbours.",
+            "zh": "他如此大声喧哗，我担心他骚扰到邻居。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "You can refer to an illegal activity used to make money as a racket.",
+        "zh": "非法的赚钱勾当",
+        "ex": [
+          {
+            "en": "I'm sure he'll admit he was in the drug racket in the end.",
+            "zh": "我敢肯定最终他会承认他在从事非法毒品买卖。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A racket is an oval-shaped bat with strings across it. Rackets are used in tennis, squash, and badminton. (网球、壁球、羽毛球等的)",
+        "zh": "球拍",
+        "ex": [
+          {
+            "en": "Tennis rackets and balls are provided.",
+            "zh": "提供网球拍和网球。"
+          }
+        ]
+      },
+      {
+        "pos": "V",
+        "tip": "动词",
+        "en": "to strike (a ball, shuttlecock, etc) with a racket (用球拍)",
+        "zh": "击打",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 球拍（=racquet）；吵闹（声），骚闹；敲诈勒索，非法勾当；行当，生计；球拍形雪鞋；硬球壁球",
+      "vt. 寻欢作乐，花天酒地（racket about/around）；喧嚷，大吵大闹"
+    ]
+  },
+  "punishment": {
+    "w": "punishment",
+    "p": "ˈpʌnɪʃmənt",
+    "uk": "ˈpʌnɪʃmənt",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Punishment is the act of punishing someone or of being punished.",
+        "zh": "惩罚",
+        "ex": [
+          {
+            "en": "...a group that campaigns against the physical punishment of children.",
+            "zh": "…一个发起运动反对体罚儿童的组织。"
+          }
+        ]
+      },
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "A punishment is a particular way of punishing someone.",
+        "zh": "处罚方式",
+        "ex": [
+          {
+            "en": "The government is proposing tougher punishments for officials convicted of corruption.",
+            "zh": "该政府正在提议对被判贪污罪的官员予以更严厉的处罚。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "You can use punishment to refer to severe physical treatment of any kind. 虐待;",
+        "zh": "糟蹋",
+        "ex": [
+          {
+            "en": "Don't expect these boots to take the punishment that gardening will give them.",
+            "zh": "别指望这样的靴子能经得起园艺活儿的糟蹋。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 惩罚手段，处罚；粗暴对待，糟蹋"
+    ]
+  },
+  "waning": {
+    "w": "waning",
+    "p": "ˈweɪnɪŋ",
+    "uk": "ˈweɪnɪŋ",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If something wanes, it becomes gradually weaker or less, often so that it eventually disappears. 减弱;",
+        "zh": "减少",
+        "ex": [
+          {
+            "en": "While his interest in these sports began to wane, a passion for lacrosse developed.",
+            "zh": "他对这些运动项目的兴趣开始减退的同时，对长曲棍球的兴趣却浓厚起来。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. （月亮）亏缺；（尤指状况、感觉）衰落，减少（wane 的现在分词）",
+      "n. 减弱；月亏",
+      "adj. （月亮）渐亏的；逐渐减弱或变小的"
+    ]
+  },
+  "prisoners": {
+    "w": "prisoners",
+    "p": "ˈprɪznər",
+    "uk": "",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A prisoner is a person who is kept in a prison as a punishment for a crime that they have committed.",
+        "zh": "囚犯",
+        "ex": [
+          {
+            "en": "The committee is concerned about the large number of prisoners sharing cells.",
+            "zh": "该委员会很关心共用牢房的大量犯人。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A prisoner is a person who has been captured by an enemy, for example, in war.",
+        "zh": "俘虏",
+        "ex": [
+          {
+            "en": "...wartime hostages and concentration-camp prisoners.",
+            "zh": "…战时的人质们和集中营的战俘们。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 囚犯，被囚者（prisoner 的复数）；俘虏，尤指战俘（常作 prisoners of war）"
+    ]
+  },
+  "metrics": {
+    "w": "metrics",
+    "p": "ˈmetrɪks",
+    "uk": "ˈmetrɪks",
+    "s": 0,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N",
+        "tip": "名词",
+        "en": "the art of using poetic metre",
+        "zh": "诗韵",
+        "ex": []
+      }
+    ],
+    "d": [
+      "n. 指标，度量标准，度量；韵律学，作诗法"
+    ]
+  },
+  "trackable": {
+    "w": "trackable",
+    "p": "ˈtrækəbl",
+    "uk": "ˈtrækəbl",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj. 可追踪的，可跟踪的"
+    ]
+  },
+  "positive": {
+    "w": "positive",
+    "p": "ˈpɑːzətɪv",
+    "uk": "ˈpɒzətɪv",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "If you are positive about things, you are hopeful and confident, and think of the good aspects of a situation rather than the bad ones. (心态)",
+        "zh": "积极的",
+        "ex": [
+          {
+            "en": "Be positive about your future and get on with living a normal life.",
+            "zh": "要积极面对未来，习惯过一种平常生活。"
+          },
+          {
+            "en": "Her husband became much more positive and was soon back in full-time employment.",
+            "zh": "她丈夫变得积极多了，并且很快又干起了全职工作。"
+          }
+        ]
+      },
+      {
+        "pos": "ADV",
+        "tip": "副词",
+        "en": "积极地",
+        "zh": "",
+        "ex": [
+          {
+            "en": "You really must try to start thinking positively.",
+            "zh": "你真得开始努力地积极思考问题。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "A positive fact, situation, or experience is pleasant and helpful to you in some way. 积极的 (事实、情形、经历)",
+        "zh": "",
+        "ex": [
+          {
+            "en": "The parting from his sister had a positive effect on John.",
+            "zh": "和姐姐的分开对约翰有积极的影响。"
+          }
+        ]
+      },
+      {
+        "pos": "N-SING",
+        "tip": "单数型名词",
+        "en": "The positive in a situation is the good and pleasant aspects of it.",
+        "zh": "积极面",
+        "ex": [
+          {
+            "en": "He prefers to focus on the positive.",
+            "zh": "他更愿意关注积极面。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "adj. 乐观的，有信心的；积极的，建设性的；良好的，有助益的；赞成的，支持的；确信的，肯定的；完全的，绝对的；证据确凿的，明确的；阳性的；正数的，大于零的；正电的，正极的；（摄影）正片的，正像的；（语法）（形容词，副词）原级的；（主哲）实证的，实在的；（占星）（风宫，火宫）积极的",
+      "n. 优势，优点；阳性结果；正片；正极，阳极；正数；（语法）原级形容词，原级副词"
+    ]
+  },
+  "encourages": {
+    "w": "encourages",
+    "p": "ɪnˈkɜːrɪdʒɪz",
+    "uk": "ɪnˈkʌrɪdʒɪz",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you encourage someone, you give them confidence, for example by letting them know that what they are doing is good and telling them that they should continue to do it.",
+        "zh": "鼓励",
+        "ex": [
+          {
+            "en": "When things aren't going well, he encourages me, telling me not to give up.",
+            "zh": "当事情不顺利的时候，他鼓励我，告诉我不要放弃。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If someone is encouraged by something that happens, it gives them hope or confidence.",
+        "zh": "鼓舞",
+        "ex": [
+          {
+            "en": "Investors were encouraged by the news.",
+            "zh": "投资者被这条消息所鼓舞。"
+          }
+        ]
+      },
+      {
+        "pos": "ADJ",
+        "tip": "形容词",
+        "en": "受到鼓舞的",
+        "zh": "",
+        "ex": [
+          {
+            "en": "We were very encouraged after over 17,000 pictures were submitted.",
+            "zh": "我们深受鼓舞，17000多张照片已被提交了。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If you encourage someone to do something, you try to persuade them to do it, for example, by telling them that it would be a pleasant thing to do, or by trying to make it easier for them to do it. You can also encourage an activity.",
+        "zh": "激励",
+        "ex": [
+          {
+            "en": "Herbie Hancock was encouraged by his family to learn music at a young age.",
+            "zh": "赫比·汉考克小时候受到家人鼓励去学音乐。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. （encourage 的第三人称单数现在时）鼓励，激励，鼓舞；促使，促进，助长"
+    ]
+  },
+  "psychology": {
+    "w": "psychology",
+    "p": "saɪˈkɑːlədʒi",
+    "uk": "saɪˈkɒlədʒi",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Psychology is the scientific study of the human mind and the reasons for people's behaviour.",
+        "zh": "心理学",
+        "ex": [
+          {
+            "en": "...Professor of Psychology at Haverford College.",
+            "zh": "…海沃福德学院的心理学教授。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "The psychology of a person is the kind of mind that they have, which makes them think or behave in the way that they do.",
+        "zh": "心理",
+        "ex": [
+          {
+            "en": "...a fascination with the psychology of murderers.",
+            "zh": "…对谋杀犯心理的强烈兴趣。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 心理学；心理特点，心理状态；心理影响；心计，善解人意"
+    ]
+  },
+  "switching": {
+    "w": "switching",
+    "p": "ˈswɪtʃɪŋ",
+    "uk": "ˈswɪtʃɪŋ",
+    "s": 3,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "A switch is a small control for an electrical device which you use to turn the device on or off.",
+        "zh": "开关",
+        "ex": [
+          {
+            "en": "Leona put some detergent into the dishwasher, shut the door, and pressed the switch.",
+            "zh": "利昂娜在洗碗机里放了些清洁剂，关上门，然后按下开关。"
+          }
+        ]
+      },
+      {
+        "pos": "N-PLURAL",
+        "tip": "复数型名词",
+        "en": "On a railway track, the switches are the levers and rails at a place where two tracks join or separate. The switches enable a train to move from one track to another.",
+        "zh": "转辙器",
+        "ex": []
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you switch to something different, for example to a different system, task, or subject of conversation, you change to it from what you were doing or saying before.",
+        "zh": "转向",
+        "ex": [
+          {
+            "en": "Estonia is switching to a market economy.",
+            "zh": "爱沙尼亚正在向市场经济转变。"
+          },
+          {
+            "en": "The law would encourage companies to switch from coal to cleaner fuels.",
+            "zh": "法律会鼓励各公司从用煤转向使用更清洁的燃料。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "Switch is also a noun.",
+        "zh": "转变",
+        "ex": [
+          {
+            "en": "The spokesman implicitly condemned the United States policy switch.",
+            "zh": "这位发言人含蓄地谴责了美国政策上的转变。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. （用开关）打开，关闭；（使）改变，转变；交换，调换（switch 的现在分词）",
+      "n. 转换，切换，交换；（通信、计算机网络）交换，转接"
+    ]
+  },
+  "strategies": {
+    "w": "strategies",
+    "p": "ˈstrætədʒiz",
+    "uk": "ˈstrætədʒiz",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-VAR",
+        "tip": "有变体名词",
+        "en": "A strategy is a general plan or set of plans intended to achieve something, especially over a long period.",
+        "zh": "策略",
+        "ex": [
+          {
+            "en": "The energy secretary will present the strategy tomorrow afternoon.",
+            "zh": "能源部长将于明天下午提出该策略。"
+          }
+        ]
+      },
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Strategy is the art of planning the best way to gain an advantage or achieve success, especially in war.",
+        "zh": "战略",
+        "ex": [
+          {
+            "en": "I've just been explaining the basic principles of strategy to my generals.",
+            "zh": "我刚才一直在向我的将军们解释战略的基本原则。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 策略，战略（strategy 的复数）"
+    ]
+  },
+  "parenting": {
+    "w": "parenting",
+    "p": "ˈperəntɪŋ",
+    "uk": "ˈpeərəntɪŋ",
+    "s": 1,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "N-UNCOUNT",
+        "tip": "不可数名词",
+        "en": "Parenting is the activity of bringing up and taking care of your child.",
+        "zh": "养育子女",
+        "ex": [
+          {
+            "en": "Parenting is not fully valued by society.",
+            "zh": "养育子女还没有得到社会的充分重视。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 养育子女，育儿；为人父母；（像父母一样对他人的）照顾",
+      "v. 做……的父亲（或母亲）（parent 的现在分词形式）"
+    ]
+  },
+  "listening": {
+    "w": "listening",
+    "p": "ˈlɪsənɪŋ",
+    "uk": "ˈlɪsənɪŋ",
+    "s": 4,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you listen to someone who is talking or to a sound, you give your attention to them or it.",
+        "zh": "听",
+        "ex": [
+          {
+            "en": "He spent his time listening to the radio.",
+            "zh": "他把时间花在了听收音机上。"
+          }
+        ]
+      },
+      {
+        "pos": "N-COUNT",
+        "tip": "可数名词",
+        "en": "听者",
+        "zh": "",
+        "ex": [
+          {
+            "en": "One or two listeners had fallen asleep while the president was speaking.",
+            "zh": "总统讲话时，有一两个听众睡着了。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you listen for a sound, you keep alert and are ready to hear it if it occurs.",
+        "zh": "留心听",
+        "ex": [
+          {
+            "en": "We listen for footsteps approaching.",
+            "zh": "我们侧耳倾听脚步声靠近。"
+          }
+        ]
+      },
+      {
+        "pos": "V-I",
+        "tip": "不及物动词",
+        "en": "If you listen to someone, you do what they advise you to do, or you believe them.",
+        "zh": "听从",
+        "ex": [
+          {
+            "en": "Anne, you need to listen to me this time.",
+            "zh": "安妮，这次你要听我的。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "n. 倾听，听",
+      "v. 听，倾听；听从，听信（listen 的现在分词）"
+    ]
+  },
+  "ai-generated": {
+    "w": "ai-generated",
+    "miss": true
+  },
+  "human-made": {
+    "w": "human-made",
+    "p": "ˈhjuːmən meɪd",
+    "uk": "",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "adj. 人造的，人为的"
+    ]
+  },
+  "preference": {
+    "w": "preference",
+    "p": "ˈprefrəns; ˈprefərəns",
+    "uk": "ˈprefrəns",
+    "s": 0,
+    "src": "英汉",
+    "e": [],
+    "d": [
+      "n. 偏爱，偏好；更喜欢的人（或物）；优待，优先（权）；（尤指债务偿付）优先偿还权"
+    ]
+  },
+  "soften": {
+    "w": "soften",
+    "p": "ˈsɔːfn",
+    "uk": "ˈsɒfn",
+    "s": 2,
+    "src": "柯林斯",
+    "e": [
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you soften something or if it softens, it becomes less hard, stiff, or firm. 使变软;",
+        "zh": "变软",
+        "ex": [
+          {
+            "en": "Soften the butter mixture in a small saucepan.",
+            "zh": "在小平底锅里将黄油混合物弄软。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T",
+        "tip": "及物动词",
+        "en": "If one thing softens the damaging effect of another thing, it makes the effect less severe.",
+        "zh": "使减弱",
+        "ex": [
+          {
+            "en": "There were also pledges to soften the impact of the subsidy cuts on the poorer regions.",
+            "zh": "也有保证要减轻消减给较贫困地区补贴所造成的冲击。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If you soften your position, if your position softens, or if you soften, you become more sympathetic and less hostile or critical. 使变温和;",
+        "zh": "变温和",
+        "ex": [
+          {
+            "en": "The letter shows no sign that the Germans have softened their position.",
+            "zh": "这封信没有任何迹象表明德国人的态度已有所缓和。"
+          },
+          {
+            "en": "His party's policy has softened a lot in recent years.",
+            "zh": "近年来他所在政党的政策变得温和了许多。"
+          }
+        ]
+      },
+      {
+        "pos": "V-T/V-I",
+        "tip": "及物动词/不及物动词",
+        "en": "If your voice or expression softens or if you soften it, it becomes much more gentle and friendly. 使温和;",
+        "zh": "变温和",
+        "ex": [
+          {
+            "en": "All at once, Mick's serious expression softened into a grin.",
+            "zh": "顷刻间，米克严肃的表情和蔼起来，咧嘴笑了。"
+          }
+        ]
+      }
+    ],
+    "d": [
+      "v. （使）变软，软化；（使）态度缓和，变宽厚；减轻，削弱；（使）（表情或声音）变轻柔；（使）柔和，和缓；（市场、货币或商品）贬值；软化（水），从（水）中除去无机盐"
+    ]
   }
 }
